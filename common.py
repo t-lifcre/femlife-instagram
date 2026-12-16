@@ -39,9 +39,24 @@ def errors(post):
     if post.get("scene", SCENES[0]) not in SCENES or post.get("palette", "rose") not in PALETTES:
         out.append("sceneかpaletteの名前が違います")
     if post.get("style") == "story":
+        plain = lambda t: t.replace("**", "")
+        def over(where, t, n):
+            if not t or len(plain(t)) > n: out.append(f"{where}は1〜{n}文字にする: {t}")
+        for t in post.get("question", []): over("最後の問いかけの1行", t, 8)
+        if len(post.get("question", [])) != 3: out.append("questionは3行")
+        if len(post.get("photo_tiles", [])) != 4 or not post.get("photo_intro") or not post.get("photo_prompt"): out.append("写真の指示は photo_prompt, photo_intro, photo_tiles 4つ")
+        kinds = [s.get("kind") for s in post["slides"]]
+        if kinds != ["intro", "point", "point", "point", "summary", "doctor"]: out.append("slidesは intro, point×3, summary, doctor の順")
         for i, s in enumerate(post["slides"], 2):
-            if s.get("kind") not in ("intro", "point", "summary", "doctor"): out.append(f"{i}枚目: kindの名前が違います")
-            if s["kind"] == "point" and not all(s.get(x) for x in ("no", "body", "ok", "ng")): out.append(f"{i}枚目: no, body, ok, ng が必要")
+            k = s.get("kind")
+            if k != "intro": over(f"{i}枚目の見出し", s.get("heading"), 11)
+            if k == "point":
+                over(f"{i}枚目のbody", s.get("body"), 46); over(f"{i}枚目のok", s.get("ok"), 18); over(f"{i}枚目のng", s.get("ng"), 18)
+            elif len(s.get("points", [])) != 3: out.append(f"{i}枚目: pointsは3つ")
+            elif k == "intro" and sum(len(plain(p)) for p in s["points"]) > 115: out.append(f"{i}枚目: 導入は合計115文字まで")
+            elif k in ("summary", "doctor"):
+                over(f"{i}枚目のlead", s.get("lead"), 21)
+                for p in s["points"]: over(f"{i}枚目の項目", p, 17)
         return out + (["キャプションは2200文字まで"] if len(full_caption(post)) > 2200 else [])
     for i, s in enumerate(post["slides"], 2):
         if s.get("kind", "check") not in ("check", "steps", "avoid", "doctor"): out.append(f"{i}枚目: kindの名前が違います")

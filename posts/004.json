@@ -1,0 +1,100 @@
+{
+ "id": "004",
+ "publish_at": "2026-12-17T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/30",
+ "cover": {
+  "eyebrow": "デリケートゾーンの",
+  "title": [
+   "石けん",
+   "どこを見て",
+   "選んでる？"
+  ],
+  "sub": "洗い方のコツもご紹介",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "lead": "",
+   "photo": 5,
+   "points": [
+    "「**体用の石けん**で洗ったらダメ？」",
+    "実は、洗ってはいけない、というわけではありません。",
+    "大切なのは、**しっかり泡立てて、外側をやさしく洗うこと**。選び方と合わせて見ていきましょう。"
+   ]
+  },
+  {
+   "kind": "point",
+   "no": "1",
+   "heading": "表示を見る",
+   "lead": "",
+   "photo": 1,
+   "points": [],
+   "body": "刺激が気になる方は、肌あたりの**やわらかいもの**を選ぶのもひとつです。",
+   "ok": "弱酸性・無香料などの表示",
+   "ng": "合わないのに使い続ける"
+  },
+  {
+   "kind": "point",
+   "no": "2",
+   "heading": "よく泡立てる",
+   "lead": "",
+   "photo": 2,
+   "points": [],
+   "body": "手や泡立てネットで**たっぷりの泡**に。外側にのせて洗います。",
+   "ok": "手のひらや指の腹で洗う",
+   "ng": "ナイロンタオルやスポンジ"
+  },
+  {
+   "kind": "point",
+   "no": "3",
+   "heading": "流して、ふく",
+   "lead": "",
+   "photo": 3,
+   "points": [],
+   "body": "泡が残らないよう、**ぬるま湯**で。洗うのは、ほどほどで大丈夫。",
+   "ok": "タオルで押さえてふく",
+   "ng": "熱いお湯、洗いすぎ"
+  },
+  {
+   "kind": "summary",
+   "heading": "お風呂のチェックリスト",
+   "lead": "保存して、今夜のお風呂で。",
+   "points": [
+    "石けんの表示を確かめた",
+    "泡立ててから洗った",
+    "押さえるようにふいた"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは婦人科へ",
+   "lead": "石けんは、症状を治すものではありません。",
+   "points": [
+    "かゆみや痛みが続く",
+    "おりものが明らかに変わった",
+    "不正出血や発熱がある"
+   ],
+   "photo": 4
+  }
+ ],
+ "caption": "デリケートゾーンの石けん、何を基準に選んでいますか？\n\n実は、石けん選びと同じくらい大切なのが「洗い方」。\nよく泡立てて、外側だけを、手でそっと。\n\n今使っている石けんの表示も、今夜チェックしてみてください。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "「治すことはできません」は、商品の効能を否定する表現として入れています。"
+ ],
+ "photo_prompt": "A Japanese woman in her thirties in a cream linen shirt holding a plain round bar of soap in her open palms and looking at it with a curious, gentle smile, bright bathroom",
+ "style": "story",
+ "photo_intro": "A Japanese woman in her thirties browsing plain unbranded bottles on a wooden shelf in a bright small shop, curious expression, side view",
+ "photo_tiles": [
+  "a woman's hand holding a blank white bottle and turning it to look at its plain back in soft daylight",
+  "a foaming net full of thick white lather squeezed in a woman's hands above a basin",
+  "a fluffy white towel being gently pressed by a woman's hands beside a washbasin",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat in a bright clinic room"
+ ],
+ "question": [
+  "今使っている",
+  "石けんの表示",
+  "見てみませんか"
+ ]
+}

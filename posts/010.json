@@ -1,0 +1,98 @@
+{
+ "id": "010",
+ "publish_at": "2026-12-19T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/articles/105",
+ "cover": {
+  "eyebrow": "イメージで選んでいませんか",
+  "title": [
+   "オーガニック",
+   "なら",
+   "安心？"
+  ],
+  "sub": "成分表示の見方",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "lead": "",
+   "photo": 5,
+   "points": [
+    "「オーガニックなら、**肌にやさしいはず**」",
+    "そう思って選んだこと、ありませんか？",
+    "植物由来でも、**肌に合うかは人それぞれ**。言葉のイメージより、見てほしいところがあります。"
+   ]
+  },
+  {
+   "kind": "point",
+   "no": "1",
+   "heading": "言葉で決めない",
+   "lead": "",
+   "photo": 1,
+   "points": [],
+   "body": "「オーガニック」は、**刺激の少なさを保証する言葉**ではありません。",
+   "ok": "肌に合うかどうかで選ぶ",
+   "ng": "イメージだけで選ぶ"
+  },
+  {
+   "kind": "point",
+   "no": "2",
+   "heading": "成分を見る",
+   "lead": "",
+   "photo": 2,
+   "points": [],
+   "body": "香料、着色料、アルコール。**気になる成分**がないか見てみましょう。",
+   "ok": "「無添加」の中身も確かめる",
+   "ng": "表示を見ずに買う"
+  },
+  {
+   "kind": "point",
+   "no": "3",
+   "heading": "小さく試す",
+   "lead": "",
+   "photo": 3,
+   "points": [],
+   "body": "植物の香りが強い商品も。**小さいサイズ**から試すのがおすすめです。",
+   "ok": "続けやすい価格と容量",
+   "ng": "いきなり大容量を買う"
+  },
+  {
+   "kind": "summary",
+   "heading": "ラベルのチェックリスト",
+   "lead": "保存して、お買い物のときに。",
+   "points": [
+    "洗う用か保湿用かを決めた",
+    "気になる成分を確かめた",
+    "小さいサイズから試す"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは婦人科へ",
+   "lead": "合わないと感じたら、使用をやめましょう。",
+   "points": [
+    "赤みやかゆみが続く",
+    "おりものがいつもと違う",
+    "生理以外の出血がある"
+   ],
+   "photo": 4
+  }
+ ],
+ "caption": "「オーガニックだから安心」と、つい思っていませんか？\n\n植物由来でも、肌に合うかどうかは人それぞれ。\n大切なのは、言葉のイメージより成分表示です。\n\n今使っているもの、裏側のラベルを見たことはありますか？\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [],
+ "photo_prompt": "A Japanese woman in her thirties in a sage green linen dress holding a blank amber bottle up to the light and examining it with a curious tilted head",
+ "style": "story",
+ "photo_intro": "A Japanese woman in her thirties at a small organic market stall among fresh herbs and flowers, holding a blank bottle, soft smile",
+ "photo_tiles": [
+  "fresh herbs, chamomile flowers and a blank amber bottle on pale stone",
+  "a round wooden-handled magnifying glass resting beside a blank white bottle on linen",
+  "three tiny blank sample bottles in a row on a ceramic tray beside a leaf",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat in a bright clinic room"
+ ],
+ "question": [
+  "裏のラベル、",
+  "見たことは",
+  "ありますか？"
+ ]
+}

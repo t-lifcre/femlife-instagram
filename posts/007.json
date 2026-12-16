@@ -1,0 +1,98 @@
+{
+ "id": "007",
+ "publish_at": "2026-12-18T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/106",
+ "cover": {
+  "eyebrow": "外出先のムレ、どうしてる？",
+  "title": [
+   "バッグに",
+   "1枚",
+   "入れておく。"
+  ],
+  "sub": "フェムケアシートの選び方",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "lead": "",
+   "photo": 5,
+   "points": [
+    "生理中のお出かけや、汗をかいた日。",
+    "「**いま、シャワーを浴びられたら…**」と思うこと、ありませんか？",
+    "そんなときの味方が、**フェムケアシート**。選び方と使い方をまとめました。"
+   ]
+  },
+  {
+   "kind": "point",
+   "no": "1",
+   "heading": "4つを見て選ぶ",
+   "lead": "",
+   "photo": 1,
+   "points": [],
+   "body": "**香り・流せるか・個包装・厚み**。この4つを見て選びましょう。",
+   "ok": "使う場面を思い浮かべる",
+   "ng": "流せるか確かめずに買う"
+  },
+  {
+   "kind": "point",
+   "no": "2",
+   "heading": "そっとふく",
+   "lead": "",
+   "photo": 2,
+   "points": [],
+   "body": "**こすらず、そっと**。外側の汗や汚れだけをふき取ります。",
+   "ok": "前から後ろへ",
+   "ng": "腟の中をふく、こする"
+  },
+  {
+   "kind": "point",
+   "no": "3",
+   "heading": "正しく捨てる",
+   "lead": "",
+   "photo": 3,
+   "points": [],
+   "body": "流せるタイプはトイレへ、**流せないタイプはゴミ箱へ**。",
+   "ok": "表示を見てから捨てる",
+   "ng": "流せないものを流す"
+  },
+  {
+   "kind": "summary",
+   "heading": "お出かけ前のチェック",
+   "lead": "保存して、次のお出かけに。",
+   "points": [
+    "シートをバッグに入れた",
+    "流せるタイプか確かめた",
+    "帰ったら、お風呂で洗う"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは婦人科へ",
+   "lead": "ふき取って様子を見続けないでください。",
+   "points": [
+    "おりものが緑・黄・茶色",
+    "強いにおい、急な量の増加",
+    "強いかゆみや不正出血"
+   ],
+   "photo": 4
+  }
+ ],
+ "caption": "外出先のムレや汗、どうしていますか？\n\nバッグにフェムケアシートを1枚入れておくと、シャワーを浴びられない日も気分が変わります。\n\n選ぶときは「香り・流せるか・個包装・厚み」の4つをチェック。\n次のお出かけの前に、保存しておいてくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [],
+ "photo_prompt": "A Japanese woman in her late twenties in a beige trench coat with a cream canvas tote bag on her shoulder, smiling brightly as she sets out, soft city light",
+ "style": "story",
+ "photo_intro": "Two Japanese women in their late twenties walking side by side outdoors in spring light with tote bags, chatting and smiling",
+ "photo_tiles": [
+  "an open cream tote bag on a wooden bench with a small linen pouch and a plain unbranded pack of tissues inside",
+  "a woman's hand pulling one white tissue from a plain unbranded soft pack, close-up",
+  "a small clean waste bin and a potted plant in a bright minimal powder room",
+  "a Japanese woman in her twenties talking calmly with a female doctor in a white coat in a bright clinic room"
+ ],
+ "question": [
+  "バッグの中に",
+  "いつも入れて",
+  "いるものは？"
+ ]
+}

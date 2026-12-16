@@ -34,6 +34,8 @@ NG = '<svg viewBox="0 0 46 46"><path d="M8 8l30 30M38 8L8 38" stroke="#6f6155" s
 
 def pic(post, name):
     f = ROOT / "photos" / f"{post['id']}{name}.jpg"
+    if not f.exists():  # 写真が作れなかったときは淡い無地にして、投稿を止めない
+        return "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Crect width='10' height='10' fill='%23ecd9cf'/%3E%3C/svg%3E"
     return "data:image/jpeg;base64," + base64.b64encode(f.read_bytes()).decode()
 
 
@@ -46,7 +48,7 @@ def mark(t):
 def pages(post):
     n, brand, c = len(post["slides"]) + 2, e(CONFIG["brand"]), post["cover"]
     foot = lambda i: f'<div class="foot"><span>{brand}</span><span>{i}/{n}　次へ →</span></div>'
-    title = "<br>".join(f'<span class="{"key" if i == c.get("highlight", 0) else ""}">{e(t)}</span>' for i, t in enumerate(c["title"]))
+    title = "<br>".join(f'<span{f" class=key style=font-size:{min(236, 900 // len(t))}px" if i == c.get("highlight", 0) else ""}>{e(t)}</span>' for i, t in enumerate(c["title"]))
     yield "cover", (f'<img class="photo" src="{pic(post, "")}"><div class="veil"></div><div class="page"><div class="eyebrow">{e(c["eyebrow"])}</div>'
                     f'<div class="title sf">{title}</div><div class="sub">{e(c["sub"])}</div></div>{foot(1)}')
     for i, s in enumerate(post["slides"], 2):
@@ -61,7 +63,7 @@ def pages(post):
         elif k == "doctor":
             body = f'<div class="h sf">{e(s["heading"])}</div><div class="msg">{e(s["lead"])}</div><ul>{"".join(f"<li>{e(t)}</li>" for t in s["points"])}</ul>'
         else:
-            body = (f'<div class="h sf">{e(s["heading"])}</div><div class="msg">{e(s["lead"])}</div><div class="strip">{"".join(f"<img src='{pic(post, "-" + str(j))}'>" for j in (1, 2, 3))}</div>'
+            body = (f'<div class="h sf">{e(s["heading"])}</div><div class="msg">{e(s["lead"])}</div><div class="strip">{"".join(f"<img src=\"{pic(post, '-' + str(j))}\">" for j in (1, 2, 3))}</div>'
                     f'<div class="list">{"".join(f"<div><i></i><span class=w>{e(t)}</span></div>" for t in s["points"])}</div>')
         yield k, (f'{top}<div class="sheet">{body}</div>' if top else f'<div class="page">{body}</div>') + foot(i)
     yield "cover", (f'<img class="photo" src="{pic(post, "")}"><div class="veil"></div><div class="page"><div class="eyebrow">コメントで教えてください</div>'

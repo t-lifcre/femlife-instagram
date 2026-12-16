@@ -1,0 +1,98 @@
+{
+ "id": "008",
+ "publish_at": "2026-12-19T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/50",
+ "cover": {
+  "eyebrow": "乾燥が気になる季節に",
+  "title": [
+   "オイル選び",
+   "見るのは",
+   "3つだけ。"
+  ],
+  "sub": "はじめてでも迷わない",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "lead": "",
+   "photo": 5,
+   "points": [
+    "冬は、顔も手もカサカサ…。",
+    "実は、**デリケートゾーンの乾燥**が気になるという方もいます。",
+    "そんなときの選択肢が、**フェムケアオイル**。選ぶときに見るのは、3つだけです。"
+   ]
+  },
+  {
+   "kind": "point",
+   "no": "1",
+   "heading": "専用かどうか",
+   "lead": "",
+   "photo": 1,
+   "points": [],
+   "body": "顔用や体用は、**使う部位の案内**が違います。まずは表示を確かめて。",
+   "ok": "デリケートゾーン用を選ぶ",
+   "ng": "顔や体用を代わりに使う"
+  },
+  {
+   "kind": "point",
+   "no": "2",
+   "heading": "成分と香り",
+   "lead": "",
+   "photo": 2,
+   "points": [],
+   "body": "香りが強いと感じるなら、**無香料**も選べます。",
+   "ok": "成分と注意書きを読む",
+   "ng": "赤みが出ても使い続ける"
+  },
+  {
+   "kind": "point",
+   "no": "3",
+   "heading": "使い心地",
+   "lead": "",
+   "photo": 3,
+   "points": [],
+   "body": "さらっとしたオイルか、こっくりしたバームか。**続けやすさ**で選びましょう。",
+   "ok": "少量を、外側になじませる",
+   "ng": "たくさん塗れば早い、と思う"
+  },
+  {
+   "kind": "summary",
+   "heading": "オイル選びのチェック",
+   "lead": "保存して、お買い物のときに。",
+   "points": [
+    "デリケートゾーン用だった",
+    "成分と香りを確かめた",
+    "続けられる使い心地だった"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "受診を考えるとき",
+   "lead": "オイルは、症状を治すものではありません。",
+   "points": [
+    "かゆみやかさつきが続く",
+    "におい、おりものの変化",
+    "出血や痛みがある"
+   ],
+   "photo": 4
+  }
+ ],
+ "caption": "空気が乾く季節。顔や手だけでなく、デリケートゾーンの乾燥が気になる方もいるのでは。\n\nオイルを選ぶときは「専用かどうか・成分・使い心地」の3つをチェック。\n顔や体用のものを代わりに使うのは避けましょう。\n\nさらっと派？こっくり派？好みの使い心地を教えてください。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [],
+ "photo_prompt": "A Japanese woman in her forties in an ivory turtleneck sweater holding a small clear blank dropper bottle of golden oil near her cheek, elegant warm smile",
+ "style": "story",
+ "photo_intro": "A Japanese woman in her forties wrapped in a wool blanket on an armchair beside a frosty window, warming her hands around a cup, gentle smile",
+ "photo_tiles": [
+  "a clear blank glass dropper bottle of golden oil on a linen cloth with olive leaves",
+  "a woman's hand holding a blank amber bottle near a sprig of chamomile on a wooden table",
+  "golden oil dripping from a glass dropper onto a woman's fingertips, close-up",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat in a bright clinic room"
+ ],
+ "question": [
+  "さらっと派？",
+  "こっくり派？",
+  "教えてください"
+ ]
+}

@@ -4,7 +4,6 @@ import json, re, sys
 from datetime import datetime, timedelta, timezone
 import anthropic, requests
 from bs4 import BeautifulSoup
-from art import PALETTES, SCENES
 from common import CONFIG, ROOT, errors, warnings
 
 JST = timezone(timedelta(hours=9))
@@ -19,18 +18,22 @@ RULES = """あなたは日本のフェムケア通販サイト「フェムライ
 - 体の症状に触れるテーマでは、最後の本文スライドを受診の目安にする
 - 専門家の監修があるかのように書かない
 
-文字数(厳守): cover.titleは1行7文字以内で最大3行、eyebrow 14文字、sub 22文字。
-slidesは4〜6枚、heading 14文字、lead 50文字、pointsは2〜4個で各30文字以内。
+構成は全8枚。表紙→導入(intro)→ポイント3つ(point)→チェックリスト(summary)→受診の目安(doctor)→問いかけ(question)。
+- 表紙: 思わず開きたくなる短い言葉。不安をあおらない。coverのtitleは3行(各7文字以内)、いちばん大きく見せる行(5文字以内が理想)の番号(0〜2)をhighlightに。eyebrow 14文字、sub 14文字以内
+- intro: 読者の心の声から始め、共感し、これから話すことを伝える。pointsに3段落、合計115文字以内。大事な言葉を**で囲む
+- point: heading 11文字、body 46文字(1か所を**で囲む)、ok と ng は各18文字以内で対比させる。本文に根拠があることだけ書く
+- summary: 保存して使えるチェックリスト。lead 21文字、pointsは3つ、各17文字以内
+- doctor: 受診を考える変化。lead 21文字、pointsは3つ、各17文字以内。本文に書かれた目安だけを使う
+- question: コメントしたくなる問いかけを3行、各8文字以内
 captionは250〜400文字で、最後に「▼くわしい記事と商品は、プロフィールのリンクから」と
 「※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。」を入れる。ハッシュタグは付けない。
 review_notesには、人に確認してほしい点を書く。
 
-slidesのkindは内容に合わせて選ぶ: steps(手順・順番のある項目) / check(ポイント) / avoid(避けたいこと) / doctor(受診の目安)。
-pointsは18文字以内だと1行に収まり読みやすい。同じkindばかり続けない。
-sceneは表紙の絵: wash(泡とソープ) oil(オイルとクリーム) items(用品いろいろ) towel(タオル) breeze(洗濯物・通気) pouch(外出用ポーチ) label(成分表示) pad(布ナプキン) calendar(生理周期)。
-商品ページの場合: 宣伝だと分かるようeyebrowを「商品紹介」にし、価格を書くなら「時点」を添え、review_notesに表記確認を求める。
-photo_promptは表紙に使う静物写真の内容を英語1文で書く(置く物と素材だけ。ラベルなしの容器、布、植物、泡など)。人物・体・医療器具・ブランド名・文字は入れない。
-商品ページの場合はphoto_promptを空文字にする(実物と違う商品画像を作らないため)。
+写真の指示は英語で書く。架空の成人で、服を着た自然な日常の場面にする。ブランド名・文字・医療器具・露出は入れない。容器は無地(blank, unbranded)と書く。
+- photo_prompt: 表紙の人物1人。年代・服・しぐさ・表情を具体的に。投稿ごとに変える
+- photo_intro: 導入の横長写真。友人との会話、散歩、くつろぎなど
+- photo_tiles: 4つ。1〜3はポイント3つに対応する手元や物、4は白衣の女性医師と落ち着いて話す女性
+商品ページの場合: eyebrowを「商品紹介」にし、実物と違う商品画像にならないよう写真に商品を描かず、使う場面の雰囲気だけにする。価格には「時点」を添え、review_notesに表記確認を求める。
 
 次の場合は原稿を作らず {"skip":"理由"} だけを返す:
 - 性行為や性的快感を主な目的とする内容・商品(Instagramの規定に触れるおそれがあるため)
@@ -38,7 +41,9 @@ photo_promptは表紙に使う静物写真の内容を英語1文で書く(置く
 - 本文の情報が少なく、役に立つ投稿にならない
 
 それ以外は次の形のJSONだけを返す:
-{"scene":"","photo_prompt":"","cover":{"eyebrow":"","title":["",""],"sub":""},"slides":[{"kind":"","heading":"","lead":"","points":["",""]}],"caption":"","review_notes":[""]}"""
+{"photo_prompt":"","photo_intro":"","photo_tiles":["","","",""],"cover":{"eyebrow":"","title":["","",""],"sub":"","highlight":0},
+"slides":[{"kind":"intro","heading":"はじめに","points":["","",""]},{"kind":"point","heading":"","body":"","ok":"","ng":""},{"kind":"point","heading":"","body":"","ok":"","ng":""},{"kind":"point","heading":"","body":"","ok":"","ng":""},{"kind":"summary","heading":"","lead":"","points":["","",""]},{"kind":"doctor","heading":"","lead":"","points":["","",""]}],
+"question":["","",""],"caption":"","review_notes":[""]}"""
 
 
 def page_text(url):
@@ -63,7 +68,11 @@ def draft(client, topic, made):
             post = json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
             if post.get("skip"):
                 return str(post["skip"])
-            post.update(palette=topic["palette"], id=topic["id"], publish_at=topic["publish_at"], source=topic["source"])
+            for k, sl in enumerate(post["slides"]):
+                sl.setdefault("lead", ""); sl.setdefault("points", [])
+                sl["photo"] = {0: 5, 5: 4}.get(k, k)
+                if sl.get("kind") == "point": sl["no"] = str(k)
+            post.update(style="story", id=topic["id"], publish_at=topic["publish_at"], source=topic["source"])
             problems = errors(post) + warnings(post)
             fatal = errors(post)
         except (ValueError, KeyError, TypeError) as ex:
@@ -119,7 +128,7 @@ def main():
     for t in candidates({p["source"] for p in posts} | set(skipped))[:want * 3]:
         if count == want or len(failed) >= 3:
             break
-        t.update(id=f"{number + 1:03d}", palette=list(PALETTES)[(number + 1) % len(PALETTES)], publish_at="")
+        t.update(id=f"{number + 1:03d}", publish_at="")
         try:
             post = draft(client, t, made)
         except Exception as ex:

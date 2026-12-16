@@ -1,0 +1,100 @@
+{
+ "id": "003",
+ "publish_at": "2026-12-17T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/articles/73",
+ "cover": {
+  "eyebrow": "人に聞きにくい、ニオイの話",
+  "title": [
+   "ニオイ",
+   "洗いすぎて",
+   "いませんか"
+  ],
+  "sub": "セルフケアと受診の目安",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "lead": "",
+   "photo": 5,
+   "points": [
+    "「もしかして、**においが気になる**かも…」",
+    "そう思うと、つい何度も洗いたくなりますよね。",
+    "でも、**洗いすぎは逆に負担**になることも。まずは、3つのことを見直してみましょう。"
+   ]
+  },
+  {
+   "kind": "point",
+   "no": "1",
+   "heading": "においは自然",
+   "lead": "",
+   "photo": 1,
+   "points": [],
+   "body": "おりものは、もともと**かすかに甘酸っぱい**ことが多いもの。",
+   "ok": "少しのにおいは、自然なこと",
+   "ng": "強く洗って消そうとする"
+  },
+  {
+   "kind": "point",
+   "no": "2",
+   "heading": "外側だけ洗う",
+   "lead": "",
+   "photo": 2,
+   "points": [],
+   "body": "よく泡立てて、**外側だけ**をやさしく。ひだの間は、指の腹でそっと。",
+   "ok": "ぬるま湯で、しっかり流す",
+   "ng": "腟の中まで洗う"
+  },
+  {
+   "kind": "point",
+   "no": "3",
+   "heading": "ムレを防ぐ",
+   "lead": "",
+   "photo": 3,
+   "points": [],
+   "body": "長時間つけたままのナプキンや、下着の**ムレ**にも気をつけて。",
+   "ok": "ナプキンはこまめに交換",
+   "ng": "ムレたまま過ごす"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、明日も見返してください。",
+   "points": [
+    "外側だけをやさしく洗った",
+    "ナプキンをこまめに替えた",
+    "通気性のよい下着を選んだ"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は婦人科へ",
+   "lead": "いつもと違うと感じたら、早めに。",
+   "points": [
+    "おりものが茶・黄・緑色",
+    "強いにおい、急な量の増加",
+    "生理以外の時期の出血"
+   ],
+   "photo": 4
+  }
+ ],
+ "caption": "なかなか人に聞けない、デリケートゾーンのニオイのこと。\n\n実は、少しにおいがあるのは自然なこと。\nまずは「洗いすぎ」と「ムレ」を見直してみませんか。\n\n受診の目安も、最後にまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "受診の目安を含むため、専門家の確認をおすすめします。"
+ ],
+ "photo_prompt": "A Japanese woman in her late twenties in a pale blue cotton shirt standing beside an open window with her hair moving lightly in the breeze, eyes closed, calm and refreshed expression",
+ "style": "story",
+ "photo_intro": "a Japanese woman in her thirties in a beige cardigan sitting on the edge of a bed in morning light, thoughtful expression, one hand lightly touching her chin",
+ "photo_tiles": [
+  "a small vase of white flowers and a glass of water on a sunlit wooden table",
+  "a woman's hands rubbing a ball of white lather between the palms over a ceramic basin",
+  "white cotton laundry swaying on a clothesline in soft sunshine",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "question": [
+  "見直したいのは",
+  "洗い方？",
+  "それともムレ？"
+ ]
+}
