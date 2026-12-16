@@ -45,7 +45,17 @@ def next_due(log, now):
     return min(due, key=lambda p: datetime.fromisoformat(p["publish_at"]), default=None)
 
 
+def check_connection():
+    """投稿せずに、トークンとアカウントIDが正しいかだけ確かめる"""
+    if not (os.environ.get("IG_USER_ID") and os.environ.get("IG_ACCESS_TOKEN")):
+        print("接続: IG_USER_ID または IG_ACCESS_TOKEN が未登録です。")
+        return
+    print("接続OK: @" + api("GET", os.environ["IG_USER_ID"], fields="username").get("username", "(名前なし)"))
+
+
 def main():
+    if "--publish" not in sys.argv:
+        check_connection()
     log = json.loads(LOG.read_text("utf-8")) if LOG.exists() else {}
     post = next_due(log, datetime.now(timezone.utc))
     if not post:
