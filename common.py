@@ -22,20 +22,29 @@ def full_caption(post):
 def texts(post):
     yield "表紙", " ".join([post["cover"]["eyebrow"], "".join(post["cover"]["title"]), post["cover"]["sub"]])
     for i, s in enumerate(post["slides"], 2):
-        yield f"{i}枚目", " ".join([s["heading"], s["lead"], *s["points"]])
+        yield f"{i}枚目", " ".join([s["heading"], s["lead"], s.get("body", ""), s.get("ok", ""), *s["points"]])
     yield "キャプション", post["caption"]
 
 
 def errors(post):
     """直さないと画像が崩れる、または投稿できない問題"""
     out, c = [], post["cover"]
-    if not 1 <= len(c["title"]) <= 3 or any(len(t) > 8 for t in c["title"]):
-        out.append("表紙タイトルは8文字以内×3行まで")
+    if not 1 <= len(c["title"]) <= 3 or any(len(t) > 7 for t in c["title"]):
+        out.append("表紙タイトルは7文字以内×3行まで")
     if len(c["eyebrow"]) > 14 or len(c["sub"]) > 22:
         out.append("表紙の小見出しは14文字、サブは22文字まで")
     if not 3 <= len(post["slides"]) <= 8:
         out.append("本文スライドは3〜8枚")
+    from art import PALETTES, SCENES
+    if post.get("scene", SCENES[0]) not in SCENES or post.get("palette", "rose") not in PALETTES:
+        out.append("sceneかpaletteの名前が違います")
+    if post.get("style") == "story":
+        for i, s in enumerate(post["slides"], 2):
+            if s.get("kind") not in ("intro", "point", "summary", "doctor"): out.append(f"{i}枚目: kindの名前が違います")
+            if s["kind"] == "point" and not all(s.get(x) for x in ("no", "body", "ok", "ng")): out.append(f"{i}枚目: no, body, ok, ng が必要")
+        return out + (["キャプションは2200文字まで"] if len(full_caption(post)) > 2200 else [])
     for i, s in enumerate(post["slides"], 2):
+        if s.get("kind", "check") not in ("check", "steps", "avoid", "doctor"): out.append(f"{i}枚目: kindの名前が違います")
         if len(s["heading"]) > 14: out.append(f"{i}枚目: 見出しは14文字まで")
         if len(s["lead"]) > 50: out.append(f"{i}枚目: リードは50文字まで")
         if not 2 <= len(s["points"]) <= 4: out.append(f"{i}枚目: 項目は2〜4個")

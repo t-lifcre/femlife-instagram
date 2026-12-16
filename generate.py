@@ -1,8 +1,13 @@
-"""topics.json の未作成テーマから、Claudeで原稿を作る。結果の要約を review.md に書く。"""
-import json, sys
+"""まだ投稿にしていない自社の記事・商品から、Claudeで原稿を作る。結果の要約を review.md に書く。
+優先したいテーマがあれば topics.json に書く(なければサイトマップから自動で選ぶ)。"""
+import json, re, sys
+from datetime import datetime, timedelta, timezone
 import anthropic, requests
 from bs4 import BeautifulSoup
+from art import PALETTES, SCENES
 from common import CONFIG, ROOT, errors, warnings
+
+JST = timezone(timedelta(hours=9))
 
 RULES = """あなたは日本のフェムケア通販サイト「フェムライフ」のInstagram編集者です。
 渡された自社ページの本文だけを根拠に、保存したくなるカルーセル投稿の原稿を作ります。
@@ -14,14 +19,26 @@ RULES = """あなたは日本のフェムケア通販サイト「フェムライ
 - 体の症状に触れるテーマでは、最後の本文スライドを受診の目安にする
 - 専門家の監修があるかのように書かない
 
-文字数(厳守): cover.titleは1行8文字以内で最大3行、eyebrow 14文字、sub 22文字。
+文字数(厳守): cover.titleは1行7文字以内で最大3行、eyebrow 14文字、sub 22文字。
 slidesは4〜6枚、heading 14文字、lead 50文字、pointsは2〜4個で各30文字以内。
 captionは250〜400文字で、最後に「▼くわしい記事と商品は、プロフィールのリンクから」と
 「※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。」を入れる。ハッシュタグは付けない。
 review_notesには、人に確認してほしい点を書く。
 
-次の形のJSONだけを返す:
-{"cover":{"eyebrow":"","title":["",""],"sub":""},"slides":[{"heading":"","lead":"","points":["",""]}],"caption":"","review_notes":[""]}"""
+slidesのkindは内容に合わせて選ぶ: steps(手順・順番のある項目) / check(ポイント) / avoid(避けたいこと) / doctor(受診の目安)。
+pointsは18文字以内だと1行に収まり読みやすい。同じkindばかり続けない。
+sceneは表紙の絵: wash(泡とソープ) oil(オイルとクリーム) items(用品いろいろ) towel(タオル) breeze(洗濯物・通気) pouch(外出用ポーチ) label(成分表示) pad(布ナプキン) calendar(生理周期)。
+商品ページの場合: 宣伝だと分かるようeyebrowを「商品紹介」にし、価格を書くなら「時点」を添え、review_notesに表記確認を求める。
+photo_promptは表紙に使う静物写真の内容を英語1文で書く(置く物と素材だけ。ラベルなしの容器、布、植物、泡など)。人物・体・医療器具・ブランド名・文字は入れない。
+商品ページの場合はphoto_promptを空文字にする(実物と違う商品画像を作らないため)。
+
+次の場合は原稿を作らず {"skip":"理由"} だけを返す:
+- 性行為や性的快感を主な目的とする内容・商品(Instagramの規定に触れるおそれがあるため)
+- 渡した「作成済みの投稿」と内容がほとんど同じになる
+- 本文の情報が少なく、役に立つ投稿にならない
+
+それ以外は次の形のJSONだけを返す:
+{"scene":"","photo_prompt":"","cover":{"eyebrow":"","title":["",""],"sub":""},"slides":[{"kind":"","heading":"","lead":"","points":["",""]}],"caption":"","review_notes":[""]}"""
 
 
 def page_text(url):
@@ -36,14 +53,17 @@ def page_text(url):
     return text[:15000]
 
 
-def draft(client, topic):
-    msgs = [{"role": "user", "content": f"テーマ: {topic['theme']}\n\n<page>\n{page_text(topic['source'])}\n</page>"}]
+def draft(client, topic, made):
+    """原稿を返す。投稿に向かないページなら理由(文字列)を返す。"""
+    msgs = [{"role": "user", "content": f"テーマ: {topic.get('theme') or 'ページの内容から決める'}\n\n作成済みの投稿:\n" + "\n".join(made) + f"\n\n<page>\n{page_text(topic['source'])}\n</page>"}]
     for _ in range(3):
         res = client.messages.create(model=CONFIG["claude_model"], max_tokens=8000, system=RULES, messages=msgs)
         raw = "".join(b.text for b in res.content if b.type == "text")
         try:
             post = json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
-            post.update(id=topic["id"], publish_at=topic["publish_at"], source=topic["source"])
+            if post.get("skip"):
+                return str(post["skip"])
+            post.update(palette=topic["palette"], id=topic["id"], publish_at=topic["publish_at"], source=topic["source"])
             problems = errors(post) + warnings(post)
             fatal = errors(post)
         except (ValueError, KeyError, TypeError) as ex:
@@ -58,28 +78,71 @@ def draft(client, topic):
     return post  # 要確認表現だけが残った場合は、レビューで人が判断する
 
 
+def candidates(used):
+    """優先テーマ → 記事3:商品1 の割合でサイトマップから選ぶ"""
+    first = [t for t in json.loads((ROOT / "topics.json").read_text("utf-8")) if t["source"] not in used]
+    r = requests.get(CONFIG["sitemap"], timeout=30)
+    r.raise_for_status()
+    seen = used | {t["source"] for t in first}
+    urls = [u for u in dict.fromkeys(re.findall(r"https://www\.fem-life\.jp/(?:articles|item)/\d+", r.text)) if u not in seen]
+    arts, items = [u for u in urls if "/articles/" in u], [u for u in urls if "/item/" in u]
+    while arts or items:
+        first += [{"source": u} for u in arts[:3] + items[:1]]
+        arts, items = arts[3:], items[1:]
+    return first
+
+
+def free_slots(posts, now):
+    """最後の予定より後の投稿枠を順に返す"""
+    last = max([datetime.fromisoformat(p["publish_at"]) for p in posts] + [now])
+    day = last.astimezone(JST).replace(hour=0, minute=0, second=0, microsecond=0)
+    while True:
+        for s in CONFIG["slots"]:
+            h, m = map(int, s.split(":"))
+            if day.replace(hour=h, minute=m) > last:
+                yield day.replace(hour=h, minute=m)
+        day += timedelta(days=1)
+
+
 def main():
-    todo = [t for t in json.loads((ROOT / "topics.json").read_text("utf-8")) if not (ROOT / "posts" / f"{t['id']}.json").exists()]
-    todo = todo[:CONFIG["drafts_per_run"]]
-    if not todo:
-        print("未作成のテーマはありません。topics.json に追加してください。")
+    posts = [json.loads(p.read_text("utf-8")) for p in [*(ROOT / "posts").glob("*.json"), *(ROOT / "drafts").glob("*.json")]]
+    done = json.loads((ROOT / "published.json").read_text("utf-8"))
+    skipped = json.loads((ROOT / "skipped.json").read_text("utf-8"))
+    stock = sum(p["id"] not in done for p in posts if (ROOT / "posts" / f"{p['id']}.json").exists())
+    want = min(CONFIG["drafts_per_run"], CONFIG["stock_max"] - stock)
+    if want <= 0:
+        print(f"在庫が{stock}本あるため、今回は作りません。")
         return
-    client, md, failed = anthropic.Anthropic(), ["内容を確認し、問題なければマージしてください。**マージ＝投稿の承認**です。\n"], []
-    for t in todo:
+    number = max([int(p["id"]) for p in posts] + [int(i) for i in done] + [0])
+    made = [f"- {''.join(p['cover']['title'])}（{p['cover']['sub']}）" for p in posts]
+    slots, client, failed, body, count = free_slots(posts, datetime.now(timezone.utc)), anthropic.Anthropic(), [], [], 0
+    for t in candidates({p["source"] for p in posts} | set(skipped))[:want * 3]:
+        if count == want or len(failed) >= 3:
+            break
+        t.update(id=f"{number + 1:03d}", palette=list(PALETTES)[(number + 1) % len(PALETTES)], publish_at="")
         try:
-            post = draft(client, t)
+            post = draft(client, t, made)
         except Exception as ex:
-            failed.append(f"- {t['id']} {t['theme']}: {ex}")
+            failed.append(f"- {t['source']}: {ex}")
             continue
+        if isinstance(post, str):
+            skipped[t["source"]] = post
+            continue
+        number, count = number + 1, count + 1
+        post["publish_at"] = next(slots).isoformat()
+        title = "".join(post["cover"]["title"])
+        made.append(f"- {title}（{post['cover']['sub']}）")
         (ROOT / "posts" / f"{t['id']}.json").write_text(json.dumps(post, ensure_ascii=False, indent=1) + "\n", "utf-8")
-        md.append(f"## {t['id']} {t['theme']}\n- 投稿予定: {t['publish_at']}\n- 元ページ: {t['source']}")
-        md += [f"- ⚠️ 表現の確認: {w}" for w in warnings(post)] + [f"- 確認: {n}" for n in post.get("review_notes", [])]
+        body.append(f"## {t['id']} {title}\n- 投稿予定: {post['publish_at']}\n- 元ページ: {t['source']}")
+        body += [f"- ⚠️ 表現の確認: {w}" for w in warnings(post)] + [f"- 確認: {n}" for n in post.get("review_notes", [])]
+    (ROOT / "skipped.json").write_text(json.dumps(skipped, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    md = ["内容を確認し、問題なければマージしてください。**マージ＝投稿の承認**です。\n", *body]
     if failed:
-        md += ["\n## 作成できなかったテーマ", *failed]
+        md += ["\n## 作成できなかったページ", *failed]
     (ROOT / "review.md").write_text("\n".join(md) + "\n", "utf-8")
     print("\n".join(md))
-    if len(failed) == len(todo):
-        sys.exit(1)
+    if not count:
+        sys.exit("原稿を1本も作れませんでした。")
 
 
 if __name__ == "__main__":

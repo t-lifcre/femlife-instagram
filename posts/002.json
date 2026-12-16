@@ -1,10 +1,101 @@
-{"id":"002","publish_at":"2027-01-14T20:00:00+09:00","source":"https://www.fem-life.jp/articles/113",
-"cover":{"eyebrow":"はじめての方へ","title":["フェムケア、","何から","始める？"],"sub":"今日からできる3つの基本"},
-"slides":[
-{"heading":"フェムケアって？","lead":"Feminine（女性）とCare（ケア）を合わせた言葉です。","points":["女性ならではの体の悩みや変化に向き合うこと","特別なことではなく、毎日のお手入れのひとつ"]},
-{"heading":"1. 洗う","lead":"外側を、泡でやさしく。","points":["ゴシゴシこすらない","腟の中までは洗わない"]},
-{"heading":"2. うるおす","lead":"乾燥が気になるときは、外側に保湿を。","points":["入浴後の清潔な肌に、少量をなじませる","合わないと感じたら使用をやめる"]},
-{"heading":"3. ムレをためない","lead":"下着と生理用品も見直してみましょう。","points":["通気性のよい下着を選ぶ","きつい服が続いたら、ゆったりした服の日も","生理用品はこまめに替える"]},
-{"heading":"続けるコツ","lead":"毎日必ず、という決まりはありません。","points":["自分が続けられるペースでOK","かゆみや痛みが続くときは婦人科へ"]}],
-"caption":"「フェムケアって聞くけど、何をすればいいの？」\n\nまずは「洗う・うるおす・ムレをためない」の3つから。\n全部やらなくても大丈夫。気になったものをひとつ、今日試してみてください。\n\nみなさんは、どれから始めますか？\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
-"review_notes":[]}
+{
+ "id": "002",
+ "publish_at": "2026-12-17T01:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/113",
+ "palette": "rose",
+ "scene": "items",
+ "cover": {
+  "eyebrow": "フェムケア、何から始める？",
+  "title": [
+   "まずは",
+   "この3つ",
+   "だけ。"
+  ],
+  "sub": "今夜のお風呂から試せます",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "lead": "",
+   "photo": 5,
+   "points": [
+    "「フェムケアって、**結局なにをすればいいの？**」",
+    "友だちにも、なかなか聞きにくいですよね。",
+    "難しいことは、ありません。**洗う・うるおす・ムレをためない**。まずはこの3つから始めてみましょう。"
+   ]
+  },
+  {
+   "kind": "point",
+   "no": "1",
+   "heading": "やさしく洗う",
+   "lead": "",
+   "photo": 1,
+   "points": [],
+   "body": "主役は、手ではなく**泡**。よく泡立てて、外側だけをそっと洗います。",
+   "ok": "指の腹で、なでるように",
+   "ng": "ゴシゴシこする、中まで洗う"
+  },
+  {
+   "kind": "point",
+   "no": "2",
+   "heading": "うるおす",
+   "lead": "",
+   "photo": 2,
+   "points": [],
+   "body": "乾燥が気になる日は、**お風呂上がり**に。清潔な肌に、やさしくなじませます。",
+   "ok": "少量を、外側の肌に",
+   "ng": "合わないのに使い続ける"
+  },
+  {
+   "kind": "point",
+   "no": "3",
+   "heading": "ムレをためない",
+   "lead": "",
+   "photo": 3,
+   "points": [],
+   "body": "下着は**通気性**で選ぶのがコツ。ゆったりした服の日もつくりましょう。",
+   "ok": "生理用品は、こまめに交換",
+   "ng": "きつい服で、ずっと過ごす"
+  },
+  {
+   "kind": "summary",
+   "heading": "今夜のチェックリスト",
+   "lead": "保存して、お風呂の前に見返してください。",
+   "points": [
+    "よく泡立てて、外側だけ洗った",
+    "乾燥が気になるところを保湿した",
+    "通気性のよい下着に着替えた"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは婦人科へ",
+   "lead": "お手入れで様子を見続けず、相談しましょう。",
+   "points": [
+    "かゆみや痛みが続く",
+    "おりものが急に変わった",
+    "生理以外の出血がある"
+   ],
+   "photo": 4
+  }
+ ],
+ "caption": "「フェムケアって聞くけど、何をすればいいの？」\n\nまずは「洗う・うるおす・ムレをためない」の3つから。\n毎日必ず、という決まりはありません。気になったものをひとつ、試してみてください。\n\nみなさんは、どれから始めますか？\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [],
+ "photo_prompt": "A Japanese woman in her early thirties just after a bath, wearing a thick white waffle bathrobe closed at the neck and a white towel wrapped around her hair, resting her cheek lightly on one hand and smiling warmly toward the camera, fresh natural skin, waist-up",
+ "ai_photo": true,
+ "style": "story",
+ "photo_tiles": [
+  "close-up of a woman's hands holding a mound of rich white foam above a white ceramic washbasin",
+  "close-up of a woman's hands scooping white cream from a small blank jar beside a folded towel",
+  "fresh cotton and linen clothes folded on a wooden chair beside an open window with a moving curtain",
+  "a Japanese woman in her thirties at a wooden table writing in a notebook with a cup of tea"
+ ],
+ "photo_intro": "Two Japanese women in their thirties, close friends, chatting and laughing together on a cream sofa with mugs of tea beside a sunny window",
+ "question": [
+  "3つのうち、",
+  "どれから",
+  "始めますか？"
+ ]
+}

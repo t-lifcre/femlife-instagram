@@ -1,6 +1,17 @@
 name: 2. 修正した原稿の画像を作り直す
 on:
   workflow_dispatch:   # 原稿を直したブランチを選んで実行
+    inputs:
+      ids:
+        description: "投稿の番号(例: 002 003)。空なら未公開の全件"
+        default: ""
+      new_photos:
+        description: "表紙の写真風画像もAIで作り直す(番号の指定が必要・費用がかかります)"
+        type: boolean
+        default: false
+      parts:
+        description: "作り直す写真(cover / intro / tiles)。空ならすべて"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -10,12 +21,19 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: |
+      - env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          IDS: ${{ inputs.ids }}
+          PARTS: ${{ inputs.parts }}
+          NEW_PHOTOS: ${{ inputs.new_photos }}
+        run: |
           sudo apt-get update && sudo apt-get install -y fonts-noto-cjk fonts-noto-cjk-extra
           pip install -r requirements.txt
           playwright install --with-deps chromium
-          python render.py
+          if [ "$NEW_PHOTOS" = "true" ]; then python photos.py $IDS; fi
+          python render.py $IDS
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add images
+          git add images posts
+          [ -d photos ] && git add photos
           git diff --cached --quiet || (git commit -m "画像を更新" && git push)

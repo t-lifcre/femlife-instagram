@@ -5,6 +5,21 @@
   "claude_model": "claude-sonnet-5-5",
   "graph_host": "https://graph.facebook.com",
   "graph_version": "v25.0",
-  "drafts_per_run": 3,
-  "hashtags": ["#フェムケア", "#フェムライフ", "#デリケートゾーンケア", "#セルフケア", "#女性のからだ"]
+  "drafts_per_run": 9,
+  "hashtags": [
+    "#フェムケア",
+    "#フェムライフ",
+    "#デリケートゾーンケア",
+    "#セルフケア",
+    "#女性のからだ"
+  ],
+  "stock_max": 21,
+  "slots": [
+    "07:30",
+    "12:10",
+    "20:00"
+  ],
+  "sitemap": "https://www.fem-life.jp/sitemap.xml",
+  "image_model": "gpt-image-2.6-sunburst",
+  "image_quality": "high"
 }

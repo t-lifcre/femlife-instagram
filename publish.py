@@ -84,7 +84,8 @@ def main():
             kids.append(api("POST", f"{ig}/media", image_url=u, is_carousel_item="true")["id"])
         for k in kids:
             wait_ready(k)
-        box = api("POST", f"{ig}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
+        label = {"is_ai_generated": "true"} if post.get("ai_photo") else {}
+        box = api("POST", f"{ig}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption, **label)["id"]
         wait_ready(box)
         media_id = api("POST", f"{ig}/media_publish", creation_id=box)["id"]
     log[post["id"]] = {"media_id": media_id, "published_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
