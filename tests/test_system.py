@@ -47,7 +47,7 @@ def set_date(i, d):
     p.write_text(json.dumps(o, ensure_ascii=False), "utf-8")
 
 
-for i in ("001", "002", "003"): set_date(i, "2999-01-01T00:00:00+09:00")
+for i in [p.stem for p in (tmp / "posts").glob("*.json")]: set_date(i, "2999-01-01T00:00:00+09:00")
 assert "ありません" in run("--publish") and not calls; print("OK 予定日前は投稿しない")
 set_date("001", "2020-01-01T00:00:00+09:00"); set_date("002", "2020-01-02T00:00:00+09:00")
 assert "確認のみ" in run() and not calls; print("OK 確認モードでは投稿しない")
@@ -62,16 +62,20 @@ run("--publish"); assert len(live) == 2 and set(json.loads((tmp / "published.jso
 sys.path.insert(0, str(tmp))
 good = json.loads((SRC / "posts" / "002.json").read_text("utf-8"))
 bad = json.loads(json.dumps(good)); bad["caption"] = "かゆみが治ります"
-answers = [bad, good]
+bad.pop("id"); answers = [{"skip": "対象外"}, bad, good, good]
 class Fake:
     def __init__(self): self.messages = self
     def create(self, **k):
         return types.SimpleNamespace(content=[types.SimpleNamespace(type="text", text=json.dumps(answers.pop(0), ensure_ascii=False))])
 import generate
 generate.page_text = lambda u: "本文"
-generate.CONFIG["drafts_per_run"] = 1
+generate.candidates = lambda used: [{"source": f"https://example.com/{i}"} for i in range(9)]
+generate.CONFIG["drafts_per_run"] = 2
 generate.anthropic.Anthropic = Fake
+last = max(int(p.stem) for p in (tmp / "posts").glob("*.json"))
+for p in (tmp / "posts").glob("*.json"): set_date(p.stem, "2030-01-01T12:10:00+09:00")
 os.chdir(tmp); generate.main()
-made = json.loads((tmp / "posts" / "004.json").read_text("utf-8"))
-assert made["publish_at"].startswith("2027-01-19") and "治" not in made["caption"].split("※")[0] and not answers
-print("OK NG表現を検出して書き直させ、原稿を保存")
+a, b = (json.loads((tmp / "posts" / f"{last + k:03d}.json").read_text("utf-8")) for k in (1, 2))
+assert "治" not in a["caption"].split("※")[0] and not answers; print("OK NG表現を検出して書き直させる")
+assert (a["publish_at"], b["publish_at"]) == ("2030-01-01T20:00:00+09:00", "2030-01-02T07:30:00+09:00"); print("OK 1日3枠の次の空きに割り当てる")
+assert "対象外" in (tmp / "skipped.json").read_text("utf-8"); print("OK 向かないページは飛ばして記録する")

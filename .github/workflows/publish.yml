@@ -1,7 +1,10 @@
 name: 3. Instagramに投稿する
 on:
   schedule:
-    - cron: "7 11 * * *"   # 毎日 20:07 (日本時間)。予定日を過ぎた投稿を1件だけ公開
+    # 毎日 7:37 / 12:17 / 20:07 (日本時間)。予定時刻を過ぎた投稿を1件ずつ公開
+    - cron: "37 22 * * *"
+    - cron: "17 3 * * *"
+    - cron: "7 11 * * *"
   workflow_dispatch:
     inputs:
       publish_now:
