@@ -1,6 +1,7 @@
 """原稿JSONから投稿画像(1080x1350 JPEG)を作る。  使い方: python render.py 001 002  (省略時は未公開の全件)"""
 import base64, html, json, shutil, sys
 from playwright.sync_api import sync_playwright
+import story
 from art import PALETTES, SCENES, scene, small
 from common import CONFIG, ROOT, errors, load_post
 
@@ -82,12 +83,13 @@ def render(post, page):
     out = ROOT / "images" / post["id"]
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
-    for i, (cls, body) in enumerate(pages(post), 1):
-        page.set_content(f'<!doctype html><html lang="ja"><style>:root{{{";".join(f"--{k}:{v}" for k, v in look(post)[0].items())}}}{CSS}</style><body class="{cls}">{body}</body></html>')
+    is_story = post.get("style") == "story"
+    for i, (cls, body) in enumerate((story.pages if is_story else pages)(post), 1):
+        page.set_content(f'<!doctype html><html lang="ja"><style>:root{{{";".join(f"--{k}:{v}" for k, v in look(post)[0].items())}}}{story.CSS if is_story else CSS}</style><body class="{cls}">{body}</body></html>')
         page.evaluate("document.fonts.ready")
         page.evaluate("()=>{const m=document.querySelector('.mini');if(m&&[...document.querySelectorAll('li')].pop().getBoundingClientRect().bottom>m.getBoundingClientRect().top)m.remove()}")  # 文字と重なる絵は外す
         check = """()=>{const p=document.querySelector('.page'),r=[...p.children].pop().getBoundingClientRect(),c=document.body.classList.contains('cover');
-          return r.bottom>(c?(document.body.classList.contains('cta')?800:775):1235)||[...p.querySelectorAll('*')].some(x=>x.getBoundingClientRect().right>1080||x.scrollWidth>x.clientWidth+1)}"""
+          return r.bottom>(document.querySelector('.veil')&&c?860:c?(document.body.classList.contains('cta')?800:775):1262)||[...p.querySelectorAll('*')].some(x=>x.getBoundingClientRect().right>1080||x.scrollWidth>x.clientWidth+1)}"""
         if page.evaluate(check):
             page.evaluate("document.body.classList.remove('few','four');document.body.classList.add('tight')")  # 文字が多いときは少し詰める
         if page.evaluate(check):

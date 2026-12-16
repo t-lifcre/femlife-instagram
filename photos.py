@@ -1,8 +1,9 @@
 """表紙用の写真風画像をOpenAIの画像生成で作り、photos/番号.jpg に保存する。
   python photos.py 002        … 指定した投稿だけ(すでにあれば作り直す)
 失敗した投稿は、これまでどおりイラストの表紙になる。文字はここでは入れず、render.py が重ねる。"""
-import base64, json, os, sys
+import base64, io, json, os, sys
 import requests
+from PIL import Image
 from common import CONFIG, ROOT, load_post
 
 TONE = {"rose": "soft blush pink", "sage": "pale sage green", "honey": "warm pale honey beige", "sky": "pale misty blue", "plum": "pale lilac"}
@@ -12,10 +13,18 @@ STYLE = ("Editorial still-life photograph for a Japanese women's self-care magaz
          "calm palette of {tone}, cream and white. Containers are unbranded with blank surfaces. "
          "No text, no letters, no logos, no people, no body parts, no medical devices.")
 
+PEOPLE = ("Authentic lifestyle photograph for a Japanese women's wellness magazine, vertical 4:5. {scene}. The person is a fictional adult, fully clothed, natural and unposed. "
+          "The subject sits in the lower half of the frame, toward the right; the upper half is a plain pale cream wall or softly blurred bright window light, kept empty for a headline. "
+          "Bright, airy, warm beige and cream tones, soft morning light, gentle film-like grain. No text, no letters, no logos, no brand names.")
+GRID = ("A 2 by 2 grid of four separate lifestyle photographs of exactly equal size, meeting edge to edge with no borders and no gaps, for a Japanese women's wellness magazine. "
+        "Top left: {0}. Top right: {1}. Bottom left: {2}. Bottom right: {3}. "
+        "All four share bright, airy, warm beige and cream tones and soft natural light. Any people are fictional fully clothed adults. Containers are unbranded with blank surfaces. "
+        "No text, no letters, no numbers, no logos, no nudity, no medical devices.")
 
-def make(post):
-    body = {"model": CONFIG["image_model"], "size": "1088x1360", "quality": CONFIG["image_quality"], "output_format": "jpeg", "output_compression": 95,
-            "prompt": STYLE.format(scene=post["photo_prompt"].rstrip(". "), tone=TONE[post.get("palette", "rose")])}
+
+def generate(prompt, size):
+    body = {"model": CONFIG["image_model"], "size": size, "quality": CONFIG["image_quality"], "output_format": "jpeg", "output_compression": 95,
+            "prompt": prompt}
     r = requests.post("https://api.openai.com/v1/images/generations", json=body, timeout=600,
                       headers={"Authorization": f"Bearer {os.environ['OPENAI_API_KEY']}"})
     if not r.ok:
@@ -25,10 +34,24 @@ def make(post):
         except (ValueError, KeyError):
             msg = r.text[:200]
         raise RuntimeError(f"{r.status_code} {msg}")
-    out = ROOT / "photos" / f"{post['id']}.jpg"
-    out.parent.mkdir(exist_ok=True)
-    out.write_bytes(base64.b64decode(r.json()["data"][0]["b64_json"]))
-    print(f"{post['id']}: 写真風の画像を作成", r.json().get("usage", {}))
+    print("画像を作成 トークン:", r.json().get("usage", {}).get("output_tokens"))
+    return base64.b64decode(r.json()["data"][0]["b64_json"])
+
+
+def make(post):
+    out = ROOT / "photos"
+    out.mkdir(exist_ok=True)
+    scene = post["photo_prompt"].rstrip(". ")
+    if post.get("style") != "story":
+        (out / f"{post['id']}.jpg").write_bytes(generate(STYLE.format(scene=scene, tone=TONE[post.get("palette", "rose")]), "1088x1360"))
+        return
+    cover = generate(PEOPLE.format(scene=scene), "1088x1360")
+    sheet = Image.open(io.BytesIO(generate(GRID.format(*post["photo_tiles"]), "2048x1536"))).convert("RGB")
+    (out / f"{post['id']}.jpg").write_bytes(cover)
+    w, h, m = sheet.width // 2, sheet.height // 2, 18  # 境目が写り込まないよう少し内側を切り出す
+    for k in range(4):
+        x, y = k % 2 * w, k // 2 * h
+        sheet.crop((x + m, y + m, x + w - m, y + h - m)).save(out / f"{post['id']}-{k + 1}.jpg", quality=92)
 
 
 if __name__ == "__main__":
