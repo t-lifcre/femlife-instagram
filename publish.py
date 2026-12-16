@@ -51,11 +51,12 @@ def check_connection():
         print("接続: IG_USER_ID または IG_ACCESS_TOKEN が未登録です。")
         return
     print("接続OK: @" + api("GET", os.environ["IG_USER_ID"], fields="username").get("username", "(名前なし)"))
+    for m in api("GET", f"{os.environ['IG_USER_ID']}/media", fields="permalink,media_type,timestamp,children", limit=3).get("data", []):
+        print("最近の投稿:", m.get("timestamp"), m.get("media_type"), f"{len(m.get('children', {}).get('data', []))}枚", m.get("permalink"))
 
 
 def main():
-    if "--publish" not in sys.argv:
-        check_connection()
+    check_connection()
     log = json.loads(LOG.read_text("utf-8")) if LOG.exists() else {}
     post = next_due(log, datetime.now(timezone.utc))
     if not post:
