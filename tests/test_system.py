@@ -7,6 +7,7 @@ from urllib.parse import parse_qs, urlparse
 SRC = Path(__file__).resolve().parent.parent
 tmp = Path(tempfile.mkdtemp()) / "app"
 shutil.copytree(SRC, tmp, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+(tmp / "published.json").write_text("{}")  # 本番の投稿記録に左右されないようにする
 calls, live = [], []
 
 
