@@ -1,0 +1,76 @@
+"""模擬サーバーでの通しテスト。実際のInstagramやClaudeには接続しない。  python tests/test_system.py"""
+import json, os, shutil, subprocess, sys, tempfile, threading, types
+from http.server import BaseHTTPRequestHandler, HTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs, urlparse
+
+SRC = Path(__file__).resolve().parent.parent
+tmp = Path(tempfile.mkdtemp()) / "app"
+shutil.copytree(SRC, tmp, ignore=shutil.ignore_patterns(".git", "__pycache__"))
+calls, live = [], []
+
+
+class H(BaseHTTPRequestHandler):
+    def log_message(self, *a): pass
+    def out(self, b, t="application/json"):
+        self.send_response(200); self.send_header("Content-Type", t); self.end_headers(); self.wfile.write(b)
+    def do_GET(self):
+        path = urlparse(self.path).path
+        if path.startswith("/images/"):
+            return self.out((tmp / path[1:]).read_bytes(), "image/jpeg")
+        self.out(json.dumps({"data": live} if path.endswith("/media") else {"status_code": "FINISHED"}).encode())
+    def do_POST(self):
+        q = {k: v[0] for k, v in parse_qs(self.rfile.read(int(self.headers["Content-Length"])).decode()).items()}
+        calls.append((urlparse(self.path).path, q))
+        i = f"m{len(calls)}"
+        if "media_publish" in self.path:
+            live.append({"id": i, "caption": next(c["caption"] for _, c in reversed(calls) if "caption" in c)})
+        self.out(json.dumps({"id": i}).encode())
+
+
+srv = HTTPServer(("127.0.0.1", 0), H)
+threading.Thread(target=srv.serve_forever, daemon=True).start()
+base = f"http://127.0.0.1:{srv.server_port}"
+env = {**os.environ, "GRAPH_HOST": base, "PUBLIC_IMAGE_BASE_URL": base + "/images", "IG_USER_ID": "1", "IG_ACCESS_TOKEN": "dummy",
+       "POLL_SECONDS": "0", "NO_PROXY": "127.0.0.1", "no_proxy": "127.0.0.1"}
+
+
+def run(*a):
+    r = subprocess.run([sys.executable, "publish.py", *a], cwd=tmp, env=env, capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout + r.stderr
+    return r.stdout
+
+
+def set_date(i, d):
+    p = tmp / "posts" / f"{i}.json"; o = json.loads(p.read_text("utf-8")); o["publish_at"] = d
+    p.write_text(json.dumps(o, ensure_ascii=False), "utf-8")
+
+
+for i in ("001", "002", "003"): set_date(i, "2999-01-01T00:00:00+09:00")
+assert "ありません" in run("--publish") and not calls; print("OK 予定日前は投稿しない")
+set_date("001", "2020-01-01T00:00:00+09:00"); set_date("002", "2020-01-02T00:00:00+09:00")
+assert "確認のみ" in run() and not calls; print("OK 確認モードでは投稿しない")
+run("--publish")
+assert len(calls) == 9 and calls[7][1]["media_type"] == "CAROUSEL" and len(calls[7][1]["children"].split(",")) == 7 and len(live) == 1
+print("OK 予定日が来た投稿を1件だけ、7枚組で投稿")
+(tmp / "published.json").write_text("{}"); run("--publish")
+assert len(live) == 1 and "001" in json.loads((tmp / "published.json").read_text()); print("OK 記録が失われても二重投稿しない")
+run("--publish"); assert len(live) == 2 and set(json.loads((tmp / "published.json").read_text())) == {"001", "002"}; print("OK 次の投稿に進む")
+
+# 原稿作成: 1回目は不備、2回目で修正された返答
+sys.path.insert(0, str(tmp))
+good = json.loads((SRC / "posts" / "002.json").read_text("utf-8"))
+bad = json.loads(json.dumps(good)); bad["caption"] = "かゆみが治ります"
+answers = [bad, good]
+class Fake:
+    def __init__(self): self.messages = self
+    def create(self, **k):
+        return types.SimpleNamespace(content=[types.SimpleNamespace(type="text", text=json.dumps(answers.pop(0), ensure_ascii=False))])
+import generate
+generate.page_text = lambda u: "本文"
+generate.CONFIG["drafts_per_run"] = 1
+generate.anthropic.Anthropic = Fake
+os.chdir(tmp); generate.main()
+made = json.loads((tmp / "posts" / "004.json").read_text("utf-8"))
+assert made["publish_at"].startswith("2027-01-19") and "治" not in made["caption"].split("※")[0] and not answers
+print("OK NG表現を検出して書き直させ、原稿を保存")

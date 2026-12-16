@@ -1,0 +1,46 @@
+name: 1. 原稿を作る
+on:
+  schedule:
+    - cron: "23 0 * * 1"   # 毎週月曜 9:23 (日本時間)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: generate
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: 前回分が未確認なら作らない
+        id: open
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: echo "n=$(gh pr list --state open --label instagram-draft --json number --jq length)" >> "$GITHUB_OUTPUT"
+      - name: 準備
+        if: steps.open.outputs.n == '0'
+        run: |
+          sudo apt-get update && sudo apt-get install -y fonts-noto-cjk fonts-noto-cjk-extra
+          pip install -r requirements.txt
+          playwright install --with-deps chromium
+      - name: Claudeで原稿を作る
+        if: steps.open.outputs.n == '0'
+        env: {ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}"}
+        run: python generate.py
+      - name: 画像を作り、確認依頼を出す
+        if: steps.open.outputs.n == '0'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          ids=$(git ls-files --others --exclude-standard posts | sed -E 's#posts/(.*)\.json#\1#')
+          [ -z "$ids" ] && exit 0
+          python render.py $ids
+          b="drafts-$(date +%Y%m%d-%H%M)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$b" && git add posts images && git commit -m "Instagram原稿を追加"
+          git push origin "$b"
+          for i in $ids; do echo "### $i の画像"; for f in $(ls images/$i | sort -n); do
+            echo "<img width=\"240\" src=\"https://github.com/$GITHUB_REPOSITORY/raw/$b/images/$i/$f\">"; done; done >> review.md
+          gh label create instagram-draft --force
+          gh pr create --title "Instagram原稿の確認" --body-file review.md --label instagram-draft --head "$b"

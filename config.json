@@ -1,0 +1,10 @@
+{
+  "brand": "Femlife",
+  "brand_ja": "フェムケア専門通販 フェムライフ",
+  "site": "fem-life.jp",
+  "claude_model": "claude-sonnet-5-5",
+  "graph_host": "https://graph.facebook.com",
+  "graph_version": "v25.0",
+  "drafts_per_run": 3,
+  "hashtags": ["#フェムケア", "#フェムライフ", "#デリケートゾーンケア", "#セルフケア", "#女性のからだ"]
+}

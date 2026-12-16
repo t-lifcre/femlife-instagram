@@ -1,0 +1,31 @@
+name: 3. Instagramに投稿する
+on:
+  schedule:
+    - cron: "7 11 * * *"   # 毎日 20:07 (日本時間)。予定日を過ぎた投稿を1件だけ公開
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.event.repository.default_branch }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - name: 投稿(AUTO_PUBLISH が true のときだけ公開)
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PUBLIC_IMAGE_BASE_URL: ${{ vars.PUBLIC_IMAGE_BASE_URL }}
+        run: |
+          export GITHUB_SHA=$(git rev-parse HEAD)
+          if [ "${{ vars.AUTO_PUBLISH }}" = "true" ]; then python publish.py --publish; else python publish.py; fi
+      - name: 記録を保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add published.json
+          git diff --cached --quiet || (git commit -m "投稿を記録" && git pull --rebase && git push)
