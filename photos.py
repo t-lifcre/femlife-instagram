@@ -14,8 +14,10 @@ STYLE = ("Editorial still-life photograph for a Japanese women's self-care magaz
          "No text, no letters, no logos, no people, no body parts, no medical devices.")
 
 PEOPLE = ("Authentic lifestyle photograph for a Japanese women's wellness magazine, vertical 4:5. {scene}. The person is a fictional adult, fully clothed, natural and unposed. "
-          "The subject sits in the lower half of the frame, toward the right; the upper half is a plain pale cream wall or softly blurred bright window light, kept empty for a headline. "
+          "The subject is framed small and low: the top of the head is at 58 percent of the image height from the top, placed toward the right side. The upper 55 percent is a plain pale cream wall or softly blurred bright window light, kept empty for a headline. "
           "Bright, airy, warm beige and cream tones, soft morning light, gentle film-like grain. No text, no letters, no logos, no brand names.")
+WIDE = ("Authentic candid lifestyle photograph for a Japanese women's wellness magazine, landscape 3:2. {scene}. Fictional fully clothed adults, natural and unposed, faces fully in frame with space above. "
+        "Bright, airy, warm beige and cream tones, soft natural daylight, shallow depth of field. No text, no letters, no logos, no brand names.")
 GRID = ("A 2 by 2 grid of four separate lifestyle photographs of exactly equal size, meeting edge to edge with no borders and no gaps, for a Japanese women's wellness magazine. "
         "Top left: {0}. Top right: {1}. Bottom left: {2}. Bottom right: {3}. "
         "All four share bright, airy, warm beige and cream tones and soft natural light. Any people are fictional fully clothed adults. Containers are unbranded with blank surfaces. "
@@ -45,9 +47,14 @@ def make(post):
     if post.get("style") != "story":
         (out / f"{post['id']}.jpg").write_bytes(generate(STYLE.format(scene=scene, tone=TONE[post.get("palette", "rose")]), "1088x1360"))
         return
-    cover = generate(PEOPLE.format(scene=scene), "1088x1360")
+    parts = os.environ.get("PARTS") or "cover intro tiles"  # 一部だけ作り直すときに指定
+    if "cover" in parts:
+        (out / f"{post['id']}.jpg").write_bytes(generate(PEOPLE.format(scene=scene), "1088x1360"))
+    if "intro" in parts:
+        (out / f"{post['id']}-5.jpg").write_bytes(generate(WIDE.format(scene=post["photo_intro"].rstrip(". ")), "1536x1024"))
+    if "tiles" not in parts:
+        return
     sheet = Image.open(io.BytesIO(generate(GRID.format(*post["photo_tiles"]), "2048x1536"))).convert("RGB")
-    (out / f"{post['id']}.jpg").write_bytes(cover)
     w, h, m = sheet.width // 2, sheet.height // 2, 18  # 境目が写り込まないよう少し内側を切り出す
     for k in range(4):
         x, y = k % 2 * w, k // 2 * h

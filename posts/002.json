@@ -5,62 +5,68 @@
  "palette": "rose",
  "scene": "items",
  "cover": {
-  "eyebrow": "はじめての方へ",
+  "eyebrow": "フェムケア、何から始める？",
   "title": [
-   "フェムケア",
-   "何から",
-   "始める？"
+   "まずは",
+   "この3つ",
+   "だけ。"
   ],
-  "sub": "今日からできる、3つの基本",
-  "highlight": 0
+  "sub": "今夜のお風呂から試せます",
+  "highlight": 1
  },
  "slides": [
   {
    "kind": "intro",
    "heading": "はじめに",
    "lead": "",
+   "photo": 5,
    "points": [
-    "「フェムケア」という言葉、よく聞くけれど、**何をすればいいの？**",
-    "そう思っている方も多いのではないでしょうか。",
-    "フェムケアは、女性ならではの悩みや変化に、やさしく向き合うこと。",
-    "今回は、今日から始められる**3つの基本**をご紹介します。"
+    "「フェムケアって、**結局なにをすればいいの？**」",
+    "友だちにも、なかなか聞きにくいですよね。",
+    "難しいことは、ありません。**洗う・うるおす・ムレをためない**。まずはこの3つから始めてみましょう。"
    ]
   },
   {
    "kind": "point",
    "no": "1",
    "heading": "やさしく洗う",
-   "lead": "外側を、泡でなでるように。",
+   "lead": "",
    "photo": 1,
    "points": [],
-   "body": "ゴシゴシこすらず、よく泡立てた泡でそっと洗います。腟の中まで洗う必要はありません。"
+   "body": "主役は、手ではなく**泡**。よく泡立てて、外側だけをそっと洗います。",
+   "ok": "指の腹で、なでるように",
+   "ng": "ゴシゴシこする、中まで洗う"
   },
   {
    "kind": "point",
    "no": "2",
-   "heading": "うるおいを足す",
-   "lead": "乾燥が気になる日は、保湿を。",
+   "heading": "うるおす",
+   "lead": "",
    "photo": 2,
    "points": [],
-   "body": "入浴後の清潔な肌に、少量を外側になじませます。合わないと感じたら、使うのをやめましょう。"
+   "body": "乾燥が気になる日は、**お風呂上がり**に。清潔な肌に、やさしくなじませます。",
+   "ok": "少量を、外側の肌に",
+   "ng": "合わないのに使い続ける"
   },
   {
    "kind": "point",
    "no": "3",
    "heading": "ムレをためない",
-   "lead": "下着や生理用品も見直しを。",
+   "lead": "",
    "photo": 3,
    "points": [],
-   "body": "通気性のよい下着を選び、生理用品はこまめに交換を。きつい服が続いたら、ゆったりした服の日もつくりましょう。"
+   "body": "下着は**通気性**で選ぶのがコツ。ゆったりした服の日もつくりましょう。",
+   "ok": "生理用品は、こまめに交換",
+   "ng": "きつい服で、ずっと過ごす"
   },
   {
    "kind": "summary",
-   "heading": "3つの基本、おさらい",
-   "lead": "",
+   "heading": "今夜のチェックリスト",
+   "lead": "保存して、お風呂の前に見返してください。",
    "points": [
-    "洗う：外側を泡でやさしく",
-    "うるおす：乾燥が気になる日に",
-    "ムレ対策：通気性とこまめな交換"
+    "よく泡立てて、外側だけ洗った",
+    "乾燥が気になるところを保湿した",
+    "通気性のよい下着に着替えた"
    ]
   },
   {
@@ -77,7 +83,7 @@
  ],
  "caption": "「フェムケアって聞くけど、何をすればいいの？」\n\nまずは「洗う・うるおす・ムレをためない」の3つから。\n毎日必ず、という決まりはありません。気になったものをひとつ、試してみてください。\n\nみなさんは、どれから始めますか？\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
  "review_notes": [],
- "photo_prompt": "A Japanese woman in her early thirties in a cream knit sweater sits by a bright window with a warm mug in both hands, looking outside with a relaxed, gentle smile, seen from the side",
+ "photo_prompt": "A Japanese woman in her early thirties just after a bath, wearing a thick white waffle bathrobe closed at the neck and a white towel wrapped around her hair, resting her cheek lightly on one hand and smiling warmly toward the camera, fresh natural skin, waist-up",
  "ai_photo": true,
  "style": "story",
  "photo_tiles": [
@@ -85,5 +91,11 @@
   "close-up of a woman's hands scooping white cream from a small blank jar beside a folded towel",
   "fresh cotton and linen clothes folded on a wooden chair beside an open window with a moving curtain",
   "a Japanese woman in her thirties at a wooden table writing in a notebook with a cup of tea"
+ ],
+ "photo_intro": "Two Japanese women in their thirties, close friends, chatting and laughing together on a cream sofa with mugs of tea beside a sunny window",
+ "question": [
+  "3つのうち、",
+  "どれから",
+  "始めますか？"
  ]
 }

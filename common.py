@@ -22,7 +22,7 @@ def full_caption(post):
 def texts(post):
     yield "表紙", " ".join([post["cover"]["eyebrow"], "".join(post["cover"]["title"]), post["cover"]["sub"]])
     for i, s in enumerate(post["slides"], 2):
-        yield f"{i}枚目", " ".join([s["heading"], s["lead"], s.get("body", ""), *s["points"]])
+        yield f"{i}枚目", " ".join([s["heading"], s["lead"], s.get("body", ""), s.get("ok", ""), *s["points"]])
     yield "キャプション", post["caption"]
 
 
@@ -41,7 +41,7 @@ def errors(post):
     if post.get("style") == "story":
         for i, s in enumerate(post["slides"], 2):
             if s.get("kind") not in ("intro", "point", "summary", "doctor"): out.append(f"{i}枚目: kindの名前が違います")
-            if s["kind"] == "summary" and (len(s["points"]) != 3 or any("：" not in p for p in s["points"])): out.append(f"{i}枚目: まとめは「見出し：説明」を3つ")
+            if s["kind"] == "point" and not all(s.get(x) for x in ("no", "body", "ok", "ng")): out.append(f"{i}枚目: no, body, ok, ng が必要")
         return out + (["キャプションは2200文字まで"] if len(full_caption(post)) > 2200 else [])
     for i, s in enumerate(post["slides"], 2):
         if s.get("kind", "check") not in ("check", "steps", "avoid", "doctor"): out.append(f"{i}枚目: kindの名前が違います")

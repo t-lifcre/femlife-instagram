@@ -88,9 +88,9 @@ def render(post, page):
         page.set_content(f'<!doctype html><html lang="ja"><style>:root{{{";".join(f"--{k}:{v}" for k, v in look(post)[0].items())}}}{story.CSS if is_story else CSS}</style><body class="{cls}">{body}</body></html>')
         page.evaluate("document.fonts.ready")
         page.evaluate("()=>{const m=document.querySelector('.mini');if(m&&[...document.querySelectorAll('li')].pop().getBoundingClientRect().bottom>m.getBoundingClientRect().top)m.remove()}")  # 文字と重なる絵は外す
-        check = """()=>{const p=document.querySelector('.page'),r=[...p.children].pop().getBoundingClientRect(),c=document.body.classList.contains('cover');
+        check = """()=>{const p=document.querySelector('.page')||document.querySelector('.sheet'),r=[...p.children].pop().getBoundingClientRect(),c=document.body.classList.contains('cover');
           return r.bottom>(document.querySelector('.veil')&&c?860:c?(document.body.classList.contains('cta')?800:775):1262)||[...p.querySelectorAll('*')].some(x=>x.getBoundingClientRect().right>1080||x.scrollWidth>x.clientWidth+1)}"""
-        if page.evaluate(check):
+        if page.evaluate(check) and not is_story:
             page.evaluate("document.body.classList.remove('few','four');document.body.classList.add('tight')")  # 文字が多いときは少し詰める
         if page.evaluate(check):
             raise ValueError(f"{post['id']} {i}枚目: 文字が枠からはみ出します")
