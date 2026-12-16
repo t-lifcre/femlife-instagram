@@ -7,14 +7,14 @@ CSS = """
 *{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;overflow:hidden;position:relative;background:#f7efe8;color:#4d3f33;
 font-family:'Noto Sans CJK JP',sans-serif;line-height:1.7;word-break:auto-phrase;font-feature-settings:'palt'}
 .sf{font-family:'Noto Serif CJK JP',serif;font-weight:700}.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.veil{position:absolute;inset:0;background:linear-gradient(#faf3ed 0%,#faf3edd9 36%,#faf3ed73 58%,#faf3ed1f 78%,#faf3ed8c 100%)}
+.veil{position:absolute;inset:0;background:linear-gradient(#faf3ed 0%,#faf3edcc 30%,#faf3ed33 50%,#faf3ed00 66%,#faf3ed00 88%,#faf3edb3 97%)}
 .page{position:absolute;inset:0;padding:96px 84px 130px;display:flex;flex-direction:column}
 .eyebrow{font-size:42px;font-weight:700;color:#b4545f;border-left:8px solid #b4545f;padding-left:22px;line-height:1.3}
 .title{font-size:112px;line-height:1.34;margin-top:36px}.title .key{color:#b4545f;font-size:150px;line-height:1.25}
 .sub{font-size:44px;font-weight:700;margin-top:26px}
 .head{display:flex;align-items:center;gap:28px;color:#b4545f;font-size:68px;line-height:1.35}
 .head .no{font-size:130px;line-height:.9;font-weight:400}.msg{font-size:48px;font-weight:700;line-height:1.55;margin-top:26px}
-.pic{margin-top:38px;width:912px;height:430px;border-radius:20px;object-fit:cover;flex:none}
+.pic{margin-top:38px;width:912px;height:430px;border-radius:20px;object-fit:cover;object-position:50% 12%;flex:none}
 .point .pic{height:560px}
 .txt{font-size:42px;margin-top:36px;line-height:1.75}
 ul{list-style:none;padding:0;margin-top:34px;display:flex;flex-direction:column;gap:20px}
@@ -23,7 +23,7 @@ li{font-size:45px;font-weight:700;line-height:1.45;display:flex;gap:22px;align-i
 .sumrow{display:flex;align-items:center;gap:36px;background:#fff;border-radius:22px;padding:26px 30px}.sumrow img{width:230px;height:190px;object-fit:cover;border-radius:14px}
 .sumrow b{display:block;font-size:50px;color:#b4545f;line-height:1.4}.sumrow span{font-size:40px;line-height:1.5}.sum{display:flex;flex-direction:column;gap:26px;margin-top:44px}
 .doctor{background:#fff}.doctor .head{font-size:74px}.box{background:#f9e9e6;border-radius:22px;padding:22px 44px 48px;margin-top:44px}
-.btn{align-self:flex-start;margin-top:44px;background:#b4545f;color:#fff;font-size:46px;font-weight:700;padding:24px 50px;border-radius:18px}
+.btn{align-self:flex-start;margin-top:34px;background:#b4545f;color:#fff;font-size:42px;font-weight:700;padding:20px 36px;border-radius:18px}
 .foot{position:absolute;left:84px;right:84px;bottom:48px;display:flex;justify-content:space-between;font-size:30px;font-weight:700;color:#8a7464}.cover .foot{color:#4d3f33}
 """
 
