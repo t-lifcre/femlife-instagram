@@ -19,5 +19,7 @@
     "12:10",
     "20:00"
   ],
-  "sitemap": "https://www.fem-life.jp/sitemap.xml"
+  "sitemap": "https://www.fem-life.jp/sitemap.xml",
+  "image_model": "gpt-image-2.6-sunburst",
+  "image_quality": "high"
 }

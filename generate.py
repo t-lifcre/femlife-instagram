@@ -29,6 +29,8 @@ slidesのkindは内容に合わせて選ぶ: steps(手順・順番のある項�
 pointsは18文字以内だと1行に収まり読みやすい。同じkindばかり続けない。
 sceneは表紙の絵: wash(泡とソープ) oil(オイルとクリーム) items(用品いろいろ) towel(タオル) breeze(洗濯物・通気) pouch(外出用ポーチ) label(成分表示) pad(布ナプキン) calendar(生理周期)。
 商品ページの場合: 宣伝だと分かるようeyebrowを「商品紹介」にし、価格を書くなら「時点」を添え、review_notesに表記確認を求める。
+photo_promptは表紙に使う静物写真の内容を英語1文で書く(置く物と素材だけ。ラベルなしの容器、布、植物、泡など)。人物・体・医療器具・ブランド名・文字は入れない。
+商品ページの場合はphoto_promptを空文字にする(実物と違う商品画像を作らないため)。
 
 次の場合は原稿を作らず {"skip":"理由"} だけを返す:
 - 性行為や性的快感を主な目的とする内容・商品(Instagramの規定に触れるおそれがあるため)
@@ -36,7 +38,7 @@ sceneは表紙の絵: wash(泡とソープ) oil(オイルとクリーム) items(
 - 本文の情報が少なく、役に立つ投稿にならない
 
 それ以外は次の形のJSONだけを返す:
-{"scene":"","cover":{"eyebrow":"","title":["",""],"sub":""},"slides":[{"kind":"","heading":"","lead":"","points":["",""]}],"caption":"","review_notes":[""]}"""
+{"scene":"","photo_prompt":"","cover":{"eyebrow":"","title":["",""],"sub":""},"slides":[{"kind":"","heading":"","lead":"","points":["",""]}],"caption":"","review_notes":[""]}"""
 
 
 def page_text(url):

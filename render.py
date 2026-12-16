@@ -1,5 +1,5 @@
 """原稿JSONから投稿画像(1080x1350 JPEG)を作る。  使い方: python render.py 001 002  (省略時は未公開の全件)"""
-import html, json, shutil, sys
+import base64, html, json, shutil, sys
 from playwright.sync_api import sync_playwright
 from art import PALETTES, SCENES, scene, small
 from common import CONFIG, ROOT, errors, load_post
@@ -12,6 +12,8 @@ font-family:'Noto Sans CJK JP',sans-serif;position:relative;line-height:1.55;wor
 .foot{position:absolute;left:84px;right:84px;bottom:54px;display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:500;color:var(--deep)}
 .dots{display:flex;gap:12px}.dots i{width:14px;height:14px;border-radius:50%;background:var(--bg)}.dots i.on{background:var(--deep);width:44px;border-radius:7px}
 .cover{background:var(--bg)}.cover .page{padding-top:88px}.art{position:absolute;left:0;bottom:0;line-height:0}
+.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.veil{position:absolute;inset:0;background:linear-gradient(var(--bg) 0%,color-mix(in srgb,var(--bg) 78%,transparent) 34%,transparent 64%,transparent 86%,color-mix(in srgb,var(--soft) 85%,transparent) 97%)}
 .eyebrow{font-size:42px;color:var(--deep);font-weight:700}
 .title{font-size:126px;line-height:1.3;margin-top:18px;font-weight:900}.title span{display:inline-block;padding:0 10px 0 0}
 .title .hl{background:linear-gradient(transparent 62%,#fffb 62%,#fffb 94%,transparent 94%)}
@@ -47,20 +49,29 @@ def look(post):
     return PALETTES[post.get("palette") or list(PALETTES)[n % len(PALETTES)]], post.get("scene") or SCENES[n % len(SCENES)]
 
 
+def backdrop(post, name, p):
+    """photos/番号.jpg があれば写真、なければイラスト"""
+    f = ROOT / "photos" / f"{post['id']}.jpg"
+    if not f.exists():
+        return f'<div class="art">{scene(name, p)}</div>'
+    return f'<img class="photo" src="data:image/jpeg;base64,{base64.b64encode(f.read_bytes()).decode()}"><div class="veil"></div>'
+
+
 def pages(post):
     p, sc = look(post)
+    photo = (ROOT / "photos" / f"{post['id']}.jpg").exists()
     n, brand = len(post["slides"]) + 2, e(CONFIG["brand"])
     c = post["cover"]
     hl = c.get("highlight", len(c["title"]) - 1)
     foot = lambda i: f'<div class="foot"><span>{brand}</span><span class="dots">{"".join("<i class=on></i>" if k == i else "<i></i>" for k in range(1, n + 1))}</span></div>'
     title = "<br>".join(f'<span class="{"hl" if i == hl else ""}">{e(t)}</span>' for i, t in enumerate(c["title"]))
-    yield "cover", f'<div class="art">{scene(sc, p)}</div><div class="page"><div class="eyebrow">{e(c["eyebrow"])}</div><div class="title">{title}</div><div class="sub">{e(c["sub"])}</div></div><div class="foot"><span>{brand}</span><span>スワイプ →</span></div>'
+    yield "cover", f'{backdrop(post, sc, p)}<div class="page"><div class="eyebrow">{e(c["eyebrow"])}</div><div class="title">{title}</div><div class="sub">{e(c["sub"])}</div></div><div class="foot"><span>{brand}</span><span>スワイプ →</span></div>'
     for i, s in enumerate(post["slides"], 2):
         kind = s.get("kind", "check")
         items = "".join(f"<li>{mark(kind, k)}<span>{e(t)}</span></li>" for k, t in enumerate(s["points"], 1))
-        mini = f'<div class="mini">{small(sc, p)}</div>' if len(s["points"]) < 4 and kind != "doctor" else ""
+        mini = f'<div class="mini">{small(sc, p)}</div>' if len(s["points"]) < 4 and kind != "doctor" and not photo else ""
         yield kind + (" few" if len(s["points"]) < 4 else " four"), f'{mini}<div class="page"><div class="h sf">{e(s["heading"])}</div><div class="lead">{e(s["lead"])}</div><ol>{items}</ol></div>{foot(i)}'
-    yield "cover cta", (f'<div class="art">{scene("items", p)}</div><div class="page"><div class="eyebrow">あとで見返せるように</div><div class="title"><span class="hl">保存</span>して<br>おきませんか</div>'
+    yield "cover cta", (f'{backdrop(post, "items", p)}<div class="page"><div class="eyebrow">あとで見返せるように</div><div class="title"><span class="hl">保存</span>して<br>おきませんか</div>'
                         f'<div class="sub">くわしい記事と商品は、{brand}で</div><div class="btn">プロフィールのリンクから</div></div><div class="note">一般的な情報です。気になる症状がある方は医療機関へ</div>')
 
 

@@ -21,6 +21,8 @@
 ### 2. Claude API
 [Claude Console](https://platform.claude.com/) でAPIキーを発行する。Claudeアプリの月額プランとは別の従量課金です。
 
+写真風の表紙を使う場合は、[OpenAI](https://platform.openai.com/) のAPIキーも発行し、`OPENAI_API_KEY` として登録する（なければイラストの表紙になります）。
+
 ### 3. GitHub
 1. **公開（Public）リポジトリ**を作り、このフォルダの中身をすべて入れる（`.github` フォルダも忘れずに）
    - Instagramが画像を取りに来るため、画像は外部から見える必要があります。公開リポジトリでは投稿前の原稿も見えます。
@@ -45,6 +47,7 @@
 | 文章を直す | 確認依頼のブランチで `posts/番号.json` を編集 → 「2. 画像を作り直す」をそのブランチで実行 → Merge |
 | 投稿日を変える | `posts/番号.json` の `publish_at` を変更 |
 | 取り下げる | `posts/番号.json` を削除 |
+| 表紙の写真風画像を作り直す | 原稿の `photo_prompt` を編集 → 「2.」を `ids` に番号、`new_photos` にチェックを入れて実行 |
 | デザインを変える | レイアウトは `render.py`、色とイラストは `art.py` |
 | 投稿時刻を変える | `.github/workflows/publish.yml` の cron（UTC。日本時間−9時間）と `config.json` の `slots` |
 | 今すぐ1本出す | Actions → 「3. Instagramに投稿する」→ Run workflow → `publish_now` にチェック |
