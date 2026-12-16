@@ -1,0 +1,105 @@
+{
+ "photo_prompt": "A Japanese woman in her mid-30s wearing a beige knit sweater and wide-leg trousers, sitting at a sunlit window-side table at home, holding a plain ceramic mug in both hands and smiling softly while looking slightly off camera, soft natural daylight, calm and relaxed mood, fully clothed, no text, no logos",
+ "photo_intro": "Two adult Japanese women in casual cardigans and jeans chatting and laughing on a bench in a quiet park in early afternoon, relaxed natural poses, soft daylight, fully clothed, no text, no logos, wide horizontal composition",
+ "photo_tiles": [
+  "Close-up of a woman's hands neatly folding a soft plain cotton towel on a wooden table near a window, warm natural light, no text, no logos, no products",
+  "Close-up of a woman's hands rinsing a small white cotton cloth under a running tap in a bright home bathroom sink, a blank, unbranded soap bottle beside the sink, fully clothed sleeves rolled up, no text, no logos",
+  "Plain white cotton towels hanging on a wooden drying rack in a shaded corner by a window, soft indirect light, tidy and calm atmosphere, no text, no logos",
+  "A Japanese woman in her 30s sitting across a desk from a female doctor in a white coat, talking calmly in a bright clinic consultation room, the woman nodding with a relaxed expression, fully clothed, no text, no logos, no medical instruments"
+ ],
+ "cover": {
+  "eyebrow": "商品紹介",
+  "title": [
+   "お出かけの日の",
+   "布パッド、",
+   "洗い方は？"
+  ],
+  "sub": "FOLLISSI Lite",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「布って洗うのが大変そう…」",
+    "その気持ち、わかります。",
+    "**使い方と洗い方の流れ**を、商品ページの手順に沿ってまとめました。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "つけ方と使う前に",
+   "body": "普段のショーツに、裏側の**ボタンで固定**します。初回は使う前に洗濯機で予洗いを。",
+   "ok": "初回は予洗いをする",
+   "ng": "洗わずそのまま使う",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "使ったあとの洗い方",
+   "body": "水かぬるま湯で汚れを軽く落とし、**石けんなどで手洗い**。そのあと洗濯ネットで洗濯機へ。",
+   "ok": "まず水かぬるま湯で",
+   "ng": "手洗いを飛ばす",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "干し方と避けたいこと",
+   "body": "形を整えて**陰干しでしっかり乾かし**ます。漂白剤・柔軟剤・乾燥機は避けてください。",
+   "ok": "形を整えて陰干し",
+   "ng": "乾燥機で一気に乾かす",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存用チェック",
+   "lead": "お手入れ前のチェック",
+   "points": [
+    "初回は予洗いした",
+    "手洗い後にネットで洗う",
+    "漂白剤・柔軟剤なし、陰干し"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "受診の目安",
+   "lead": "気になるときは相談を",
+   "points": [
+    "経血量が気になる日が続く",
+    "いつもと違う変化がある",
+    "不安なときは医療機関へ"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "洗うのは",
+  "得意？苦手？",
+  "教えてね"
+ ],
+ "caption": "「布のパッドって、洗うのが大変そう」と感じていませんか？\n\nFOLLISSI Lite（吸水量70mL）の商品ページをもとに、使い方とお手入れの流れをまとめました。\n\n・ボタンで固定して使う\n・初回は洗濯機で予洗い\n・水かぬるま湯で軽く落とし、石けんなどで手洗い\n・洗濯ネットで洗濯機へ\n・形を整えて陰干し。漂白剤・柔軟剤・乾燥機は避ける\n\n使い捨てではなく繰り返し使う布タイプで、価格は掲載時点で4,540円（税込）です。\n\n保存して、お手入れのときに見返してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "価格4,540円（税込）は掲載時点の表記です。投稿時点の価格と表記（時点の書き方）をご確認ください。",
+  "商品ページに受診の目安の記載がないため、doctorスライドは「経血量が気になる」など本文の言葉に留め、具体的な基準は書いていません。内容と表現をご確認ください。",
+  "写真には商品を描かない指示にしています。実物の商品画像が必要な場合は、公式画像を別途ご用意ください。",
+  "洗い方は商品ページの手順のみを使っています。経血おりもの用洗剤（Washing Spray）の推奨は、別商品の訴求になるため載せていません。",
+  "吸水量70mLやサイズ、5層構造などの仕様はスライドに入れていません。必要なら追加をご検討ください。"
+ ],
+ "style": "story",
+ "id": "011",
+ "publish_at": "2026-12-20T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/item/108",
+ "ai_photo": true
+}

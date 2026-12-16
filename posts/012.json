@@ -1,0 +1,105 @@
+{
+ "photo_prompt": "A Japanese woman in her early 30s with a shoulder-length bob, wearing a soft beige knit cardigan and a white blouse, standing by a bright window in a cafe and smiling gently while looking down at her tote bag she is holding. Natural daylight, relaxed expression, fully clothed, candid everyday scene. No text, no logos, no brand names.",
+ "photo_intro": "Two Japanese women in their 30s, fully clothed in casual cardigans, chatting and laughing on a bench in a sunny park while out for a walk, holding takeaway cups. Warm natural light, relaxed mood, wide horizontal composition. No text, no logos, no brand names.",
+ "photo_tiles": [
+  "Close-up of a woman's hands holding a small blank, unbranded spray bottle next to a fabric pouch on a wooden table, soft natural light, calm mood. No text, no logos, no brand names.",
+  "A woman's hand holding a folded soft white tissue and a cotton pad on a clean bathroom shelf, gentle morning light, minimal and calm. No text, no logos, no brand names, no body shown.",
+  "A woman's hands resting on a folded blanket beside a cup of herbal tea and a small blank notebook, cozy living room, soft light. No text, no logos, no brand names.",
+  "A woman in her 30s in a cream sweater sitting across from a female doctor in a white coat in a bright, calm consultation room, talking calmly with a relaxed expression. No medical instruments, no text, no logos."
+ ],
+ "cover": {
+  "eyebrow": "フェムケアミスト入門",
+  "title": [
+   "外出先の",
+   "ミストは",
+   "外側だけ"
+  ],
+  "sub": "選び方と使い方の基本",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「外出先で、ちょっと気になるな…」",
+    "種類が多くて、**どれを選ぶか**迷いますよね。",
+    "**選び方・使い方・線引き**を3つにまとめます。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "選ぶ前の4つの視点",
+   "body": "**用途・成分・香り・携帯しやすさ**を目安に。成分表示と使用上の注意も確認します。",
+   "ok": "用途と成分を確認する",
+   "ng": "使用上の注意を見ない",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "使い方は外側にやさしく",
+   "body": "気になったら、前から後ろへ**指の腹でなでるように**。ゴシゴシせずそっと仕上げます。",
+   "ok": "なでるようにそっと",
+   "ng": "何度も強くこする",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "腟の中には使わない",
+   "body": "ミストは**外側用**。内側には自浄作用があるので、洗いすぎず、そっとしておきます。",
+   "ok": "外側だけに使う",
+   "ng": "腟の中に入れる",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存用チェック",
+   "lead": "買う前・使う前にチェック",
+   "points": [
+    "使う場面を決めた",
+    "成分・注意書きを確認",
+    "外側だけに使う"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "受診の目安",
+   "lead": "ミストで様子見せず婦人科へ",
+   "points": [
+    "色の変化や強いにおい",
+    "量が急に増えたとき",
+    "生理外の血、かゆみ、痛み"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "外出先の",
+  "気になる時",
+  "どうしてる？"
+ ],
+ "caption": "外出先や生理の日、デリケートゾーンの不快感がふと気になることはありませんか。そんなときに見かけるフェムケアミストは、外側に使って清潔感やうるおいを補うためのアイテムです。選ぶときは、用途・成分と使用上の注意・香り・携帯しやすさの4つが目安。使うときは前から後ろへ、指の腹でなでるようにやさしく、こすらないのがポイントです。腟の中には使わず、内側はそっとしておきましょう。ミストは今日を気持ちよく過ごすための習慣のひとつで、においや病気を治すものではありません。おりものの色やにおいがいつもと違う、かゆみや痛みが気になるときは、ミストで様子を見ずに婦人科へ相談してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元記事には婦人科医師の監修表記がありますが、投稿内では「監修」とは書いていません。投稿に監修を示すかどうかは、貴社の判断で確認してください。",
+  "受診の目安は元記事の4項目（色・においの変化、量の急な増加、生理中以外の血混じり、かゆみ・痛み）を3つにまとめています。内容に抜けや誤解がないか確認してください。",
+  "「においや病気を治すものではない」は元記事の表現に沿って否定の形で入れています。薬機法の観点で問題がないか確認してください。",
+  "元記事の比較表には「要確認」の項目（Fem femシートの香りなど）があるため、個別の商品情報や価格は使っていません。",
+  "写真は商品を描かず、無地の小さなボトルや日常の場面だけにしています。実際の商品と誤解されないか確認してください。"
+ ],
+ "style": "story",
+ "id": "012",
+ "publish_at": "2026-12-20T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/articles/107",
+ "ai_photo": true
+}
