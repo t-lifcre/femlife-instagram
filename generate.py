@@ -1,6 +1,6 @@
 """まだ投稿にしていない自社の記事・商品から、Claudeで原稿を作る。結果の要約を review.md に書く。
 優先したいテーマがあれば topics.json に書く(なければサイトマップから自動で選ぶ)。"""
-import json, re, sys
+import json, os, re, sys
 from datetime import datetime, timedelta, timezone
 import anthropic, requests
 from bs4 import BeautifulSoup
@@ -118,7 +118,7 @@ def main():
     done = json.loads((ROOT / "published.json").read_text("utf-8"))
     skipped = json.loads((ROOT / "skipped.json").read_text("utf-8"))
     stock = sum(p["id"] not in done for p in posts if (ROOT / "posts" / f"{p['id']}.json").exists())
-    want = min(CONFIG["drafts_per_run"], CONFIG["stock_max"] - stock)
+    want = min(int(os.environ.get("COUNT") or CONFIG["drafts_per_run"]), CONFIG["stock_max"] - stock)
     if want <= 0:
         print(f"在庫が{stock}本あるため、今回は作りません。")
         return
