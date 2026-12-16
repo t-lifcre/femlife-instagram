@@ -46,6 +46,16 @@ review_notesには、人に確認してほしい点を書く。
 "question":["","",""],"caption":"","review_notes":[""]}"""
 
 
+def system():
+    """指示に、仕上がりの見本として過去の良い原稿を添える"""
+    good = json.loads((ROOT / "posts" / "003.json").read_text("utf-8")) if (ROOT / "posts" / "003.json").exists() else None
+    if not good:
+        return RULES
+    keep = {k: good[k] for k in ("photo_prompt", "photo_intro", "photo_tiles", "cover", "slides", "question", "caption")}
+    return (RULES + "\n\n話し言葉の自然さ、共感の入り方、captionの改行の入れ方は次の見本にならう(内容や言い回しはまねない)。"
+            "省略しすぎた不自然な言い方や、見出しだけの硬い文は避ける。\n<example>" + json.dumps(keep, ensure_ascii=False) + "</example>")
+
+
 def page_text(url):
     r = requests.get(url, timeout=30, headers={"User-Agent": "femlife-instagram-bot"})
     r.raise_for_status()
@@ -62,7 +72,7 @@ def draft(client, topic, made):
     """原稿を返す。投稿に向かないページなら理由(文字列)を返す。"""
     msgs = [{"role": "user", "content": f"テーマ: {topic.get('theme') or 'ページの内容から決める'}\n\n作成済みの投稿:\n" + "\n".join(made) + f"\n\n<page>\n{page_text(topic['source'])}\n</page>"}]
     for _ in range(3):
-        res = client.messages.create(model=CONFIG["claude_model"], max_tokens=8000, system=RULES, messages=msgs)
+        res = client.messages.create(model=CONFIG["claude_model"], max_tokens=8000, system=system(), messages=msgs)
         raw = "".join(b.text for b in res.content if b.type == "text")
         try:
             post = json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
