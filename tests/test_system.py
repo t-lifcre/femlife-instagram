@@ -47,8 +47,10 @@ def set_date(i, d):
     p.write_text(json.dumps(o, ensure_ascii=False), "utf-8")
 
 
+for d in (tmp / "drafts").glob("*.json"): d.unlink()
 for i in [p.stem for p in (tmp / "posts").glob("*.json")]: set_date(i, "2999-01-01T00:00:00+09:00")
 assert "ありません" in run("--publish") and not calls; print("OK 予定日前は投稿しない")
+if len(list((tmp / "posts").glob("*.json"))) < 2: raise SystemExit("投稿が2本以上必要です")
 set_date("001", "2020-01-01T00:00:00+09:00"); set_date("002", "2020-01-02T00:00:00+09:00")
 assert "確認のみ" in run() and not calls; print("OK 確認モードでは投稿しない")
 run("--publish")

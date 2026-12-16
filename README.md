@@ -46,6 +46,7 @@
 | 優先したいテーマを足す | `topics.json` に `theme` と `source`（自社ページのURL）を追加 |
 | 文章を直す | 確認依頼のブランチで `posts/番号.json` を編集 → 「2. 画像を作り直す」をそのブランチで実行 → Merge |
 | 投稿日を変える | `posts/番号.json` の `publish_at` を変更 |
+| 公開を保留する | `posts/番号.json` を `drafts` に移す（戻すと再開） |
 | 取り下げる | `posts/番号.json` を削除 |
 | 表紙の写真風画像を作り直す | 原稿の `photo_prompt` を編集 → 「2.」を `ids` に番号、`new_photos` にチェックを入れて実行 |
 | デザインを変える | レイアウトは `render.py`、色とイラストは `art.py` |
