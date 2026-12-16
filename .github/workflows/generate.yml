@@ -44,11 +44,12 @@ jobs:
           [ -z "$ids" ] && exit 0
           python photos.py $ids
           python render.py $ids
-          mkdir -p photos
+          mkdir -p photos drafts
+          ids=$(git ls-files --others --exclude-standard posts | sed -E 's#posts/(.*)\.json#\1#')
           b="drafts-$(date +%Y%m%d-%H%M)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$b" && git add posts images photos skipped.json && git commit -m "Instagram原稿を追加"
+          git switch -c "$b" && git add posts images photos drafts skipped.json && git commit -m "Instagram原稿を追加"
           git push origin "$b"
           for i in $ids; do echo "### $i の画像"; for f in $(ls images/$i | sort -n); do
             echo "<img width=\"240\" src=\"https://github.com/$GITHUB_REPOSITORY/raw/$b/images/$i/$f\">"; done; done >> review.md

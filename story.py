@@ -5,7 +5,7 @@ from common import CONFIG, ROOT
 e = html.escape
 CSS = """
 *{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;overflow:hidden;position:relative;background:#f8f0e9;color:#4a3c31;
-font-family:'Noto Sans CJK JP',sans-serif;line-height:1.7;word-break:auto-phrase;font-feature-settings:'palt'}
+font-family:'Noto Sans CJK JP',sans-serif;line-height:1.7;word-break:auto-phrase;overflow-wrap:anywhere;font-feature-settings:'palt'}
 .sf{font-family:'Noto Serif CJK JP',serif;font-weight:700}em{font-style:normal;font-weight:700;color:#b4545f}
 .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .veil{position:absolute;inset:0;background:linear-gradient(#fbf5f0 0%,#fbf5f0cc 28%,#fbf5f026 48%,#fbf5f000 62%,#fbf5f000 88%,#fbf5f0cc 97%)}
@@ -26,6 +26,8 @@ font-family:'Noto Sans CJK JP',sans-serif;line-height:1.7;word-break:auto-phrase
 .msg{font-size:46px;font-weight:700;line-height:1.55;margin-top:16px}ul{list-style:none;padding:0;margin-top:30px;display:flex;flex-direction:column;gap:18px}
 li{background:#fff;border-radius:20px;padding:24px 34px;font-size:46px;font-weight:700;line-height:1.4}
 .btn{align-self:flex-start;margin-top:26px;background:#b4545f;color:#fff;font-size:42px;font-weight:700;padding:20px 38px;border-radius:16px}
+.tight .list div{font-size:42px;padding:36px 0}.tight .strip img{height:220px}.tight .msg{font-size:41px}.tight .intro p,.tight.intro p{font-size:43px;line-height:1.65}.tight.intro p+p{margin-top:22px}
+.tight .txt{font-size:38px}.tight .vs div{font-size:37px;min-height:170px}.tight li{font-size:42px;padding:18px 30px}.tight .h{font-size:68px}
 .foot{position:absolute;left:78px;right:78px;bottom:40px;display:flex;justify-content:space-between;font-size:30px;font-weight:700;color:#8a7464;line-height:1.4}.cover .foot{color:#4a3c31}
 """
 OK = '<svg viewBox="0 0 46 46"><circle cx="23" cy="23" r="18" fill="none" stroke="#b4545f" stroke-width="6"/></svg>'
