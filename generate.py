@@ -70,7 +70,9 @@ def draft(client, topic, made):
                 return str(post["skip"])
             for k, sl in enumerate(post["slides"]):
                 sl.setdefault("lead", ""); sl.setdefault("points", [])
-                sl["photo"] = {0: 5, 5: 4}.get(k, k)
+                sl.pop("photo", None)
+                if k != 4:  # チェックリストは小さな写真を自動で並べるため指定しない
+                    sl["photo"] = {0: 5, 5: 4}.get(k, k)
                 if sl.get("kind") == "point": sl["no"] = str(k)
             post.update(style="story", id=topic["id"], publish_at=topic["publish_at"], source=topic["source"])
             problems = errors(post) + warnings(post)

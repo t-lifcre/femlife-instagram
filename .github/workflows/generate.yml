@@ -42,6 +42,8 @@ jobs:
         run: |
           ids=$(git ls-files --others --exclude-standard posts | sed -E 's#posts/(.*)\.json#\1#')
           [ -z "$ids" ] && exit 0
+          python render.py $ids   # 写真代をかける前に、文字が収まるか確認
+          ids=$(git ls-files --others --exclude-standard posts | sed -E 's#posts/(.*)\.json#\1#')
           python photos.py $ids
           python render.py $ids
           mkdir -p photos drafts
