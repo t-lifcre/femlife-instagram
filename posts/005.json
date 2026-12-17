@@ -1,0 +1,101 @@
+{
+ "id": "005",
+ "publish_at": "2026-12-18T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/110",
+ "cover": {
+  "eyebrow": "フェムケア用品で迷ったら",
+  "title": [
+   "目的で",
+   "選べば",
+   "迷わない。"
+  ],
+  "sub": "買う前に知りたい選び方",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "lead": "",
+   "photo": 5,
+   "points": [
+    "ソープ、ジェル、オイル、シート…。",
+    "種類が多くて、**どれを選べばいいか分からない**。そんな声をよく聞きます。",
+    "コツは、**何のために使うか**を先に決めること。3つの順番で考えてみましょう。"
+   ]
+  },
+  {
+   "kind": "point",
+   "no": "1",
+   "heading": "目的を決める",
+   "lead": "",
+   "photo": 1,
+   "points": [],
+   "body": "お風呂では**ソープや泡**。乾燥が気になる日は、**ジェルやクリーム**を。",
+   "ok": "使う目的をひとつ決める",
+   "ng": "なんとなく全部そろえる"
+  },
+  {
+   "kind": "point",
+   "no": "2",
+   "heading": "場面で選ぶ",
+   "lead": "",
+   "photo": 2,
+   "points": [],
+   "body": "外出先なら**ふき取りシート**。生理中なら、**吸水ショーツ**なども選べます。",
+   "ok": "使う場面で形を選ぶ",
+   "ng": "シートを入浴の代わりに"
+  },
+  {
+   "kind": "point",
+   "no": "3",
+   "heading": "続けやすさ",
+   "lead": "",
+   "photo": 3,
+   "points": [],
+   "body": "香り、使い心地、容量、価格。**無理なく続けられるか**も大切です。",
+   "ok": "肌に合うか様子を見る",
+   "ng": "「低刺激」だけで決める"
+  },
+  {
+   "kind": "summary",
+   "heading": "買う前のチェックリスト",
+   "lead": "保存して、お買い物のときに。",
+   "points": [
+    "使う目的を決めた",
+    "成分と香りを確かめた",
+    "続けられる価格だった"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは受診を",
+   "lead": "用品は、治療の代わりにはなりません。",
+   "points": [
+    "かゆみや痛みが続く",
+    "おりものや出血がいつもと違う",
+    "尿もれが続く"
+   ],
+   "photo": 4
+  }
+ ],
+ "caption": "フェムケア用品って、種類が多くて迷いませんか？\n\n最初に「洗う・うるおす・外出先で・生理中に」のどれかを決めると、選びやすくなります。\n\nいちばん気になっているのはどれですか？コメントで教えてください。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "「はじめは少量から試す」は記事にない補足です。不要なら削除してください。"
+ ],
+ "photo_prompt": "A Japanese woman in her late twenties in an oatmeal knit top holding two different blank cosmetic containers, one in each hand, comparing them with a playful undecided smile",
+ "style": "story",
+ "photo_intro": "Two Japanese women in their thirties standing at a bright bathroom counter with several blank unbranded bottles and jars, talking and choosing together",
+ "photo_tiles": [
+  "a blank white pump bottle and a small cream jar side by side on a pale stone bathroom shelf",
+  "a linen pouch with a plain unbranded pack of tissues on a cafe table",
+  "a woman's hand applying a little white cream to the back of her other hand",
+  "a Japanese woman in her fifties talking calmly with a female doctor in a white coat in a bright clinic room"
+ ],
+ "question": [
+  "いちばん",
+  "気になる用品は",
+  "どれですか？"
+ ],
+ "ai_photo": true
+}

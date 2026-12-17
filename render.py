@@ -7,7 +7,7 @@ from common import CONFIG, ROOT, errors, load_post
 
 CSS = """
 *{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;overflow:hidden;color:#453826;background:var(--soft);
-font-family:'Noto Sans CJK JP',sans-serif;position:relative;line-height:1.55;word-break:auto-phrase;font-feature-settings:'palt'}
+font-family:'Noto Sans CJK JP',sans-serif;position:relative;line-height:1.55;word-break:auto-phrase;overflow-wrap:anywhere;font-feature-settings:'palt'}
 .sf{font-family:'Noto Serif CJK JP',serif;font-weight:700}
 .page{position:absolute;inset:0;padding:92px 84px 138px;display:flex;flex-direction:column}
 .foot{position:absolute;left:84px;right:84px;bottom:54px;display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:500;color:var(--deep)}
@@ -90,7 +90,7 @@ def render(post, page):
         page.evaluate("()=>{const m=document.querySelector('.mini');if(m&&[...document.querySelectorAll('li')].pop().getBoundingClientRect().bottom>m.getBoundingClientRect().top)m.remove()}")  # 文字と重なる絵は外す
         check = """()=>{const p=document.querySelector('.page')||document.querySelector('.sheet'),r=[...p.children].pop().getBoundingClientRect(),c=document.body.classList.contains('cover');
           return r.bottom>(document.querySelector('.veil')&&c?860:c?(document.body.classList.contains('cta')?800:775):1262)||[...p.querySelectorAll('*')].some(x=>x.getBoundingClientRect().right>1080||x.scrollWidth>x.clientWidth+1)}"""
-        if page.evaluate(check) and not is_story:
+        if page.evaluate(check):
             page.evaluate("document.body.classList.remove('few','four');document.body.classList.add('tight')")  # 文字が多いときは少し詰める
         if page.evaluate(check):
             raise ValueError(f"{post['id']} {i}枚目: 文字が枠からはみ出します")
@@ -104,6 +104,17 @@ if __name__ == "__main__":
     with sync_playwright() as pw:
         br = pw.chromium.launch()
         pg = br.new_page(viewport={"width": 1080, "height": 1350})
+        bad = []
         for x in ids:
-            render(load_post(ROOT / "posts" / f"{x}.json"), pg)
+            try:
+                render(load_post(ROOT / "posts" / f"{x}.json"), pg)
+            except ValueError as ex:  # 1本の失敗で全体を止めない
+                print(f"::warning::{ex}")
+                bad.append(x)
+                shutil.rmtree(ROOT / "images" / x, ignore_errors=True)
+                (ROOT / "posts" / f"{x}.json").replace(ROOT / "drafts" / f"{x}.json")
+                with open(ROOT / "review.md", "a", encoding="utf-8") as f:
+                    f.write(f"\n⚠️ {x} は文字が収まらなかったため、`drafts` に保留しました。\n")
         br.close()
+        if bad and len(bad) == len(ids):
+            sys.exit("画像を1本も作れませんでした。")

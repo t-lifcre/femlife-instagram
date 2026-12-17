@@ -1,10 +1,8 @@
 name: 3. Instagramに投稿する
 on:
   schedule:
-    # 毎日 7:37 / 12:17 / 20:07 (日本時間)。予定時刻を過ぎた投稿を1件ずつ公開
-    - cron: "37 22 * * *"
-    - cron: "17 3 * * *"
-    - cron: "7 11 * * *"
+    # 30分ごとに起動し、投稿枠(7:30 / 12:10 / 20:00 日本時間)の時間帯に1件ずつ公開する
+    - cron: "11,41 * * * *"
   workflow_dispatch:
     inputs:
       publish_now:
@@ -30,7 +28,7 @@ jobs:
           PUBLIC_IMAGE_BASE_URL: ${{ vars.PUBLIC_IMAGE_BASE_URL }}
         run: |
           export GITHUB_SHA=$(git rev-parse HEAD)
-          if [ "${{ vars.AUTO_PUBLISH }}" = "true" ] || [ "${{ inputs.publish_now }}" = "true" ]; then python publish.py --publish; else python publish.py; fi
+          if [ "${{ inputs.publish_now }}" = "true" ]; then python publish.py --publish --force; elif [ "${{ vars.AUTO_PUBLISH }}" = "true" ]; then python publish.py --publish; else python publish.py; fi
       - name: 記録を保存
         run: |
           git config user.name "github-actions[bot]"

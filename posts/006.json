@@ -1,0 +1,101 @@
+{
+ "id": "006",
+ "publish_at": "2026-12-18T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/articles/3",
+ "cover": {
+  "eyebrow": "黒ずみが気になるあなたへ",
+  "title": [
+   "摩擦を",
+   "減らすことから",
+   "始めよう。"
+  ],
+  "sub": "毎日できる3つの習慣",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "lead": "",
+   "photo": 5,
+   "points": [
+    "「黒ずみが気になるけど、**誰にも言えない**」",
+    "そう感じているのは、あなただけではありません。",
+    "原因は、こすれ、乾燥、ホルモンの変化などさまざま。まずは、**毎日の摩擦**を減らしてみませんか。"
+   ]
+  },
+  {
+   "kind": "point",
+   "no": "1",
+   "heading": "手で洗う",
+   "lead": "",
+   "photo": 1,
+   "points": [],
+   "body": "**1日1回**、ぬるま湯と手のひらで。タオルは押し当てて水分をとります。",
+   "ok": "手のひらで、やさしく",
+   "ng": "スクラブやナイロンタオル"
+  },
+  {
+   "kind": "point",
+   "no": "2",
+   "heading": "保湿する",
+   "lead": "",
+   "photo": 2,
+   "points": [],
+   "body": "入浴後は早めに、**外側の皮膚**へ。乾燥すると刺激が重なりやすくなります。",
+   "ok": "脚のつけ根など外側に",
+   "ng": "粘膜に塗る"
+  },
+  {
+   "kind": "point",
+   "no": "3",
+   "heading": "下着を見直す",
+   "lead": "",
+   "photo": 3,
+   "points": [],
+   "body": "下着のこすれも、黒ずみの**原因のひとつ**といわれています。",
+   "ok": "やわらかく、ゆとりのあるもの",
+   "ng": "ゴムやレースが食い込む"
+  },
+  {
+   "kind": "summary",
+   "heading": "摩擦を減らすチェック",
+   "lead": "できたものから、少しずつ。",
+   "points": [
+    "手のひらで洗った",
+    "お風呂上がりに保湿した",
+    "食い込まない下着を選んだ"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "相談したい変化",
+   "lead": "気になるときは、皮膚科や婦人科へ。",
+   "points": [
+    "急に濃くなった、広がった",
+    "しこり・出血・ただれがある",
+    "境目のはっきりした黒い点"
+   ],
+   "photo": 4
+  }
+ ],
+ "caption": "黒ずみが気になるのは、あなただけではありません。\n\n下着のこすれ、乾燥、ホルモンの変化など、理由はさまざま。\nまずは、毎日の「摩擦」を減らすことから始めてみませんか。\n\n正直にお伝えすると、化粧品で色を元に戻すことはできません。だからこそ、肌にやさしい習慣を大切に。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "「体質や不潔のせいとは限りません」は記事の原因整理からの言い換えです。確認をお願いします。"
+ ],
+ "photo_prompt": "A Japanese woman in her thirties wrapped in a soft lilac-beige knit blanket, hugging her own shoulders gently with a peaceful smile, eyes lowered",
+ "style": "story",
+ "photo_intro": "A Japanese woman in her late twenties in a cream loungewear set sitting on a rug by a window hugging her knees, quiet reflective expression",
+ "photo_tiles": [
+  "a woman's hands under softly running water with a little foam in a ceramic basin",
+  "a woman applying moisturizing cream to her forearm in soft morning light, close-up",
+  "neatly folded plain cotton underwear and soft fabrics in a linen drawer",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "question": [
+  "下着選び、",
+  "見直したことは",
+  "ありますか？"
+ ],
+ "ai_photo": true
+}
