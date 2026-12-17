@@ -1,8 +1,9 @@
 """投稿予定時刻を過ぎた承認済み投稿を、1回につき1件だけInstagramに公開する。
   python publish.py            … 確認だけ(投稿しない)
-  python publish.py --publish  … 実際に投稿する"""
+  python publish.py --publish  … 投稿枠(config.jsonのslots)の時間帯なら投稿する
+  python publish.py --publish --force … 時間帯に関係なく投稿する"""
 import json, os, sys, time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import requests
 from common import CONFIG, ROOT, errors, full_caption, load_post
 
@@ -45,6 +46,19 @@ def next_due(log, now):
     return min(due, key=lambda p: datetime.fromisoformat(p["publish_at"]), default=None)
 
 
+def slot_open(log, now):
+    """今が投稿枠(枠の時刻から3時間以内)で、その枠でまだ投稿していなければTrue。
+    GitHubの定時実行は数時間遅れることがあるため、30分ごとに起動してここで判断する。"""
+    local = now.astimezone(timezone(timedelta(hours=9)))
+    last = max((datetime.fromisoformat(v["published_at"]) for v in log.values()), default=None)
+    for s in CONFIG["slots"]:
+        h, m = map(int, s.split(":"))
+        start = local.replace(hour=h, minute=m, second=0, microsecond=0)
+        if start <= local < start + timedelta(hours=3):
+            return last is None or last < start
+    return False
+
+
 def check_connection():
     """投稿せずに、トークンとアカウントIDが正しいかだけ確かめる"""
     if not (os.environ.get("IG_USER_ID") and os.environ.get("IG_ACCESS_TOKEN")):
@@ -58,6 +72,9 @@ def check_connection():
 def main():
     check_connection()
     log = json.loads(LOG.read_text("utf-8")) if LOG.exists() else {}
+    if "--publish" in sys.argv and "--force" not in sys.argv and not slot_open(log, datetime.now(timezone.utc)):
+        print("今は投稿の時間帯ではないか、この枠は投稿済みです。")
+        return
     post = next_due(log, datetime.now(timezone.utc))
     if not post:
         print("今回投稿するものはありません。")
