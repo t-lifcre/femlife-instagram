@@ -1,0 +1,105 @@
+{
+ "photo_prompt": "A Japanese woman in her mid-thirties in an oatmeal knit sweater sitting at a cafe window seat, resting her chin on one hand and looking at a small notebook, thoughtful but relaxed expression, soft daylight",
+ "photo_intro": "two Japanese women in their thirties in casual coats walking side by side along a tree-lined path in autumn, chatting and smiling, natural daylight",
+ "photo_tiles": [
+  "a woman's hands holding a plain cotton pouch over a light wooden table, soft morning light, blank unbranded",
+  "a folded yoga mat and a plain water bottle (blank, unbranded) beside a bed with white linen, calm morning light",
+  "a small analog clock and a glass of water on a bedside table in soft light",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "生理用品の選び方",
+  "title": [
+   "生理用品は",
+   "1つに",
+   "決めない"
+  ],
+  "sub": "量とシーンで選ぶコツ",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「結局、**どれが私に合う**の？」",
+    "種類が増えて、迷ってしまいますよね。",
+    "実は**正解はひとつじゃない**んです。量とシーンで選ぶ考え方を、3つ紹介します。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "量で選ぶ",
+   "body": "量の多い日は**吸収量の大きいもの**、終わりかけは軽めのタイプで。",
+   "ok": "日によって使い分ける",
+   "ng": "1種類に決めこむ",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "シーンで選ぶ",
+   "body": "睡眠中は**長めの夜用ナプキン**、運動やプールはムレを感じにくいタイプも。",
+   "ok": "場面に合わせて選ぶ",
+   "ng": "なんとなく使い続ける",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "交換と使用時間",
+   "body": "ナプキンは数時間おきに。タンポンやカップは**製品の使用時間**を必ず守って。",
+   "ok": "こまめに替える",
+   "ng": "交換を先延ばしにする",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存して使えるチェック",
+   "lead": "生理用品を選ぶ前に、見返してね。",
+   "points": [
+    "今日の量を確認した",
+    "外出や睡眠の場面を考えた",
+    "交換の時間を守れている"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは婦人科へ",
+   "lead": "我慢せず、相談して大丈夫です。",
+   "points": [
+    "2時間もたたず交換が必要",
+    "100円玉より大きな塊",
+    "タンポン中の高熱や発疹"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "あなたの定番は",
+  "ナプキン？",
+  "それとも別？"
+ ],
+ "caption": "ナプキン、タンポン、月経カップ、吸水ショーツ……\n種類が増えて、どれを選べばいいのか迷っていませんか。\n\n実は、生理用品の正解はひとつではありません。\n経血量・生活スタイル・肌質によって、合うものは変わります。\n日によって使い分けるのも、とても自然なことです。\n\nこの投稿では、量とシーンで選ぶ考え方と、交換や使用時間の基本をまとめました。\n\nまた、急に量が増えた、血の塊が続く、かゆみやかぶれが数日たっても引かないときは、製品選びではなく婦人科への相談を。\n\n保存して、選ぶときに見返してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元ページに「この記事の監修者」の見出しがありますが、氏名や内容が確認できないため、投稿では監修には触れていません。",
+  "タンポン・月経カップのTSSと使用時間（8時間以内など）の表現が、元記事のPMDA参照と合っているか確認してください。",
+  "受診の目安の数値（2時間、100円玉、7日以上）は元記事の体感の目安をそのまま使っています。最新の表記か確認してください。",
+  "医師との場面写真（tile 4）に、実在の医療機関やロゴに見える要素が入っていないか確認してください。",
+  "スライドに入りきらなかった受診の目安（月経が7日以上続く、かゆみ・かぶれが数日引かない）は、キャプションでかぶれのみ触れています。必要なら追記してください。"
+ ],
+ "style": "story",
+ "id": "013",
+ "publish_at": "2026-12-20T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/17",
+ "ai_photo": true
+}

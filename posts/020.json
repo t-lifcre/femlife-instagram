@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her mid-forties in an olive linen blouse sitting at a sunlit kitchen table, both hands around a plain ceramic mug, looking out the window with a relaxed, gently thoughtful smile, no text, no logos",
+ "photo_intro": "two Japanese women in their thirties walking along a tree-lined path in soft afternoon light, one in a cream knit sweater and the other in a denim jacket, chatting and smiling naturally",
+ "photo_tiles": [
+  "a woman's hands making soft white foam from a blank, unbranded pump bottle over a ceramic basin in a bright bathroom",
+  "a woman's hands holding a small blank, unbranded jar next to a folded white towel on a wooden bathroom shelf in soft light",
+  "neatly folded breathable cotton clothes in cream and light gray on a wooden shelf with a small linen pouch",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "フェムケアエステが気になる",
+  "title": [
+   "サロンの前に",
+   "セルフケアで",
+   "できること"
+  ],
+  "sub": "毎日の基本と受診の目安",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「**フェムケアエステ**って、私にも必要かな…」",
+    "人には聞きにくいけれど、**ひとりで抱えこまなくて大丈夫**です。",
+    "まずは**セルフケアでできること**と、相談したい目安を整理します。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "外側を清潔に",
+   "body": "入浴のときに、**外側の皮膚**を泡でやさしく。腟の中まで洗う必要はありません。",
+   "ok": "泡で、なでるように洗う",
+   "ng": "ゴシゴシ洗う",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "外側にうるおい",
+   "body": "乾燥が気になるときは、清潔な手で**外側に少量**を、こすらずなじませて。",
+   "ok": "合わなければ使用をやめる",
+   "ng": "合わないのに使い続ける",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "刺激を減らす",
+   "body": "ナプキンは**こまめに交換**。通気性のよい下着を選ぶのも、取り入れやすい工夫です。",
+   "ok": "通気性のよい下着を選ぶ",
+   "ng": "汗ばんだ下着のまま長時間",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、お風呂前に見返してね。",
+   "points": [
+    "外側だけをやさしく洗った",
+    "保湿はこすらずなじませた",
+    "ナプキンをこまめに替えた"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は医療機関へ",
+   "lead": "セルフケアより先に、相談を。",
+   "points": [
+    "おりものが緑・黄・茶色",
+    "強いにおい、量がとても増えた",
+    "強いかゆみ、月経以外の出血"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "続けやすいのは",
+  "洗う？保湿？",
+  "それとも下着？"
+ ],
+ "caption": "「フェムケアエステって、私にも必要かな？」\nそんなふうに気になって、調べている方もいるかもしれません。\n\nデリケートゾーンのケアの土台は、特別な場所に行かなくても今日から始められる、毎日のセルフケアです。\n・外側の皮膚を、泡でやさしく洗う\n・乾燥が気になるときは、外側を保湿する\n・下着や生理用品を見直す\n\nただ、おりものの色やにおいの変化、強いかゆみ、月経ではない出血があるときは、ケアを足すよりも医療機関へ。相談していいことなんです。\n\n受診の目安も、7枚目にまとめています。保存して見返してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "商品ページではなく解説記事として作成しました。商品名・価格は使っていません。",
+  "元ページには婦人科医師の監修コメントがありますが、投稿では監修があるような表現を避けました。投稿での扱いをご確認ください。",
+  "本文にフェムケアエステで何をするかの説明がないため、サロンの内容には触れていません。表紙の「サロンの前に」で問題がないかご確認ください。",
+  "受診の目安は本文の記載に沿って3つにまとめました。「量がとても増えた」は元の表現のままです。かゆみについては「強いかゆみ」としていますが、本文には「かゆみが強くなった」とあります。",
+  "既出の洗い方・保湿の投稿と一部重なります。この投稿は「セルフケアでできる範囲と、その先は医療機関へ」という角度で差別化しました。",
+  "本文では妊娠中・産後の方は自己判断で始めず主治医に相談とされています。captionの注記に入れてあります。"
+ ],
+ "style": "story",
+ "id": "020",
+ "publish_at": "2026-12-23T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/104",
+ "ai_photo": true
+}

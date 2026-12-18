@@ -1,0 +1,107 @@
+{
+ "photo_prompt": "A Japanese woman in her late thirties in an ivory knit lounge set sitting by a sunlit window, a soft towel wrapped around her hair, relaxed and content expression, one hand resting lightly on her forearm",
+ "photo_intro": "a Japanese woman in her thirties in a gray cotton sweatshirt sitting on a sofa in warm evening light, looking slightly tired with one hand on her shoulder, gentle thoughtful expression",
+ "photo_tiles": [
+  "a woman's hand gently stroking a smooth soft cotton towel on a light wooden table, soft natural light",
+  "dried sunflower seeds and rose hips in a small white ceramic dish on a wooden table, natural light, no text",
+  "a neatly folded white towel and a small stool in a calm bright bathroom, warm light, no products",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "商品紹介",
+  "title": [
+   "お風呂あがり",
+   "さらりと",
+   "保湿習慣"
+  ],
+  "sub": "FEMSIRのオイル",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「お風呂あがり、**保湿**まで手が回らない…」",
+    "そんな日もありますよね。ケアは**続けやすさ**が大切です。",
+    "FEMSIRの**オイルエッセンス**を、3つのポイントで紹介します。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "さらりとした感触",
+   "body": "オイルなのに**さらりとしたテクスチャー**。デリケートゾーンを心地よく保湿ケアできます。",
+   "ok": "さらりとした感触で選ぶ",
+   "ng": "使い心地は二の次",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "植物オイルと成分",
+   "body": "ヒマワリ種子油やマカデミア種子油、**ローズヒップ油**を配合。NMNやAPPSも入っています。",
+   "ok": "全成分を見て選ぶ",
+   "ng": "なんとなく選ぶ",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "お風呂あがりに",
+   "body": "毎日の**お風呂あがり**に、2〜3プッシュを指先に。円を描くようにやさしくなじませます。",
+   "ok": "清潔な手で、やさしく",
+   "ng": "強くこすりつける",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "使う前のチェックリスト",
+   "lead": "保存して、使う前に見返してね。",
+   "points": [
+    "清潔な手で使った",
+    "2〜3プッシュをなじませた",
+    "合わなければやめる"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "使う前に知りたいこと",
+   "lead": "不安なときは、無理せず相談を。",
+   "points": [
+    "体調に不安→使う前に主治医へ",
+    "合わないときは使用をやめる",
+    "妊娠中は腕でパッチテスト"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "お風呂あがり",
+  "オイル派？",
+  "クリーム派？"
+ ],
+ "caption": "お風呂あがり、保湿までなかなか手が回らない日もありますよね。\n\nFEMSIR デリケートオイルエッセンスは、デリケートゾーンへの使用を想定した、さらりとしたテクスチャーのオイルです。\n\nヒマワリ種子油・マカデミア種子油・ローズヒップ油をブレンド。ほのかなバニラやマンダリンを思わせる香りも特徴です。\n\n30ml／9,600円（税込・投稿時点）\n\n生理中の使用はお控えください。妊娠中の方は、腕の内側などでパッチテストをしてからご使用ください。肌に合わない場合は使用をおやめください。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "価格9,600円（税込）は「投稿時点」の表記です。投稿日の価格と、30mlの内容量を確認してください。",
+  "ページには「効果を実感」「深部浸透」「くすみ」など効能に当たりうる表現がありますが、薬機法に配慮して使っていません。",
+  "ページに具体的な受診の目安（症状など）はないため、受診スライドは「お取り扱い」の注意事項（主治医に相談、パッチテスト、使用中止）だけで構成しました。",
+  "「生理中の使用はお控えください」はキャプションにのみ入れています。スライドに入れるか確認してください。",
+  "ページに出てくる「セックスレス」などのタグや、併用の案内（ホイップ-スパーリング）、LINE登録の案内は扱っていません。",
+  "写真には商品を描かず、使う場面の雰囲気だけにしています。",
+  "7枚目の見出しを「使う前に知りたいこと」（10文字）に短くしました。"
+ ],
+ "style": "story",
+ "id": "015",
+ "publish_at": "2026-12-21T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/item/87",
+ "ai_photo": true
+}

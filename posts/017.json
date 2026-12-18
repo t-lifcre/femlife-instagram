@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her mid thirties in a light gray knit sweater sitting at a sunny kitchen table, holding a ceramic mug with both hands and looking out the window with a relaxed, curious smile",
+ "photo_intro": "two Japanese women in their thirties in casual cotton tops chatting and laughing on a park bench on a mild afternoon, one holding a canvas tote bag",
+ "photo_tiles": [
+  "a stack of folded soft cotton towels on a wooden shelf next to a small green plant, morning light",
+  "a woman's hands placing a small plain canvas pouch into a tote bag in a bright entryway",
+  "a woman's inner forearm resting on a light wooden table in soft daylight, a cotton pad and a glass of water nearby",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "商品紹介",
+  "title": [
+   "オッテシー",
+   "どう選ぶ？",
+   "3つの目安"
+  ],
+  "sub": "洗う・保湿・ショーツ",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「オッテシーって、**自分に合う**のかな…」",
+    "洗うもの、保湿、下着まで。見るものが多くて迷いますよね。",
+    "今回は、**選ぶ目安を3つ**に絞ってお伝えします。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "役割で3つに分ける",
+   "body": "**洗う・うるおす・身につける**の3役。まず、ほしい役割から考えて。",
+   "ok": "ほしい役割から選ぶ",
+   "ng": "なんとなく全部そろえる",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "容量と形で選ぶ",
+   "body": "ウォッシュは**50ml・100ml・詰め替え**から。まず試すなら50ml。",
+   "ok": "試すなら50mlから",
+   "ng": "迷ったまま決める",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "使う前の約束",
+   "body": "**外側の皮膚まで**。粘膜には使わず、はじめては腕の内側で試して。",
+   "ok": "腕の内側で試してから",
+   "ng": "粘膜にも使う",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "買う前のチェック",
+   "lead": "保存して、買う前に見返してね。",
+   "points": [
+    "ほしい役割を決めた",
+    "容量やサイズを確認した",
+    "使い方とお手入れを読んだ"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は受診を",
+   "lead": "迷ったら、かかりやすいほうで大丈夫。",
+   "points": [
+    "かゆみや痛みが数日続く",
+    "おりものがいつもと違う",
+    "腫れ・しこり・出血がある"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "気になるのは",
+  "洗う？保湿？",
+  "吸水ショーツ？"
+ ],
+ "caption": "オッテシー、気になるけど自分に合うのかな…と迷っていませんか。\n\n洗う・うるおす・身につける、と役割が分かれているので、まずは「何がほしいか」から考えてみてください。\n\n・ウォッシュは50ml・100ml・詰め替え用から選べます\n・ウォッシュと美容液は外側の皮膚まで。はじめては腕の内側で試してから\n・吸水ショーツは、使う前に洗濯方法を確認\n\n価格の例：ウォッシュ50mlは2,150円、美容液120mlは4,600円（いずれも税込・2026年12月14日時点）\n\n受診の目安も、最後のスライドにまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "商品紹介の投稿です。価格（ウォッシュ50ml 2,150円、美容液 4,600円・税込）は、ページ公開日の2026-12-14時点の表記です。投稿時点の最新価格をご確認ください。",
+  "元ページに「この記事の監修者」の見出しはありますが、名前や内容が本文にありません。そのため監修表記は入れていません。",
+  "写真には商品を描かず、使う場面の雰囲気だけにしています。実物の商品画像は別途差し替えが必要か、ご確認ください。",
+  "受診の目安は、本文の5項目から3つを選びました。残りの項目（経血量の急な増加、ケア用品での赤み・かゆみ）はキャプションに入れていません。",
+  "吸水ショーツは価格が本文にないため、価格例には入れていません。吸水量などの数値も、誤解を避けて省きました。",
+  "「CICA」「無添加・弱酸性」などの成分や処方の表現は、効能の暗示になりかねないためスライドでは使っていません。入れたい場合は表現を確認してください。"
+ ],
+ "style": "story",
+ "id": "017",
+ "publish_at": "2026-12-22T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/109",
+ "ai_photo": true
+}

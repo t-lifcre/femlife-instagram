@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties in a cream knit sweater sitting on a sofa by a window in soft afternoon light, one hand resting lightly on her cheek, gentle relaxed smile, looking slightly off camera",
+ "photo_intro": "a Japanese woman in her thirties in a gray sweatshirt sitting on a sofa in the evening with a smartphone in her hands, warm lamp light, thoughtful expression",
+ "photo_tiles": [
+  "three small blank, unbranded containers (a pump bottle, a round jar and a tube) lined up on a light wooden shelf, soft natural light, no labels",
+  "a woman's clean hands pressing the pump of a blank, unbranded bottle so a small drop lands on her fingertips, white towel in the background",
+  "a woman's hand placing the lid back on a small blank, unbranded jar next to a folded white cotton towel on a bathroom shelf, soft morning light",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "デリケートゾーンの保湿",
+  "title": [
+   "洗ったあとの",
+   "保湿、",
+   "どうしてる？"
+  ],
+  "sub": "選び方と使い方の基本",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「洗ったあと、**なんだか乾く**かも…」",
+    "でも何を選べばいいか分からず、そのままの方も多いはず。",
+    "**外側の皮膚だけ**の、選び方と使い方を3つにまとめました。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "選ぶ軸は3つ",
+   "body": "**使用感・香り・使う部位**で選べます。美容液、オイル、ミルク、バームなど形もいろいろ。",
+   "ok": "好みの使用感で選ぶ",
+   "ng": "検索したまま止まる",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "外側に少量を",
+   "body": "清潔な手に**少量**を取って、外側の皮膚にこすらずなじませます。",
+   "ok": "こすらずなじませる",
+   "ng": "腟の中まで使う",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "合わなければ中止",
+   "body": "初めては**少ない量から**。赤みやかゆみ、ヒリヒリを感じたらやめましょう。",
+   "ok": "少量から試す",
+   "ng": "もったいないで続ける",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、買う前も使う前も。",
+   "points": [
+    "使用感と香りを決めた",
+    "外側にこすらずなじませた",
+    "少量から試して様子を見た"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは相談を",
+   "lead": "ケアより先に、相談しましょう。",
+   "points": [
+    "おりものが緑・黄・茶色",
+    "強いにおい、量が増えた",
+    "月経以外の出血がある"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "あなたの保湿は",
+  "とろみ派？",
+  "さらり派？"
+ ],
+ "caption": "洗ったあとの乾燥、なんとなく気になっていませんか。\n\n「どれを選べばいいか分からない」と、検索したまま止まっている方も多いはず。ひとりで抱えこまなくて大丈夫です。\n\nフェムケア美容液は、デリケートゾーンの外側の皮膚にうるおいを与えるための化粧品。選ぶときは、使用感・香り・使う部位の3つを見てみてください。\n\n使うときは、少量から。外側の皮膚にこすらずなじませて、赤みやかゆみを感じたら使うのをやめましょう。\n\nかゆみやおりものの変化があるときは、ケアだけで済ませず医療機関へ。受診の目安も、最後のスライドにまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "ページ内に「監修婦人科医師」の記載がありますが、投稿では専門家の監修に触れていません。掲載してよいか、必要なら確認してください。",
+  "商品名・価格・内容量は投稿に入れていません。比較表のotte c.の内容量(120ml)と商品一覧の表記が合っているか、リンク先で確認してください。",
+  "「うるおいを与える」は本文の表現に沿っていますが、広告表現として問題がないか最終チェックをお願いします。",
+  "既存投稿のオイル選び、amulets、FEMSIRのオイルの投稿と保湿の話題が近いため、重なりが気になるかご判断ください。",
+  "受診の目安は本文の記載から3つに絞っています。かぶれは皮膚科、おりものや更年期は婦人科という相談先の違いはcaptionに入れていません。",
+  "妊娠中・産後の方は使う前に主治医へ相談するよう本文にあります。captionの注意書きで足りるか確認してください。"
+ ],
+ "style": "story",
+ "id": "016",
+ "publish_at": "2026-12-21T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/111",
+ "ai_photo": true
+}

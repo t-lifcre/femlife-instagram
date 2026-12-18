@@ -1,0 +1,107 @@
+{
+ "photo_prompt": "A Japanese woman in her early thirties in a soft grey knit sweater sitting on a sofa by a bright window, holding a plain mug with both hands, relaxed curious expression, looking slightly off to the side",
+ "photo_intro": "two Japanese women in their thirties in casual cotton tops chatting at a sunlit cafe table, one listening with a gentle smile, plain cups on the table, relaxed everyday mood",
+ "photo_tiles": [
+  "a woman's hands lathering soft white foam between the palms over a ceramic basin, bright bathroom light",
+  "a green leafy branch in a clear glass vase beside a folded white towel on a sunlit wooden shelf",
+  "the inner forearm of a woman resting on a light wooden table in soft daylight, sleeve rolled up, calm mood",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "商品紹介",
+  "title": [
+   "ピトン",
+   "どれから",
+   "選ぶ？"
+  ],
+  "sub": "洗う・うるおす・機器",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「ピトン、**気になる**けど…どれから見よう？」",
+    "ラインナップが広いと、迷いますよね。",
+    "今日は**洗う・うるおす・機器**の3つに分けて、選ぶ目安をお話しします。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "洗う・うるおす",
+   "body": "ソープ、オイル、美容液と、**役割ごと**に選べるラインです。",
+   "ok": "役割で分けて見る",
+   "ng": "名前だけで決める",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "成分で選ぶ",
+   "body": "ハワイ産の**タマヌオイル**を主要成分に、ソープなどへ配合と案内されています。",
+   "ok": "全成分表示を確認する",
+   "ng": "イメージだけで選ぶ",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "使うのは外側だけ",
+   "body": "ソープも美容機器も、使うのは**デリケートゾーンの外側**まで。腟には使いません。",
+   "ok": "腕の内側などで試す",
+   "ng": "粘膜にまで使う",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "選ぶ前のチェックリスト",
+   "lead": "保存して、選ぶときに見返してね。",
+   "points": [
+    "洗うか保湿か決めた",
+    "全成分表示を見た",
+    "外側だけに使うと確認"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは医療機関へ",
+   "lead": "ケア用品で様子を見る前に、相談を。",
+   "points": [
+    "かゆみや痛みが数日以上続く",
+    "おりものにいつもと違う変化",
+    "使うたび赤みやかゆみが出る"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "気になるのは",
+  "ソープ？",
+  "オイル？"
+ ],
+ "caption": "「ピトン」が気になるけれど、種類が多くてどれから見ようか迷う…。\n公式サイトの情報の範囲で、ラインナップを整理しました。\n\n洗う：ソープ 5,750円\nうるおす：オイル 10,700円／美容液 9,600円\n※税込・2026年12月時点\n\nほかにセットや、デリケートゾーン専用の美容機器もあります。\nどれも使うのは外側まで。はじめては腕の内側などで試してから。\n\n受診の目安も、最後にまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "キャプションの価格（ソープ5,750円・オイル10,700円・美容液9,600円、税込）は記事公開日の2026年12月時点の表記です。投稿時点の販売ページと一致するか確認してください。",
+  "美容機器pitôn home（94,300円）とセット（15,650円）の価格は、キャプションには載せていません。載せる場合は価格と「時点」を確認してください。",
+  "「フリー処方」「主要成分」はすべて公式の案内として書いています。表現が断定になっていないか確認してください。",
+  "本文に「この記事の監修者」欄はありますが、氏名や内容が読み取れませんでした。そのため監修には触れていません。",
+  "本文下部の関連商品一覧には、性的用途の商品（プレジャー用品など）が混ざっていました。投稿では使っていません。",
+  "写真にはpitônの商品や美容機器を描いていません。実物と違う画像にならないよう、使う場面の雰囲気だけにしています。",
+  "フェムライフでの取り扱いと在庫状況を、リンク先の商品ページで確認してください。"
+ ],
+ "style": "story",
+ "id": "019",
+ "publish_at": "2026-12-22T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/108",
+ "ai_photo": true
+}
