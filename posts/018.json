@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her early thirties in a soft ivory knit top, sitting by a sunlit window with a towel around her shoulders after a bath, smiling gently with relaxed shoulders, no products in view",
+ "photo_intro": "a Japanese woman in her thirties in a light gray sweatshirt sitting on a sofa at home in the evening, hugging a cushion with a thoughtful, relaxed expression, warm lamp light",
+ "photo_tiles": [
+  "a woman's hands holding soft, fluffy white foam over a white bathroom basin, gentle steam in the air, no containers or labels",
+  "a glass of water and a folded white towel on a wooden bathroom shelf in soft morning light",
+  "a bathtub tray with a lit candle and a folded cotton towel, calm weekend evening mood, no text",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "商品紹介",
+  "title": [
+   "洗う時間は",
+   "もちもち泡",
+   "で包んで"
+  ],
+  "sub": "ホイップウォッシュ",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「毎日洗うなら、**やさしい**ものがいいな…」",
+    "そう思う方に、最初から泡で出てくるウォッシュを紹介します。",
+    "**炭酸のもちもち泡**の、3つの特徴を見ていきましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "もちもち炭酸泡",
+   "body": "炭酸の**もちもち泡**が肌に密着。最初から泡で出てくるタイプです。",
+   "ok": "泡で包むように洗う",
+   "ng": "ごしごしこする",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "保湿成分も配合",
+   "body": "グリセリン、セラミドAP・NP、**ヒアルロン酸Na**などを配合しています。",
+   "ok": "洗いながら保湿を意識",
+   "ng": "保湿は後回しにする",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "週一の泡パックも",
+   "body": "日常の洗浄に加えて、**週一の泡パック**にも使えます。",
+   "ok": "週1回のスペシャルケア",
+   "ng": "いつも同じ洗い方だけ",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "使い方チェック",
+   "lead": "保存して、お風呂の前に見返してね。",
+   "points": [
+    "外陰部の外側だけ洗った",
+    "3〜4プッシュの泡を使った",
+    "十分に洗い流した"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは相談を",
+   "lead": "違和感があれば、無理せず。",
+   "points": [
+    "使用中に異常を感じた",
+    "使用後に違和感がある",
+    "中止して医師等に相談"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "泡パックは",
+  "気になる？",
+  "毎日ケア派？"
+ ],
+ "caption": "デリケートゾーンを洗う時間に、保湿を意識したケアも取り入れたい。\nそんな方に向けた、泡タイプのウォッシュ「ホイップウォッシュ」をご紹介します。\n\n最初から泡で出てくるので、炭酸のもちもち泡で肌を包み込むように洗えます。\nグリセリン、セラミドAP・NP、ヒアルロン酸Naなどを配合。週一の泡パックにも使えます。\n\n使い方は、3〜4プッシュの泡で外陰部をやさしく洗い、十分に流すだけ。膣内には使わず、外側だけにしてくださいね。\n\n内容量は130g、香りはフローラルムスク。価格は3,660円（税込・投稿時点）です。\n使用中や使用後に違和感があれば、使用をやめて医師等にご相談ください。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "価格3,660円（税込）は投稿時点の表記です。キャプションの「投稿時点」を実際の日付にするか、最新の価格か確認してください。",
+  "作成済みの「炭酸の泡で洗う、という選択。（FEMSIR ホイップウォッシュ）」と、炭酸泡のウォッシュという切り口が近いです。FEMSIR スパークリングホイップウォッシュ（3,300円）とは別商品ですが、重複と感じる場合は投稿時期をずらすか、見送りを検討してください。",
+  "「汚れにアプローチ」「くすみ」「高濃度美容成分」「ナイアシンアミド・プラセンタ」などの表現は、効能の暗示になるおそれがあるため使っていません。保湿の表現が問題ないかも確認してください。",
+  "ページに書かれた使い方（3〜4プッシュ、外陰部の外側のみ、ヒダは泡で包む、十分に洗い流す）以外は載せていません。泡パックの放置時間などはページにないため、記載していません。",
+  "受診の目安は、ページの使用上の注意（異常や違和感があれば使用を中止し、必要に応じて医師等に相談）だけを根拠にしています。",
+  "写真には商品を描いていません。実物の容器と違う画像にならないよう、泡や入浴の場面だけにしています。"
+ ],
+ "style": "story",
+ "id": "018",
+ "publish_at": "2026-12-23T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/item/41",
+ "ai_photo": true
+}

@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her forties wearing an oatmeal-colored linen blouse, sitting on a sofa in soft afternoon light, one hand resting lightly on her cheek, gentle relaxed smile looking slightly away from the camera",
+ "photo_intro": "a Japanese woman in her thirties in a light gray sweatshirt sitting on a living room floor with a cushion, looking at her smartphone with a thoughtful, slightly puzzled expression, warm evening lamp light",
+ "photo_tiles": [
+  "three blank unbranded containers, a pump bottle, a small jar and a tube, arranged on a light wooden tray beside a folded white towel, no text, soft natural light",
+  "a woman's hands gently spreading a small amount of lotion over the back of her own hand, a blank unbranded pump bottle on a bathroom shelf in the background, soft morning light",
+  "a woman's hand holding a small blank unbranded jar with the lid slightly open above a neatly folded cotton towel, calm bright bathroom atmosphere",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "デリケートゾーンの保湿",
+  "title": [
+   "洗ったあと",
+   "うるおい",
+   "どうする？"
+  ],
+  "sub": "選び方と使い方の基本",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「洗ったあと、なんだか**乾く**かも…」",
+    "そう感じても、何を選べばいいか迷いますよね。",
+    "今日は**選び方と使い方の基本**を、3つにまとめました。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "3つの見方で選ぶ",
+   "body": "**使用感・香り・使う部位**で選べます。美容液、オイル、ミルク、バームなどがあります。",
+   "ok": "好みの使用感で選ぶ",
+   "ng": "香りや部位を見ない",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "外側にこすらず",
+   "body": "洗ったあとの清潔な肌に、少量を**外側だけ**こすらずなじませます。",
+   "ok": "外側にやさしくなじませる",
+   "ng": "腟の中まで洗う",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "合わなければ中止",
+   "body": "赤み・かゆみ・ヒリヒリを感じたら、**使うのをやめて**ください。初めては少量から。",
+   "ok": "少量から試す",
+   "ng": "もったいないと続ける",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存版チェックリスト",
+   "lead": "洗ったあとに、見返してね。",
+   "points": [
+    "清潔な肌に少量をとった",
+    "外側だけ、こすらずなじませた",
+    "違和感があれば中止する"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは医療機関へ",
+   "lead": "いつもと違うと感じたら、早めに相談を。",
+   "points": [
+    "おりものが緑・黄・茶色",
+    "強いにおい、量がとても増えた",
+    "月経以外の出血、強いかゆみ"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "保湿するなら",
+  "美容液？オイル？",
+  "ミルク？バーム？"
+ ],
+ "caption": "洗ったあと、デリケートゾーンの乾燥が気になる。\nでも、何を選べばいいのか分からなくて、検索したまま止まっていませんか。\n\nフェムケア美容液は、デリケートゾーンの外側の皮膚にうるおいを与えるための化粧品です。\n選ぶときは、使用感・香り・使う部位の3つを見てみてくださいね。\n\n使うときは、少量を外側にこすらずなじませて。赤みやかゆみ、ヒリヒリを感じたら、使うのをやめましょう。\n\nかゆみやにおい、おりものの変化があるときは、化粧品のケアだけで済ませず、医療機関に相談してください。受診の目安も、最後にまとめています。\n\n保存して、あとから見返してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元ページには婦人科医師の監修者の記載がありますが、投稿内では監修に触れていません。投稿で触れる場合は、掲載可否と表記を確認してください。",
+  "商品名・価格・他社商品は入れていません。商品紹介を入れる場合は、別の投稿での扱いをご判断ください。",
+  "受診の目安は、ページの「受診の目安」にある、おりものの色・においや量、かゆみ、月経以外の出血から3つにまとめました。省略した項目(更年期の乾燥、皮膚科とのかかわりなど)は、記事で確認する流れにしています。",
+  "「うるおいを与える化粧品」という表現は、ページ内の説明に合わせています。効能の暗示にならないか、最終確認をお願いします。",
+  "既存投稿の「あれこれ足さない保湿」や「オイル選び」と一部のテーマが近いため、重複感がないか確認してください。この投稿は、保湿アイテムの種類を超えた選び方、洗ったあとの使い方、合わないときの対応に絞っています。",
+  "妊娠中・産後の方への案内は、captionの定型文のみです。ページにある「次の健診を待たずに連絡」という目安は、字数の都合で入れていません。"
+ ],
+ "style": "story",
+ "id": "016",
+ "publish_at": "2026-12-22T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/111",
+ "ai_photo": true
+}

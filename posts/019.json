@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties in a cream knit sweater sitting on a sofa with a warm mug in both hands, looking at a smartphone with a curious, relaxed expression, soft afternoon light from a window, screen not visible",
+ "photo_intro": "two Japanese women in their thirties in casual cardigans walking side by side along a tree-lined path, chatting and smiling, soft daylight",
+ "photo_tiles": [
+  "a few fresh green leaves and a small empty wooden bowl on a sunlit wooden table, no products",
+  "a woman's hands resting on a neatly folded white cotton towel near a bathroom window, soft morning light",
+  "a folded cotton pajama set and a glass of water on a bed with white linen, calm evening atmosphere",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "商品紹介",
+  "title": [
+   "ピトンって",
+   "どんな",
+   "ブランド？"
+  ],
+  "sub": "洗う・うるおす・選び方",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「ピトン、**気になる**けど何から見よう…」",
+    "種類が幅広いから、迷いますよね。",
+    "公式の情報をもとに、**選ぶ目安**を3つにまとめました。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "植物由来が軸",
+   "body": "**タマヌオイル**を主要成分に、ソープ・オイル・美容液に配合と案内されています。",
+   "ok": "成分表示まで確認する",
+   "ng": "名前だけで決める",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "洗う・うるおす",
+   "body": "洗うならソープ、うるおすなら**オイルかセラム**。質感の好みで選べます。",
+   "ok": "質感の好みで選ぶ",
+   "ng": "とにかく全部そろえる",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "使うのは外側だけ",
+   "body": "ソープも美容機器も、使うのは**デリケートゾーンの外側**まで。粘膜には使いません。",
+   "ok": "外側の皮膚だけに使う",
+   "ng": "腟の中まで使う",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "選ぶ前のチェックリスト",
+   "lead": "保存して、買う前に見返してね。",
+   "points": [
+    "成分表示を確認した",
+    "使うのは外側だけと知った",
+    "腕の内側で試してみた"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは医療機関へ",
+   "lead": "いつもと違うと感じたら、早めに。",
+   "points": [
+    "かゆみや痛みが数日続く",
+    "おりものにいつもと違う変化",
+    "使うたびに赤みやかゆみ"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "気になるのは",
+  "ソープ？オイル？",
+  "それともセット？"
+ ],
+ "caption": "ピトン、気になるけど種類が多くて迷う…。そんな方へ。\n\npitôn（ピトン）は、タマヌオイルを主要成分にした、植物由来とサロン発想のフェムケアブランドと公式で紹介されています。\n\n洗うソープ、うるおすオイルとセラム、ソープとオイルのセット、デリケートゾーン専用の美容機器まで、ラインナップはさまざま。\nどれも使うのはデリケートゾーンの外側まで。成分や質感、使う場面を目安に、ご自分のペースで選んでみてください。\n\n価格の一例：Femcare Soap 5,750円、Femcare Set 15,650円（いずれも税込・2026年12月14日時点）\n\nかゆみや痛みが続くなど、いつもと違うときは、ケア用品で様子を見るより先に医療機関へ。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "キャプションの価格（Femcare Soap 5,750円、Femcare Set 15,650円）は、2026年12月14日時点・税込の表記です。投稿時点の価格と「時点」の表記を確認してください。",
+  "元ページの「この記事の監修者」欄は中身が空でした。投稿には監修をうかがわせる表現を入れていません。",
+  "「植物由来」「タマヌオイルを主要成分」は、ページに書かれた公式の案内として「と案内されています」「と公式で紹介されています」の形にしています。公式サイトの最新表記と合っているか確認してください。",
+  "写真は商品を描かず、使う場面の雰囲気だけにしています。生成画像に文字やブランド表示、容器が入っていないか確認してください。",
+  "美容機器pitôn home（94,300円）は、使用頻度や使い方の詳細を載せると誤解されやすいため、投稿では「専用の美容機器」と触れるだけにしました。取り上げ方に問題がないか確認してください。",
+  "受診の目安は、ページの「こんなときは医療機関へ」にある項目のうち3つだけを使っています。"
+ ],
+ "style": "story",
+ "id": "019",
+ "publish_at": "2026-12-23T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/108",
+ "ai_photo": true
+}

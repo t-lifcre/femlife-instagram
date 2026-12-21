@@ -1,0 +1,107 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties in a light gray knit sweater sitting at a sunlit wooden table by a window, holding a plain ceramic mug with both hands, looking out softly with a relaxed, curious smile",
+ "photo_intro": "two Japanese women in their thirties in casual cotton tops chatting on a cafe terrace bench on a mild afternoon, one listening with a gentle smile, natural and relaxed mood",
+ "photo_tiles": [
+  "a clean bathroom shelf with a folded white towel and a small green plant in soft morning light, no bottles or labels",
+  "a woman's hands resting on a folded cotton towel after a bath, soft warm light, bare simple background",
+  "a woman's hands laying soft dark cotton laundry flat on a wooden drying rack beside a bright window",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "商品紹介",
+  "title": [
+   "otte c.",
+   "3つの役割",
+   "どう選ぶ？"
+  ],
+  "sub": "ラインナップと選び方",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「otte c.って、どんなブランド？」",
+    "気になって調べても、種類が多くて迷いますよね。",
+    "まずは**洗う・うるおす・身につける**の3役割で、ざっくり見てみましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "洗う：3タイプ",
+   "body": "泡タイプのウォッシュは、**50ml・100ml・詰め替え**から選べます。",
+   "ok": "容量・形で選ぶ",
+   "ng": "なんとなく選ぶ",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "うるおす：セラム",
+   "body": "洗ったあとの清潔な肌に、**適量をなじませるだけ**。洗い流しは不要です。",
+   "ok": "外側の皮膚にだけ使う",
+   "ng": "腟など粘膜に使う",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "吸水ショーツ",
+   "body": "吸水量は最大80ml、目安は50ml。**洗濯方法を守って**使います。",
+   "ok": "ぬるま湯で手洗い",
+   "ng": "高温洗い・乾燥機",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "買う前のチェックリスト",
+   "lead": "保存して、選ぶときに見返してね。",
+   "points": [
+    "使う場面を考えた",
+    "容量やサイズを確認した",
+    "パッチテストをした"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは受診を",
+   "lead": "いつもと違うと感じたら相談を。",
+   "points": [
+    "かゆみ・痛みが数日以上続く",
+    "おりものの量・色の変化",
+    "使うたび赤み・かゆみ"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "気になるのは",
+  "洗う？保湿？",
+  "ショーツ？"
+ ],
+ "caption": "「otte c.って、どんなブランド？」と気になっている方へ。\n\notte c.は、洗う・うるおす・身につけるの3つで見られるフェムケアブランドです。\n\n・洗う：フェミニンウォッシュ（50ml／100ml／詰め替え用）\n・うるおす：フェミニンモイスチャーセラム\n・身につける：吸水ショーツ\n\nウォッシュとセラムは、外側の皮膚にだけ使うもの。はじめて使うときは、腕の内側などで試してから使うのがおすすめです。\n吸水ショーツは、洗濯方法を確認してからどうぞ。\n\nウォッシュ50mlは2,150円（税込・2026年12月14日時点）。\n\n受診の目安も、最後にまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "価格（ウォッシュ50ml 2,150円）は記事公開日の2026年12月14日時点の税込表記です。投稿時点の価格と「時点」の書き方を確認してください。",
+  "元ページの「この記事の監修者」欄は中身が空でした。投稿には監修について一切書いていません。",
+  "元ページには他ブランドの商品も多数並んでいますが、otte c.の情報だけを使っています。",
+  "無添加・弱酸性・CICA配合・日本製は、効能と受け取られないよう、スライドとキャプションには入れていません。入れる場合は表現を確認してください。",
+  "吸水ショーツの価格は、ページに載っていないため書いていません。",
+  "写真は商品を描かず、使う場面の雰囲気だけにしています。商品画像を差し込む場合は実物を確認してください。",
+  "受診の目安は、ページの5項目から3つを選んで短くしています。選び方で問題がないか確認してください。"
+ ],
+ "style": "story",
+ "id": "017",
+ "publish_at": "2026-12-23T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/109",
+ "ai_photo": true
+}

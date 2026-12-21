@@ -1,0 +1,107 @@
+{
+ "photo_prompt": "A Japanese woman in her mid-thirties with a shoulder-length bob, wearing an oatmeal linen blouse, sitting by a bright window holding a ceramic mug with both hands, gentle relaxed smile, soft morning light",
+ "photo_intro": "two Japanese women in their thirties in casual knit sweaters chatting over tea at a sunlit cafe table, one listening and nodding warmly, natural candid mood",
+ "photo_tiles": [
+  "a small wooden bowl of rice bran and a piece of natural beeswax on a folded linen cloth, soft daylight",
+  "a single white plumeria flower floating in a shallow glass bowl of water near a window, calm atmosphere",
+  "a folded white cotton towel and a glass of water on a tidy bathroom shelf, soft natural light",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "商品紹介",
+  "title": [
+   "あれこれ",
+   "足さない",
+   "保湿"
+  ],
+  "sub": "amuletsの選び方",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「保湿って、**種類が多くて迷う**…」",
+    "外側の保湿は、**ひとつに絞る**のも一案です。",
+    "今日は**amulets**を選ぶ前の、3つの目安をご紹介。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "成分はシンプル",
+   "body": "塩化マグネシウム8%に米ぬか油など。**防腐剤・着色料は不使用**です。",
+   "ok": "成分表示を見て選ぶ",
+   "ng": "なんとなくで選ぶ",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "香りで選べる",
+   "body": "香りが苦手なら**無香料**、ほんのり楽しみたいならプルメリア。",
+   "ok": "好みの香りを選ぶ",
+   "ng": "苦手な香りを選ぶ",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "使うのは外側",
+   "body": "使うのは**外側の皮膚**まで。腟などの粘膜には使いません。",
+   "ok": "外側の皮膚にだけ使う",
+   "ng": "粘膜に使う",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存用チェックリスト",
+   "lead": "使う前に、見返してください。",
+   "points": [
+    "パッチテストをした",
+    "成分表示を確認した",
+    "合わなければ使用中止"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは医療機関へ",
+   "lead": "迷ったら、早めに相談を。",
+   "points": [
+    "かゆみ・痛みが数日以上続く",
+    "おりものにいつもと違う変化",
+    "腫れ・ただれ・出血がある"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "香りで選ぶなら",
+  "無香料？",
+  "プルメリア？"
+ ],
+ "caption": "デリケートゾーンの保湿、種類が多くて迷いますよね。\n\namulets（エミュレーツ）は、ミネラル（マグネシウム）に着目した保湿ブランド。成分をしぼったシンプルな処方で、防腐剤・着色料は使っていません。\n\n「インティメイトリップ」は、無香料とプルメリアの2種。デリケートゾーンの外側の皮膚に使う保湿アイテムで、全身の保湿にも使えます。\n価格は各4,320円（税込・2026年12月17日時点）です。\n\n使うのは外側の皮膚まで。最初はパッチテストをして、合わないと感じたら使用を中止してくださいね。\n受診の目安も、最後にまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "価格(4,320円・税込)は2026年12月17日時点の記事表記です。投稿時点の商品ページと一致しているか確認してください。",
+  "元ページの「この記事の監修者」欄は内容が空欄でした。そのため、監修があるような表現は入れていません。",
+  "「全身の保湿にも使える」「防腐剤・着色料は不使用」は、元ページの記載をそのまま使っています。メーカー情報と照らして確認してください。",
+  "元ページにある「べたつきにくい」「肌あたりやさしい」は、使用感の表現で効能と受け取られる可能性があるため、原稿には入れていません。",
+  "商品の実物と違う画像にならないよう、写真には商品や容器を描いていません。",
+  "プルメリアには香り成分が入っています。香りの好みやアレルギーに関する注意書きを追加するか、ご検討ください。",
+  "受診の目安は元ページの記載から3項目を選びました。「使うたびに赤み・かゆみが出る」は、チェックリストの「合わなければ使用中止」で触れています。"
+ ],
+ "style": "story",
+ "id": "014",
+ "publish_at": "2026-12-22T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/85",
+ "ai_photo": true
+}

@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her forties in an oatmeal linen shirt sitting on a sofa by a bright window, holding a ceramic mug with both hands, relaxed and gently smiling expression",
+ "photo_intro": "a Japanese woman in her thirties in a gray knit sweater sitting at a wooden table by the window in the evening, looking at her smartphone with a thoughtful expression",
+ "photo_tiles": [
+  "a woman's hands holding soft white foam in the palms above a ceramic basin in a bright bathroom",
+  "a glass of water and a folded white towel on a wooden shelf beside a sunlit window",
+  "a woman's hand setting a blank, unbranded white tube on a wooden bathroom shelf next to a folded cotton towel",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "フェムケアエステの話",
+  "title": [
+   "サロンの前に",
+   "知っておきたい",
+   "セルフケア"
+  ],
+  "sub": "できることと受診の目安",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「フェムケアエステって、**自分にも必要**かな？」",
+    "気になるけれど、人には聞きにくいですよね。",
+    "まずは**毎日のセルフケア**から。3つのことと、受診の目安をお伝えします。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "土台は毎日のケア",
+   "body": "特別な場所に行かなくても、**毎日のセルフケア**から始められます。",
+   "ok": "外側をやさしく洗う",
+   "ng": "腟の中まで洗う",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "おりものは体のしくみ",
+   "body": "おりものは腟の**自浄作用**によるもの。体を守るしくみの一部です。",
+   "ok": "必要以上に洗わない",
+   "ng": "ケア不足だと思う",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "合わないはやめる",
+   "body": "赤みやかゆみ、ヒリヒリを感じたら、**使うのをやめる**のが基本です。",
+   "ok": "合わないと感じたらやめる",
+   "ng": "もったいないと使い続ける",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、お風呂のときに見返してね。",
+   "points": [
+    "外側だけをやさしく洗った",
+    "乾燥が気になれば外側を保湿",
+    "ナプキンをこまめに替えた"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は医療機関へ",
+   "lead": "セルフケアより先に、相談を。",
+   "points": [
+    "おりものの色が緑・黄・茶色",
+    "強いにおい・強いかゆみ",
+    "月経ではない出血"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "今夜試すなら",
+  "洗い方？",
+  "それとも保湿？"
+ ],
+ "caption": "フェムケアエステって、自分にも必要なのかな？\nそんなふうに気になって、調べている方も多いのではないでしょうか。\n\nデリケートゾーンのケアの土台は、特別な場所に行かなくても始められる、毎日のセルフケアです。\n外側の皮膚をやさしく洗って、乾燥が気になるときは外側を保湿。下着や生理用品の見直しも、取り入れやすい工夫です。\n\nただし、おりものの色やにおい、量の変化、強いかゆみ、月経ではない出血があるときは、サロンやセルフケアだけで対処せず、医療機関へ。\n相談していいことなんです。\n\n保存して、お風呂のときに見返してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元記事には婦人科医師の監修コメントがありますが、投稿内では監修があるように見える表現は使っていません。投稿で触れるかどうかを確認してください。",
+  "元記事にはサロンで行う施術の具体的な説明がないため、フェムケアエステの内容には触れていません。表紙の「サロンの前に」で問題ないか確認してください。",
+  "おりものの色・においなどの受診の目安は元記事の内容です。スライドでは量の増加を省き、キャプションにだけ入れています。",
+  "「自浄作用」は元記事の説明に沿った表現です。体のしくみの説明として問題ないか確認してください。",
+  "既存投稿（洗い方、ニオイと受診の目安など）と一部重なるため、「セルフケアの範囲とサロンの前に知ること」という切り口で作成しました。重複と感じる場合はご判断ください。",
+  "商品名・価格は投稿に入れていません。"
+ ],
+ "style": "story",
+ "id": "020",
+ "publish_at": "2026-12-24T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/104",
+ "ai_photo": true
+}
