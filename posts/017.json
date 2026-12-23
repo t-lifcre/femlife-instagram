@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese man in his thirties in a gray knit sweater sitting at a wooden kitchen table in soft morning light, holding a ceramic mug with both hands, gentle thoughtful smile looking slightly off camera",
+ "photo_intro": "a Japanese couple in their thirties in casual autumn clothes walking side by side in a quiet park, chatting and smiling, soft afternoon light, seen from a little distance",
+ "photo_tiles": [
+  "two plain ceramic mugs of tea with light steam on a sunlit wooden table, a woman's hand and a man's hand resting near them",
+  "a hand holding soft white foam over a clean ceramic basin, bright bathroom light",
+  "a neatly folded stack of white cotton towels and a plain cotton t-shirt on a wooden shelf in a bright bathroom",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "パートナーと知る話",
+  "title": [
+   "フェムケア",
+   "男性にも",
+   "できること"
+  ],
+  "sub": "パートナーと自分のために",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「**何かできること**、あるのかな…」",
+    "パートナーの悩みも、自分のことも、人には聞きにくいですよね。",
+    "ひとりで抱えなくて大丈夫。**3つのポイント**を一緒に見ていきましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "まず話を聞く",
+   "body": "「気にしすぎ」と言わず、**まず話を聞く**ことが、いちばんの支えになります。",
+   "ok": "否定せず、まず聞く",
+   "ng": "決めつけて薬をすすめる",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "洗うのは外側だけ",
+   "body": "腟の内側と外陰部は区別して。洗うのは**外側だけ**でかまいません。",
+   "ok": "外側をやさしく洗う",
+   "ng": "強くこすって洗う",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "自分の清潔習慣も",
+   "body": "男性の陰部も**むれやすい**部分。入浴や下着の交換を見直してみましょう。",
+   "ok": "清潔に、こすらない",
+   "ng": "こすりすぎる",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、ときどき見返してね。",
+   "points": [
+    "否定せず話を聞いた",
+    "原因を決めつけなかった",
+    "自分の入浴・下着を見直した"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は受診を",
+   "lead": "婦人科・泌尿器科に相談を。",
+   "points": [
+    "女性：おりものや生理外の出血",
+    "男性：赤み・かゆみ・痛みが続く",
+    "陰嚢の突然の強い痛みは直ちに"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "話を聞くとき",
+  "大事にしたいのは",
+  "どんなこと？"
+ ],
+ "caption": "フェムケアって、女性だけのものだと思っていませんか？\n\n実は、男性にもできることがあります。\n・パートナーの話を、否定せずに聞くこと\n・自分の入浴や下着の清潔習慣を見直すこと\n\n大切なのは「清潔に、でもこすりすぎない」こと。\n\nデリケートゾーンの悩みは、原因がひとつとは限りません。\nだから、原因を決めつけず、症状が続くときは受診をそっと後押ししてあげてくださいね。\n\n受診の目安は、女性は婦人科、男性は泌尿器科。最後のスライドにまとめています。\n\n保存して、パートナーとも見返してみてください。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "ページの「この記事の監修者」欄は中身が空です。投稿でも監修を示す表現は使っていません。",
+  "受診の目安は本文の記載のみを使い、女性は婦人科、男性は泌尿器科としています。本文は日本泌尿器科学会の一般向けページを参考にしています。",
+  "陰嚢の強い痛みの「直ちに受診」は本文どおりです。表現を和らげていないか確認をお願いします。",
+  "男性向けの話題を含みます。ご自身の経験のように読めたり、性的な印象を与えたりしていないか確認をお願いします。",
+  "商品ページではないため、商品名と価格は載せていません。キャプションの「商品」はリンク先の記事内の紹介を指します。",
+  "写真4枚目は医師との会話のイメージです。実在の医療機関や人物を想起させないか確認をお願いします。"
+ ],
+ "style": "story",
+ "id": "017",
+ "publish_at": "2026-12-25T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/127",
+ "ai_photo": true
+}

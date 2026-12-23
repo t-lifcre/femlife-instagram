@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties wearing soft gray cotton loungewear, sitting on a sofa with a towel around her hair after a bath, eyes softly closed and a relaxed smile, warm evening lamp light, no products in the frame",
+ "photo_intro": "two Japanese women in their thirties in casual knit tops chatting over cups of tea at a bright living room table, one listening with a gentle smile, natural daylight",
+ "photo_tiles": [
+  "a woman's hand resting on a folded soft white cotton towel on a wooden shelf in morning light",
+  "a small glass vase with yellow sunflowers and a few rose hip branches on a sunlit wooden table",
+  "a folded cotton robe and a towel on a wooden stool beside a bathtub, soft steam rising, calm evening atmosphere",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "商品紹介",
+  "title": [
+   "お風呂あがり",
+   "さらっと",
+   "オイルケア"
+  ],
+  "sub": "FEMSIRのオイル",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「オイルって、**ベタつきそう**かも…」",
+    "そう思うと、選ぶのに迷いますよね。",
+    "この**さらりとしたオイル**を、3つのポイントで紹介します。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "さらりと使える",
+   "body": "オイルでも、**さらりとしたテクスチャー**にこだわった設計です。",
+   "ok": "さらりとした使い心地",
+   "ng": "イメージだけで選ぶ",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "植物オイルを配合",
+   "body": "ヒマワリ種子油、マカデミア種子油、**ローズヒップ油**などをブレンド。",
+   "ok": "配合成分をチェック",
+   "ng": "成分を見ずに選ぶ",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "お風呂あがりに",
+   "body": "お風呂あがりに、清潔な手で**2,3push**を、円を描くようにやさしく。",
+   "ok": "清潔な手でやさしく",
+   "ng": "強くこすりつける",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存してチェック",
+   "lead": "使う前に見返してね。",
+   "points": [
+    "全成分を確認した",
+    "清潔な手で使うと決めた",
+    "生理中は使用を控える"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは相談を",
+   "lead": "不安なときは、無理せず相談を。",
+   "points": [
+    "体調に不安→主治医に相談",
+    "妊娠中は事前にパッチテスト",
+    "合わないと感じたら使用中止"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "お風呂あがり",
+  "どんなケアを",
+  "してますか？"
+ ],
+ "caption": "お風呂あがりの保湿、オイルは「ベタつきそう」で迷うことはありませんか？\n\n今回は、FEMSIR デリケートオイルエッセンスをご紹介します。\n\n・さらりとしたテクスチャーのオイル\n・ヒマワリ種子油などの植物オイルを配合\n・お風呂あがりに、清潔な手で2,3push\n\nほのかなバニラやマンダリンを思わせる香りも特徴です。バストトップやマタニティケアにも使えます。\n\n内容量30ml／9,600円（税込・投稿時点）\n\n生理中の使用はお控えください。妊娠中の方は腕の内側でパッチテストを。お肌に合わないときは使用をやめてくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "価格9,600円（税込）は投稿時点の表記です。公開前に最新の価格と、送料無料条件（10,000円以上）に変更がないかご確認ください。",
+  "元ページには「効果を実感」「浸透」「変化を実感しやすくなる」「くすみ」「ハリ」など、効能を想起させる表現があります。薬機法・景表法に配慮して原稿では使っていません。ページ側の表現も確認をおすすめします。",
+  "「ホイップ-スパーリングとの併用」「公式LINEの案内」は、効能表現を含むため原稿に入れていません。",
+  "受診の目安は、ページの「お取り扱い」にある注意書き（主治医への相談、妊娠中のパッチテスト、合わない場合は使用中止）のみを使っています。症状別の受診目安はページにないため書いていません。",
+  "配合成分（ヒマワリ種子油など）と使用量（2,3push）、生理中の使用を控える点が、実際の商品情報と一致しているかご確認ください。",
+  "写真は商品を描かず、使う場面の雰囲気だけにしています。実物の容器と違う画像にならないよう、生成後に商品らしき物が写っていないかご確認ください。"
+ ],
+ "style": "story",
+ "id": "016",
+ "publish_at": "2026-12-24T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/item/87",
+ "ai_photo": true
+}

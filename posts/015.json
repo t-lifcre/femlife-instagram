@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties in an oatmeal-colored knit sweater sitting on a sofa with a plain mug in both hands, soft afternoon light from a window, relaxed gentle smile, looking slightly off camera",
+ "photo_intro": "two Japanese women in their thirties and forties in casual cotton tops chatting over tea at a bright cafe table, one listening with a warm nod, relaxed atmosphere",
+ "photo_tiles": [
+  "a bathroom shelf with neatly folded white towels and a blank, unbranded pump bottle in soft morning light",
+  "a glass of clear water and a small green plant on a bright windowsill, calm and quiet mood",
+  "a woman's hands holding a pen over an open blank notebook beside a cup of tea on a wooden table",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "はじめてのフェムケア入門",
+  "title": [
+   "フェムケア",
+   "って、",
+   "何するの？"
+  ],
+  "sub": "意味と基本、受診の目安",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「フェムケアって、**結局なに**するの？」",
+    "最近よく聞くけれど、人には聞きにくいですよね。",
+    "大丈夫。**毎日のやさしいセルフケア**のことです。意味と基本を、3つで整理します。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "毎日のセルフケア",
+   "body": "デリケートゾーンの**外側を清潔に保ち、うるおいを守る**習慣のこと。",
+   "ok": "スキンケアと同じ感覚で",
+   "ng": "特別なこととして構える",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "腟は自分で守る",
+   "body": "腟の中は酸性に保たれ、**自浄作用**がはたらいています。だからケアは外側が中心。",
+   "ok": "洗うのは外側をやさしく",
+   "ng": "腟の内部まで洗う",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "セルフケアの線引き",
+   "body": "日常のお手入れが目的。**感染や不正出血**は、セルフケアでは解決できません。",
+   "ok": "日常のお手入れとして続ける",
+   "ng": "セルフケアだけで抱えこむ",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、ときどき見返してね。",
+   "points": [
+    "外側だけをやさしく洗う",
+    "よく泡立てて、しっかり流す",
+    "1日に何度も洗わない"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は受診を",
+   "lead": "気になるときは、がまんせずに相談を。",
+   "points": [
+    "おりものの色やにおいの変化",
+    "かゆみや痛みが気になる",
+    "生理以外の出血がある"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "まず見直すなら",
+  "洗い方？",
+  "洗う回数？"
+ ],
+ "caption": "「フェムケアって、結局なにをすることなの？」\nそんな疑問を持つ方、実は多いかもしれません。\n\nフェムケアは、デリケートゾーンの外側を清潔に保ち、うるおいを守る毎日のセルフケアのこと。特別なことではなく、スキンケアと同じように体をいたわる習慣のひとつです。\n\n腟の中には、自分で清潔を保とうとするはたらきがあります。だからケアは、外側をやさしく洗うことが中心。よく泡立てて、こすらず、しっかり流すのが基本です。\n\nただ、セルフケアは日常のお手入れのためのもの。気になる症状があるときは、ひとりで抱えこまず相談してくださいね。\n\n受診の目安も、最後のスライドにまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元ページには監修者の記載がありますが、投稿では監修を示す表現を使っていません。",
+  "作成済みの「摩擦を減らすことから始めよう」「まずはこの3つだけ」と洗い方の話が一部重なるため、本投稿は意味、自浄作用、セルフケアの線引きを中心にしました。重複と感じる場合は確認してください。",
+  "元ページの受診の目安のうち、性交痛に触れる項目は投稿に入れていません。更年期の乾燥の項目は、枠の都合で省いています。",
+  "元ページには、かゆみやかぶれが続くときは皮膚科という選択肢もあるとの記載があります。枠の都合で省いたため、必要ならキャプションなどへの追記を検討してください。",
+  "「自浄作用」はページ本文の説明に沿って使っています。表現が強すぎないか確認してください。",
+  "商品名と価格は載せていません。キャプションの「商品」はリンク先の記事内の紹介を指します。"
+ ],
+ "style": "story",
+ "id": "015",
+ "publish_at": "2026-12-24T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/articles/129",
+ "ai_photo": true
+}

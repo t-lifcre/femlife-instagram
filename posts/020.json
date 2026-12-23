@@ -1,0 +1,107 @@
+{
+ "photo_prompt": "A Japanese woman in her mid thirties in an olive green knit cardigan and white blouse walking along a tree-lined street with a canvas tote bag on her shoulder, looking up with a relaxed, curious smile",
+ "photo_intro": "two Japanese women in their thirties in casual cardigans sitting at a bright cafe table with cups of tea, one listening with a gentle smile while the other talks, natural daylight",
+ "photo_tiles": [
+  "a woman's hands holding a small woven basket containing a blank, unbranded white pump bottle and a folded cotton towel, soft daylight",
+  "a blank, unbranded small fabric pouch and a folded cotton handkerchief on a light wooden table next to a canvas tote bag",
+  "a blank, unbranded white pump bottle beside a folded white cotton towel on a bathroom shelf in soft morning light",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "ドラッグストアの選び方",
+  "title": [
+   "フェムケアは",
+   "近くのお店で",
+   "買える？"
+  ],
+  "sub": "選び方と受診の目安",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「フェムケア、**近くのお店**で買えるかな？」",
+    "店員さんに聞くのは、ちょっと気が引けますよね。",
+    "ドラッグストアにも取り扱いはありますが、**店舗で違い**があります。選び方を見ていきましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "品ぞろえは店で違う",
+   "body": "ソープやシートの品ぞろえは**店舗ごとに違い**ます。見つからないときはオンラインも。",
+   "ok": "オンラインも見てみる",
+   "ng": "1店で見つからず諦める",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "使う場面で選ぶ",
+   "body": "泡で洗う、外出先でふく、下着につける。**使う場面**で分けると選びやすくなります。",
+   "ok": "場面に合う形を選ぶ",
+   "ng": "なんとなく手に取る",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "商品の線引き",
+   "body": "商品は毎日の習慣を支えるもの。**症状そのものをなくすものではない**んです。",
+   "ok": "気になる症状は婦人科へ",
+   "ng": "商品だけで様子を見る",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、お店で見返してね。",
+   "points": [
+    "使う場面で形を選ぶ",
+    "外側だけをやさしく洗う",
+    "ナプキンはこまめに替える"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は婦人科へ",
+   "lead": "セルフケアで様子を見ずに相談を。",
+   "points": [
+    "おりものの色・におい・量",
+    "強いかゆみ、続くかゆみ",
+    "月経以外の出血、下腹部痛"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "あなたは",
+  "お店派？",
+  "ネット派？"
+ ],
+ "caption": "フェムケア用品、近くのドラッグストアで買えるのかな？と気になっている方へ。\n\nデリケートゾーン用のソープやふき取りシート、おりものシートは、ドラッグストアでも取り扱いがあります。ただ、品ぞろえは店舗やオンラインストアによって違うので、見つからないときは店員さんに聞いたり、オンラインで探したりしてみてくださいね。\n\nそして知っておきたいのが、こうした商品は毎日の清潔や保湿の習慣を支えるためのもので、かゆみやにおい、おりものの変化そのものをなくすものではないということ。\n\n日常のお手入れは、腟の内側は洗わず、外側をやさしく。気になる症状があるときは、婦人科に相談してください。受診の目安は最後のスライドにまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "本文の見出しにある店舗名（マツキヨ）は、表紙・キャプションとも「ドラッグストア」「近くのお店」に置きかえています。店名を出すかどうかご確認ください。",
+  "本文にある医師の監修表記は、原稿では使っていません。",
+  "ポイント2のng「なんとなく手に取る」は、対比のための編集表現で、本文に直接の記載はありません。",
+  "ポイント2の「使う場面で分けると選びやすくなります」は、本文の商品比較表（洗う・ふき取る・下着）をもとにした要約です。表現が適切かご確認ください。",
+  "受診の目安は、本文の4項目を3つにまとめています（おりもの・においの変化は1つに統合、出血と下腹部痛も1つに統合）。取りこぼしや表現の妥当性をご確認ください。",
+  "既存投稿「目的で選べば迷わない。」や「フェムケアって、何するの？」と、選び方や受診の目安の部分が一部重なります。今回は「ドラッグストアでの探し方」と「商品の線引き」が中心です。",
+  "価格や他社商品名は記載していません。"
+ ],
+ "style": "story",
+ "id": "020",
+ "publish_at": "2026-12-26T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/125",
+ "ai_photo": true
+}

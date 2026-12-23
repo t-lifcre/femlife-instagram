@@ -1,0 +1,107 @@
+{
+ "photo_prompt": "A Japanese woman in her early thirties in a cream linen blouse standing at a bright home washstand, holding a plain white towel, head tilted slightly with a curious, relaxed expression",
+ "photo_intro": "two Japanese women in their thirties in casual knit sweaters sitting side by side on a living room sofa with tea cups on a low table, chatting quietly with gentle smiles in soft afternoon light",
+ "photo_tiles": [
+  "a plain white bar of soap (blank, unbranded) on a small ceramic dish beside a folded towel on a bright bathroom shelf",
+  "a woman's hands holding a soft cloud of white foam over a ceramic basin, no skin exposed beyond the hands and wrists",
+  "a soft folded white cotton towel on a wooden stool in a sunlit bathroom with a small green plant",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "デリケートゾーンの洗い方",
+  "title": [
+   "家の石けん",
+   "使う前に",
+   "確認3つ"
+  ],
+  "sub": "やさしい洗い方と受診の目安",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「家にある石けんで、**洗ってもいいのかな**…」",
+    "専用のものを買う前に、そう思いますよね。",
+    "まずは、**知っておきたい3つのこと**を見ていきましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "表示を先に確認",
+   "body": "体・顔用の石けんを使うなら、**使用方法や注意事項**を先に確かめて。",
+   "ok": "使い方の表示を確かめる",
+   "ng": "確かめずに使い始める",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "腟の中は洗わない",
+   "body": "腟の中は**自浄作用**で保たれています。ふれるのは外側が中心です。",
+   "ok": "洗うのは外側だけ",
+   "ng": "腟の中まで洗う",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "回数よりやさしく",
+   "body": "よく泡立てて、外側を**なでるように**。流したら、タオルで押さえて拭いて。",
+   "ok": "泡でなでて、押さえ拭き",
+   "ng": "ゴシゴシ何度も洗う",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、お風呂の前に見返してね。",
+   "points": [
+    "使用方法を確かめた",
+    "泡で外側だけ洗った",
+    "ゴシゴシこすらなかった"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は婦人科へ",
+   "lead": "いつもと違うなら、自己判断せずに。",
+   "points": [
+    "おりものが茶・黄・緑色",
+    "強いかゆみ、生理外の出血",
+    "乾燥やヒリつきがつらい"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "家の石けん派？",
+  "専用品派？",
+  "教えてね"
+ ],
+ "caption": "「家にある石けんで、デリケートゾーンも洗っていいのかな？」\n専用のものを買う前に、そう思うのは自然なことです。\n\n今回は、体・顔用の石けんを使うときに知っておきたいことをまとめました。\n・使う前に、製品の使用方法や注意事項を確認する\n・腟の中は自浄作用で保たれているので、洗うのは外側だけ\n・回数を増やすより、泡でやさしく洗う\n\n洗ったあとにつっぱりやヒリつきが気になるときは、使用をやめてくださいね。\nかゆみやにおい、おりものに気になる変化があるときは、石けん選びより先に婦人科へ。かぶれなど皮膚の症状が中心なら、皮膚科でも相談できます。\n\n保存して、お風呂の前に見返してみてください。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "本文は牛乳石鹸などの体・顔用石けんを「使える」とは述べておらず、「使うなら使用方法や注意事項を確認」「使うなら外側をやさしく」という書き方です。表紙・導入が「使える」と読めないか確認してください。",
+  "表紙は他社商標の「牛乳石鹸」を出さず「家の石けん」としています。商品名を出すかは判断をお願いします。",
+  "既存投稿「その洗い方、こすりすぎかも？」「石けんどこを見て選んでる？」と洗い方の話が近いため、今回は「家にある石けんを使う前の確認」「腟の中は洗わない」「回数よりやさしく」に絞りました。重複と感じないかご確認ください。",
+  "「自浄作用」の説明は、本文中のヘルスケアラボ(厚生労働省研究班作成の情報サイト)の記述に基づきます。スライドでは出典を明記していないため、必要なら追記を検討してください。",
+  "本文には監修医師の記載がありますが、スライドとキャプションでは監修を示す表現を使っていません。",
+  "受診の目安は本文の4項目のうち3つを選びました(においと量の増加は省略)。キャプションに皮膚科の補足を入れています。",
+  "本文末尾の商品紹介と価格は載せていません。商品への導線はキャプション末尾のリンク誘導のみです。"
+ ],
+ "style": "story",
+ "id": "018",
+ "publish_at": "2026-12-25T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/articles/126",
+ "ai_photo": true
+}

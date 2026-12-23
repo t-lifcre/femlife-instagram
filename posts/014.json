@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her early thirties in a cream knit sweater sitting on a sofa with a soft blanket over her knees, both hands wrapped around a blank unbranded ceramic mug, gentle relaxed smile, warm afternoon light",
+ "photo_intro": "a Japanese woman in her thirties in loose cotton pajamas and soft socks sitting on the edge of a bed in warm lamplight at night, hands resting on her knees, thoughtful expression",
+ "photo_tiles": [
+  "a bowl of warm soup and a cup of tea on a sunlit wooden table, soft steam rising",
+  "a woman's feet in comfortable sneakers walking along a sunny sidewalk, casual trousers, natural daylight",
+  "a folded soft cardigan and a white towel on a wooden stool beside a bathtub with gentle steam, no people",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "手足の冷え、がまんしてない？",
+  "title": [
+   "足先が",
+   "冷える夜の",
+   "温活3つ"
+  ],
+  "sub": "原因と受診の目安まで",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「布団に入っても、**足先が冷たい**…」",
+    "言いづらくて、やり過ごしてきた方も多いはず。",
+    "冷えは**体のつくりと習慣が重なる自然な反応**。3つの方向から見ていきましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "内側から熱を作る",
+   "body": "温かい食事を**よく噛んで**。朝ごはんも抜かず、温かいものからどうぞ。",
+   "ok": "温かい朝ごはんから",
+   "ng": "冷たいものが続く",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "軽く動いて巡らせる",
+   "body": "1時間に1回は立ち上がって、**ふくらはぎ**を意識して歩いてみて。",
+   "ok": "寝る前に足首を回す",
+   "ng": "座りっぱなしが続く",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "冷やさない環境に",
+   "body": "シャワーだけで済ませず**湯船**へ。お腹・腰・足首も冷やさないで。",
+   "ok": "さっと羽織れる一枚",
+   "ng": "足首を出し続ける",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、夜に見返してね。",
+   "points": [
+    "温かい飲み物を選んだ",
+    "1時間に1回立ち上がった",
+    "湯船につかった"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな冷えは受診を",
+   "lead": "内科や婦人科で相談できます。",
+   "points": [
+    "手足の片側だけ冷える",
+    "皮膚が紫や白っぽい",
+    "長引く・生活に支障"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "ひとつ選ぶなら",
+  "食事？運動？",
+  "湯船？"
+ ],
+ "caption": "布団に入っても、足先が冷たくてなかなか眠れない。そんな夜、ありませんか。\n\n冷えを感じやすい女性はとても多く、あなただけが特別なわけではありません。筋肉量や自律神経、毎日の習慣、血流などが重なって起こる、自然な反応のひとつです。\n\n今日からできるのは、たとえばこんなこと。\n・温かい食事をよく噛んで食べる\n・1時間に1回は立ち上がる\n・シャワーだけで済ませず湯船につかる\n\n無理に全部やらなくて大丈夫。できそうなものから、ひとつずつ。\n\n手足の片側だけが冷える・しびれる、長く続くなどのときは、内科や婦人科に相談してみてください。受診の目安は最後のスライドにまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "ページに「この記事の監修者」の見出しがありますが中身が空です。原稿では監修を示す表現は使っていません。",
+  "受診の目安は本文の記載のみを使い、スライドには3つに絞りました。むくみが強い・貧血を指摘されたことがある、の2点は入れていません。必要ならスライドの項目を差し替えてください。",
+  "「温活」「冷え」の表現が、効能を暗示していないか最終確認をお願いします。",
+  "記事内の温活グッズ、サプリ、鍼灸院の案内は、効能表現のリスクがあるため原稿に入れていません。",
+  "この投稿は商品ページではなく記事ページの内容です。写真にも商品は描いていません。",
+  "「冷え性」と「温活」の語は既存投稿にないテーマですが、季節に合うか公開時期をご確認ください。"
+ ],
+ "style": "story",
+ "id": "014",
+ "publish_at": "2026-12-24T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/24",
+ "ai_photo": true
+}

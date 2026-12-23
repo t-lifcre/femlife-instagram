@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties in a light gray knit sweater, standing in a bright bathroom doorway and holding a folded white towel against her chest, relaxed gentle smile, soft natural light",
+ "photo_intro": "two Japanese women in their thirties in casual cotton clothes sitting on a sofa chatting over mugs of tea, relaxed and laughing softly, warm afternoon light",
+ "photo_tiles": [
+  "a woman's hands holding a soft cloud of white lather over a ceramic basin, bright bathroom, no bottles in view",
+  "a folded soft white towel and a glass of water on a small wooden bathroom stool in gentle light",
+  "a single white lily in a small glass vase beside a sunlit window, calm atmosphere",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "商品紹介",
+  "title": [
+   "毎日洗うなら",
+   "泡で",
+   "やさしく"
+  ],
+  "sub": "リペアウォッシュのご紹介",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「毎日洗うものだから、**やさしさ**で選びたい…」",
+    "そんな方に、泡タイプの**リペアウォッシュ**をご紹介します。",
+    "**泡・洗浄成分・保湿**の3つに分けて見ていきますね。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "泡で包んで洗う",
+   "body": "泡タイプなので、**泡で包み込む**ように洗えるのが特徴です。",
+   "ok": "たっぷりの泡でやさしく",
+   "ng": "力を入れてこする",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "アミノ酸系の洗浄成分",
+   "body": "**低刺激なアミノ酸系洗浄成分**を使用。敏感な肌をやさしく洗い上げます。",
+   "ok": "成分表示もチェック",
+   "ng": "なんとなくで選ぶ",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "うるおいも意識して",
+   "body": "グリセリンや**4種のセラミド**などを配合した、保湿を特徴とする処方です。",
+   "ok": "洗う時も保湿を意識",
+   "ng": "洗浄力だけで選ぶ",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、使うときに見返してね。",
+   "points": [
+    "3〜4プッシュの泡を使う",
+    "外側だけをやさしく洗う",
+    "十分に洗い流す"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは使用を中止",
+   "lead": "合わないと感じたら、無理せずやめて。",
+   "points": [
+    "使用中に異常を感じた",
+    "使用後に違和感がある",
+    "やめて、医師等に相談"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "洗うとき",
+  "重視するのは",
+  "泡？成分？"
+ ],
+ "caption": "毎日洗うものだからこそ、やさしさで選びたい。\nそんな方に、泡タイプの「リペアウォッシュ」をご紹介します。\n\n・泡で包み込むように洗える\n・低刺激なアミノ酸系洗浄成分を使用\n・グリセリンやセラミドなどを配合した保湿処方\n\n使い方は、シャワーで濡らして3〜4プッシュの泡を手に取り、外陰部をやさしく洗うだけ。ヒダは泡で包むように洗い、十分に流してください。膣内には使わず、外側だけにお使いくださいね。\n\n内容量150ml、香りはホワイトリリー。税込3,330円（記事作成時点）です。\n\n使用中や使用後に違和感があれば、使用を中止して医師等にご相談ください。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "価格3,330円（税込）は「記事作成時点」と表記しています。投稿日の価格と表記をご確認ください。",
+  "「低刺激」「保湿」はページ記載の特徴をそのまま使っています。表現が薬機法・景表法上問題ないか、最終確認をお願いします。",
+  "商品の実物と異なる画像にならないよう、写真には商品を描かず、使う場面の雰囲気のみにしています。",
+  "受診の目安は、ページに書かれた「使用中・使用後の異常や違和感があれば使用を中止し、必要に応じて医師等に相談」の内容だけを使っています。",
+  "使い方は、ページ記載の「外陰部のみ・膣内には使用しない」を反映しています。",
+  "既存の「FEMSIRホイップウォッシュ」系の投稿と、泡洗浄という点でテーマが近いため、重複感がないかご確認ください。"
+ ],
+ "style": "story",
+ "id": "021",
+ "publish_at": "2026-12-26T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/item/40",
+ "ai_photo": true
+}

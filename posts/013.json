@@ -1,0 +1,105 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties in an oatmeal knit sweater sitting by a bright window on a winter morning, holding a plain blank mug with both hands, relaxed and gentle smile",
+ "photo_intro": "two Japanese women in their forties in casual knit tops chatting over tea at a sunlit cafe table, relaxed and friendly expressions",
+ "photo_tiles": [
+  "a woman's hands pressing a clean white towel gently against her other hand beside a wooden bath stool in a bright bathroom",
+  "three small blank, unbranded containers, a pump bottle, a round jar and a dropper bottle, lined up on a light wooden tray",
+  "a woman's hand putting the lid back on a blank, unbranded jar on a bathroom shelf next to folded white towels",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "デリケートゾーンの保湿",
+  "title": [
+   "乾燥の日の",
+   "保湿は",
+   "外側だけ"
+  ],
+  "sub": "選び方とやさしいケア",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「なんだか**乾燥**してつっぱる…」",
+    "下着のこすれが気になる日も、ありますよね。",
+    "**外側をやさしく**保つ基本と、選び方の3つの目安をお伝えします。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "保湿は外側だけ",
+   "body": "洗うのも保湿も、対象は**外側の皮膚**。乾燥を感じたら、洗ったあとにうるおいを。",
+   "ok": "外側の皮膚にだけ使う",
+   "ng": "腟の中まで洗う・使う",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "選ぶ目安は3つ",
+   "body": "**形状・香り・使う部位**の3つを目安にすると、選びやすくなります。",
+   "ok": "好みの使用感で選ぶ",
+   "ng": "香りや部位を見ない",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "合わなければやめる",
+   "body": "赤み・かゆみ・ヒリヒリを感じたら、**使うのをやめて**ください。",
+   "ok": "合わないと感じたらやめる",
+   "ng": "もったいなくて続ける",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、選ぶ前に見返してね。",
+   "points": [
+    "外側の皮膚だけに使う",
+    "形状・香り・部位を確認",
+    "赤みやかゆみは使用中止"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は婦人科へ",
+   "lead": "保湿でようすを見ず、早めに相談を。",
+   "points": [
+    "強いかゆみ、おりものの増加",
+    "おりものが緑・黄・茶色",
+    "月経以外の出血をくり返す"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "保湿を選ぶなら",
+  "形状？香り？",
+  "それとも部位？"
+ ],
+ "caption": "鏡の前でふと気づく、デリケートゾーンの乾燥やつっぱり。\n下着のこすれが気になる日も、ありますよね。\n\n人には聞きにくいことだからこそ、ひとりで抱えこまなくて大丈夫です。\n\n今回は、乾燥が気になるときの基本をまとめました。\n・洗うのも保湿も、対象は腟の中ではなく外側の皮膚\n・選ぶ目安は「形状・香り・使う部位」の3つ\n・赤み・かゆみ・ヒリヒリを感じたら使うのをやめる\n\n強いかゆみや、いつもと違うおりもの、月経ではない出血があるときは、保湿でようすを見ずに医療機関へ。受診の目安も、最後のスライドにまとめています。\n\n保存して、選ぶときに見返してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元記事には監修医師のコメントがありますが、投稿では監修を示す表現を使っていません。投稿で監修に触れるかどうかは、確認してください。",
+  "元記事は特定の商品ページではなく選び方の記事なので、商品名・価格・商品写真は入れていません。リンク先でどの商品を案内するかは、確認してください。",
+  "「乾燥」「保湿」「うるおいを」の表現が、薬機法・景表法上問題ないか、最終確認をお願いします。",
+  "受診の目安は、記事の「受診の目安」にある内容(おりものの色、かゆみ、月経以外の出血)から選びました。更年期の乾燥や、妊娠中・産後の注意は文字数の都合でスライドに入れていません。captionの注意書きで補っています。",
+  "既存の「オイル選び」「目的で選べば迷わない」の投稿と、選び方の話が一部重なります。公開の順番や間隔を確認してください。"
+ ],
+ "style": "story",
+ "id": "013",
+ "publish_at": "2026-12-23T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/130",
+ "ai_photo": true
+}
