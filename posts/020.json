@@ -1,0 +1,105 @@
+{
+ "photo_prompt": "A Japanese woman in her mid thirties in a light gray knit sweater sitting on a sofa hugging a cushion, looking out at a bright window with a gentle, relieved smile, soft natural daylight",
+ "photo_intro": "two Japanese women in their thirties in casual clothes chatting over cups of tea at a sunny cafe table, one listening warmly while the other speaks with a slightly shy smile",
+ "photo_tiles": [
+  "a woman's hands writing in a small notebook beside a cup of tea on a light wooden table",
+  "a woman's hands holding a soft cloud of white foam over a ceramic basin, blank unbranded pump bottle in the background",
+  "folded plain beige cotton clothes and soft white towels stacked on a wooden shelf in morning light",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "人に聞きにくい、かゆみの話",
+  "title": [
+   "かゆい日は",
+   "まず",
+   "こすらない"
+  ],
+  "sub": "セルフケアと受診の目安",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「かゆいけど、**誰にも聞けない**…」",
+    "そんな日は、つい強くかきたくなりますよね。",
+    "まずは**こすらずやさしく**。3つの習慣と受診の目安をまとめました。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "原因は決めつけない",
+   "body": "乾燥や刺激、かぶれのほか、**皮膚以外**が関わることも。決めつけないで。",
+   "ok": "決めつけず、相談もOK",
+   "ng": "乾燥のせいと決めつける",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "洗い方はやさしく",
+   "body": "洗うのは**外側だけ**。泡でなでて、ぬるま湯で流し、押さえて拭きます。",
+   "ok": "泡でなでるように洗う",
+   "ng": "ゴシゴシこする、かく",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "下着と保湿も見直す",
+   "body": "通気性のよい下着を選び、保湿は**外側に少量**。しみたらやめて。",
+   "ok": "通気性のよい下着",
+   "ng": "ムレやしめつけが続く",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、ケアの前に見返してね。",
+   "points": [
+    "洗うのは外側だけ",
+    "押さえるように拭いた",
+    "通気性のよい下着を選んだ"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは受診を",
+   "lead": "セルフケアだけで様子を見ないで。",
+   "points": [
+    "かゆみが強い、長引く",
+    "おりものがいつもと違う",
+    "月経以外の出血・痛み"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "ついかいて",
+  "しまう日、",
+  "ありますか？"
+ ],
+ "caption": "デリケートゾーンのかゆみ。人には聞きにくくて、ひとりで我慢していませんか。\n\nかゆみの原因は、ひとつとは限りません。乾燥や刺激、かぶれのほか、皮膚以外のことが関わる場合もあるといわれています。だから、自分で決めつけないことが大切です。\n\n毎日のケアでは、強くこすらず、泡でやさしく外側だけを洗って、押さえるように拭くこと。下着や生理用品も見直してみてくださいね。\n\nかゆみが強い、長引く、おりものや出血に変化があるときは、医療機関へ。皮膚のかゆみやかぶれが中心なら皮膚科、おりものや出血の変化があれば婦人科が目安です。\n\n保存して、ケアのときに見返してください。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元ページには婦人科医師の監修者表記がありますが、投稿内では専門家監修を示す表現を使っていません。投稿で触れるかは運用ルールに合わせて確認してください。",
+  "過去の「その洗い方、こすりすぎかも？」「フェムケアどこまで自分で？」と洗い方や受診の目安が一部重なります。今回はかゆみを軸にしているため別投稿として作りましたが、重複と判断する場合はご指摘ください。",
+  "洗い方・保湿・下着の項目は本文の記載内容のみを使っています。「おりものがいつもと違う」は本文の「量・色・においに、いつもと違う変化」を短くした表現です。",
+  "受診先(皮膚科/婦人科)はキャプションに記載しています。本文の目安と一致しているか確認してください。",
+  "本文に商品一覧がありますが、今回は記事紹介の投稿のため、商品名・価格・効能は入れていません。"
+ ],
+ "style": "story",
+ "id": "020",
+ "publish_at": "2026-12-28T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/134",
+ "ai_photo": true
+}

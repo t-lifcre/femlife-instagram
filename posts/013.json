@@ -1,0 +1,105 @@
+{
+ "photo_prompt": "A Japanese woman in her mid-thirties with a shoulder-length bob, wearing a light gray knit sweater, standing in a bright drugstore aisle and tilting her head slightly as she looks at shelves out of focus, curious and relaxed expression, no readable text",
+ "photo_intro": "a Japanese woman in her forties in a soft green blouse sitting on a living room sofa with a mug of tea, smiling gently while chatting with a friend, warm afternoon light",
+ "photo_tiles": [
+  "a woman's hand resting on a folded white towel beside a blank, unbranded foam pump bottle on a bright bathroom shelf",
+  "a woman's hands placing a blank, unbranded small jar on a wooden shelf next to a folded cotton towel, calm morning light",
+  "a woman's hand holding a smartphone with a blank screen beside a cup of tea on a wooden table, soft daylight",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "ケアを始める前の話",
+  "title": [
+   "市販ケア",
+   "始める前に",
+   "知ること"
+  ],
+  "sub": "できること・できないこと",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「売り場が多すぎて、**何を選べばいいか**わからない…」",
+    "そんなふうに迷うこと、ありますよね。",
+    "選ぶ前に、**市販ケアでできること**と、そうでないことを3つにまとめました。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "外側までが基本",
+   "body": "市販のアイテムは**外側の皮膚**のケア用です。腟の中は自浄作用にまかせます。",
+   "ok": "外側をやさしく洗う",
+   "ng": "腟の中まで洗う",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "合わなければ中止",
+   "body": "赤みやかゆみが出たら、**いったん使うのをやめて**。もったいなくても続けません。",
+   "ok": "赤みを感じたら中止",
+   "ng": "もったいなくて続ける",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "ケアを足さない",
+   "body": "おりものの変化や強いかゆみは、**アイテムを足さず**相談しましょう。",
+   "ok": "変化が続けば相談する",
+   "ng": "ケアだけでやり過ごす",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存チェックリスト",
+   "lead": "買う前・使う前に見返してね。",
+   "points": [
+    "洗うのは外側だけにした",
+    "赤みやかゆみは中止した",
+    "変化が続くなら相談する"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは婦人科へ",
+   "lead": "次のときは、ケアより先に受診を。",
+   "points": [
+    "おりものが緑・黄・茶色",
+    "おりものに加えて強いかゆみ",
+    "生理以外の出血がある"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "最初に選ぶなら",
+  "洗うもの？",
+  "保湿するもの？"
+ ],
+ "caption": "ドラッグストアやネットで、フェムケアのアイテムがずらり。\n「結局、何を選べばいいの？」と迷いますよね。\n\n選ぶ前に知っておきたいのは、市販のアイテムでできるのは「外側の皮膚のケア」までということ。\n\n・洗うのは外側だけ。腟の中は自浄作用にまかせます\n・赤みやかゆみが出たら、いったん使うのをやめる\n・おりものの変化や強いかゆみは、ケアを足さずに相談する\n\n手応えがなくても、あなたのやり方が悪いとは限りません。「いつもの自分」を知る習慣くらいの気持ちで、無理なく続けてみてください。\n\n受診の目安も、最後のスライドにまとめています。保存して見返してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元ページには監修者(婦人科医師)の記載がありますが、投稿では監修を明記していません。明記する場合は掲載許可の確認をお願いします。",
+  "既存投稿「目的で選べば迷わない」「ニオイ洗いすぎていませんか」と一部テーマが近いため、「できること・できないこと」「合わなければ中止」の切り口で差別化しました。重複と判断される場合は差し替えをご検討ください。",
+  "受診の目安は本文の記載のみを使用しています。「おりものに加えて強いかゆみ」の表現が本文と合っているか確認してください。",
+  "商品ページではなく記事ページとして作成したため、商品名と価格は入れていません。",
+  "「自浄作用」は本文に沿って使っていますが、医学的な表現として問題がないか確認をお願いします。"
+ ],
+ "style": "story",
+ "id": "013",
+ "publish_at": "2026-12-25T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/138",
+ "ai_photo": true
+}

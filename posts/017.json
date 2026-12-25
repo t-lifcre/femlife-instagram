@@ -1,0 +1,108 @@
+{
+ "photo_prompt": "A Japanese woman in her early thirties in a light gray knit sweater sitting by a bright window holding a ceramic mug in both hands, looking down with a soft, relaxed smile",
+ "photo_intro": "a Japanese woman in her thirties in a white linen shirt sitting on a sofa with a light blanket over her knees, afternoon sunlight, quietly thinking with a gentle expression",
+ "photo_tiles": [
+  "a woman's hands gently resting on a folded soft cotton towel on a wooden shelf in soft daylight",
+  "a woman's hands holding soft white foam above a blank, unbranded pump bottle on a bathroom shelf",
+  "a blank, unbranded cream jar and a small ceramic dish on a wooden stool next to a folded white towel",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "人に聞きにくい、色の悩み",
+  "title": [
+   "黒ずみが",
+   "気になる日の",
+   "やさしい習慣"
+  ],
+  "sub": "原因・ケア・受診の目安",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「鏡で見て、**黒ずみ**が気になるかも…」",
+    "ひとりで悩んでしまいますよね。",
+    "毎日のケアでできるのは、**こすらない・乾燥させない**ことで肌を健やかに保つこと。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "色の変化の要因",
+   "body": "メラニン色素が関係し、**摩擦や乾燥、ホルモン**などが重なることもあります。",
+   "ok": "刺激をくり返さない",
+   "ng": "理由をひとつと決める",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "やさしく洗う",
+   "body": "指の腹で、泡を**なでるように**。洗うのは外陰部まで、腟の中は洗いません。",
+   "ok": "泡でなでて、押さえ拭き",
+   "ng": "スクラブや軽石でこする",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "乾燥させない",
+   "body": "洗ったあとは、外側の皮膚に**少量の保湿**を。赤みやヒリつきが出たら中止します。",
+   "ok": "洗ったあとに保湿",
+   "ng": "美白コスメを自己判断",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、お風呂の前に見返してね。",
+   "points": [
+    "強くこすらず洗った",
+    "押さえるように拭いた",
+    "洗ったあとに保湿した"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は受診を",
+   "lead": "色以外の変化があれば、早めに。",
+   "points": [
+    "かゆみ・痛み・できもの",
+    "おりものの変化、出血",
+    "急に色が変わった"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "今日始めるなら",
+  "こすらない？",
+  "それとも保湿？"
+ ],
+ "caption": "鏡でふと気づいた、デリケートゾーンの黒ずみ。\n人には聞きにくくて、ひとりで気にしている方も多いかもしれません。\n\n正直にお伝えすると、化粧品やケア用品で、黒ずみそのものを消すことはできません。\nでも、摩擦や乾燥といった肌への刺激を減らして、肌を健やかに保つ習慣なら、今日から始められます。\n\n・強くこすらず、泡でなでるように洗う\n・タオルは押さえるように拭く\n・洗ったあとは外側の皮膚を保湿\n\nかゆみや痛み、おりものの変化、生理中以外の出血があるときは、医療機関へ。\n保存して、お風呂の前に見返してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "前回の修正依頼が「2枚目:「黒ずみを消」」で途切れていたため、2枚目(導入)の「黒ずみを消すことはできませんが」を、「消す」という言葉を使わない表現に変えて推測で対応しました。意図と違う場合は、修正内容を教えてください。",
+  "キャプションには、本文の説明に沿った「黒ずみそのものを消すことはできません」という一文が残っています。薬機法・景表法の観点から、この表現でよいか確認してください。",
+  "本文に監修医の記載がありますが、投稿には「監修」と書いていません。監修名を出す場合は、投稿への掲載可否を確認してください。",
+  "記事は商品紹介ではないため、商品名・価格・商品画像は入れていません。保湿のスライドも、特定商品の効果を示す内容にはしていません。",
+  "受診の目安は、本文の「かゆみ・痛み・できもの」「おりものの変化・生理中以外の出血」「短期間で急に色が変わる」だけを使っています。「急に色が変わった」の言い回しが本文と合っているか確認してください。",
+  "「洗ったあとに保湿」は、本文の外側の保湿手順と、全身のかゆみの文脈での保湿の説明を使っています。デリケートゾーンの保湿の根拠として十分か確認してください。",
+  "妊娠中・産後の色の変化は、本文で「かかりつけの医療機関に相談」とされています。キャプション末尾の注意書きで対応していますが、スライドに入れる必要があるか確認してください。",
+  "既存投稿の「その洗い方、こすりすぎかも？」「摩擦を減らすことから始めよう」と、洗い方・摩擦の話が一部重なります。今回は黒ずみの要因とセルフケアの範囲を主軸にして差別化しました。"
+ ],
+ "style": "story",
+ "id": "017",
+ "publish_at": "2026-12-27T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/7",
+ "ai_photo": true
+}

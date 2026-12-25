@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties in a light gray knit sweater sitting by a bright window, holding a ceramic mug with both hands, relaxed and gentle smile, soft morning light",
+ "photo_intro": "two Japanese women in their thirties in casual cardigans chatting over tea at a sunny cafe table, one listening with a warm sympathetic expression",
+ "photo_tiles": [
+  "a blank unbranded amber glass pump bottle on a folded white towel on a bathroom shelf, soft natural light",
+  "a woman's clean hands gently holding a small amount of clear oil in one palm, no label, neutral background",
+  "an open notebook, a pen and a cup of tea on a wooden table by a window, calm atmosphere",
+  "a Japanese woman in her fifties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "デリケートゾーンのオイル",
+  "title": [
+   "オイルは",
+   "外側だけの",
+   "うるおいケア"
+  ],
+  "sub": "使い方と受診の目安",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「乾燥が気になるけど、**オイル**って使っていいの？」",
+    "聞きにくいですよね。ひとりで悩まなくて大丈夫です。",
+    "今日は**外側のケア**と**相談の目安**を整理します。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "ケアは外側だけ",
+   "body": "腟の内側は、もともと自分で清潔を保つしくみがあります。ケアは**外側の皮膚**が中心です。",
+   "ok": "外側の皮膚をうるおす",
+   "ng": "腟の中に使う",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "こすらずなじませる",
+   "body": "入浴後は水気を押さえて、少量を**そっとなじませて**。量は表示を目安に。",
+   "ok": "清潔な手で少量ずつ",
+   "ng": "強くすり込む",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "続くなら相談を",
+   "body": "かゆみの背景には乾燥以外の原因も。**オイルで対応しようとせず**、相談を。",
+   "ok": "続くときは相談する",
+   "ng": "オイルだけで対応する",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存チェックリスト",
+   "lead": "迷ったときに見返してくださいね。",
+   "points": [
+    "外側の皮膚だけに使う",
+    "こすらず少量をなじませる",
+    "肌に合わなければ中止する"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは受診を",
+   "lead": "気になるときは、相談して大丈夫です。",
+   "points": [
+    "かゆみ・ヒリつき・痛み",
+    "おりものがいつもと違う",
+    "月経以外の出血がある"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "オイルって",
+  "使ったこと",
+  "ありますか？"
+ ],
+ "caption": "デリケートゾーンの乾燥が気になって、「オイルって使っていいの？」と迷ったことはありませんか。\n\n人には聞きにくいからこそ、ひとりで抱えこまなくて大丈夫です。\n\nオイルは、外側の皮膚にうるおいを与えるためのもの。\n腟の内側は、もともと自分で清潔を保つしくみがあるので、ケアは外側が中心です。\n\nお風呂あがりに水気をやさしく押さえて、少量をこすらずそっとなじませる。まずはそこから始めてみませんか。\n\nかゆみや痛み、おりものの変化、月経以外の出血があるときは、セルフケアで抱えこまず、婦人科などへ相談してくださいね。\n受診の目安も、最後のスライドにまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "記事内の婦人科医師コメントは使わず、監修を示す表現も入れていません。投稿に監修を明記するかは、運用ルールに沿って確認してください。",
+  "「外側だけ」「腟の中に使わない」は、記事の手順と他社商品の注意書きにもとづく表現です。取り扱い商品の使用方法とずれがないか、確認をお願いします。",
+  "受診の目安は記事本文の4項目のうち3つ(かゆみ・ヒリつき・痛み／おりものの変化／月経以外の出血)に絞りました。出血は記事で特に注意が必要とされている項目です。",
+  "過去の「オイル選び見るのは3つだけ」と重ならないよう、選び方は扱わず、使い方・外側だけのケア・受診の目安を中心にしました。",
+  "商品は紹介しておらず、価格も載せていません。キャプションの「商品」の案内がページの内容と合うか確認してください。",
+  "妊娠中・産後・治療中の方への注意は、キャプションの定型文で対応しています。"
+ ],
+ "style": "story",
+ "id": "016",
+ "publish_at": "2026-12-26T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/41",
+ "ai_photo": true
+}

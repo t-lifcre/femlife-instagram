@@ -1,0 +1,105 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties in a light gray knit sweater sitting on a sofa, holding a smartphone loosely in her lap and looking up with a relaxed, thoughtful half-smile, soft daylight from a window",
+ "photo_intro": "two Japanese women in their thirties in casual autumn coats walking side by side along a tree-lined path, chatting and smiling softly",
+ "photo_tiles": [
+  "a smartphone lying face down beside a cup of tea on a sunlit wooden table, no text visible",
+  "a woman's hands gently pressing a soft white towel against a folded towel on a bright bathroom shelf, with a blank, unbranded pump bottle nearby",
+  "a notebook with a pen resting on a sunlit table beside a glass of water, no writing visible",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "人には聞きにくい、体の話",
+  "title": [
+   "体験談を",
+   "読む前に",
+   "これだけ"
+  ],
+  "sub": "基礎知識と受診の目安",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「体験談を読んでも、**自分に当てはまる**のかな…」",
+    "迷いますよね。ひとりで抱えこまなくて大丈夫です。",
+    "読む前に、**3つのこと**を一緒に整理してみましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "個人差がある",
+   "body": "感じ方には**大きな個人差**があり、体験談と同じとは限りません。",
+   "ok": "自分の体で確かめる",
+   "ng": "同じ変化を期待する",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "洗いすぎない",
+   "body": "おりものには体を守るはたらきが。**やさしく外側だけ**洗うのが基本です。",
+   "ok": "泡でやさしく、外側",
+   "ng": "腟の中まで洗う",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "セルフケアの限界",
+   "body": "感染や炎症、ホルモンの変化が背景なら、**洗い方や保湿だけ**では難しいことも。",
+   "ok": "気になるなら相談する",
+   "ng": "ケアだけで様子見",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存して見返そう",
+   "lead": "体験談の前に、ひと呼吸。",
+   "points": [
+    "個人差があると知った",
+    "外側だけ、やさしく洗う",
+    "気になる変化は相談する"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は婦人科へ",
+   "lead": "迷ったら、相談して大丈夫。",
+   "points": [
+    "おりものの色・におい・量",
+    "かゆみが強い、長く続く",
+    "生理中以外の血混じり"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "体験談を読んで",
+  "気になったのは",
+  "どんなこと？"
+ ],
+ "caption": "フェムケアサロンの体験談、読んでみたけれど「自分にも当てはまるのかな？」と迷うこと、ありませんか。\n\n感じ方には大きな個人差があって、同じとは限りません。\nだからこそ、体験談の前に、体の基礎を知っておくと心強いです。\n\n・おりものには体を守るはたらきがあるとされています\n・洗うときは、やさしく外側だけ\n・洗い方や保湿だけでは変えられないこともあります\n\nおりものの色やにおい、量の変化、強いかゆみなどがあるときは、婦人科への相談を考えてみてくださいね。\n\n保存して、迷ったときに見返してください。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元記事には監修医師の記載がありますが、投稿内では専門家の監修があるような表現を避けています。投稿で監修に触れるかどうかは、掲載の許可と表記を確認してください。",
+  "「おりものには体を守るはたらきがある」という内容は、元記事が引用している厚生労働省の研究班運営サイト「ヘルスケアラボ」の説明に基づいています。「とされています」の言い回しで問題ないか確認してください。",
+  "既存の「ニオイ洗いすぎていませんか」「市販ケア始める前に知ること」と内容が一部重なります。今回は「体験談・口コミとの向き合い方」を切り口にして差別化しています。",
+  "受診の目安は元記事の記載(おりものの色・におい・量の変化、強いかゆみ、生理中以外の血混じり)だけを使っています。元記事にある乾燥や性交痛の項目は、表現を考慮して入れていません。",
+  "元記事に商品の紹介があるため、キャプションの商品リンク誘導が適切か確認してください。"
+ ],
+ "style": "story",
+ "id": "014",
+ "publish_at": "2026-12-26T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/137",
+ "ai_photo": true
+}
