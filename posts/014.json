@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her forties in a sage green knit sweater sitting on a sofa beside a bright window, holding a smartphone loosely in her lap and looking up with a soft, relaxed smile",
+ "photo_intro": "two Japanese women in their thirties in casual cardigans chatting over cups of tea at a sunlit cafe table, one listening with a thoughtful nod, natural daylight",
+ "photo_tiles": [
+  "a woman's hands resting on a smartphone placed on a cushion, the screen turned away from the camera, soft window light",
+  "a folded white cotton towel and a small blank, unbranded glass bottle on a light wooden bathroom shelf",
+  "a woman's hands pressing a blank, unbranded pump bottle to make soft white foam in her palm over a ceramic basin",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "体験談を読む前に知りたいこと",
+  "title": [
+   "体験談の前に",
+   "知りたい",
+   "体の基本"
+  ],
+  "sub": "セルフケアと受診の目安",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「みんなの**体験談**、私にも当てはまるかな？」",
+    "気になって、つい探してしまいますよね。",
+    "でも、**感じ方には個人差**があります。まず、体の基本を3つ見てみましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "体験談は人それぞれ",
+   "body": "感じ方には**個人差**があり、同じ変化が自分にも起こるとは限りません。",
+   "ok": "自分の体を基準に考える",
+   "ng": "体験談どおりを期待する",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "おりものは味方",
+   "body": "おりものには、腟の中を**弱酸性**に保ち、細菌の侵入を防ぐはたらきがあるとされています。",
+   "ok": "自浄作用を知っておく",
+   "ng": "1日に何度も洗う",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "やさしく外側だけ",
+   "body": "泡でなでるように洗い、ぬるま湯でしっかり流します。**ゴシゴシ**は避けて。",
+   "ok": "泡でやさしく、外側だけ",
+   "ng": "ナイロンタオルでこする",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、ときどき見返してね。",
+   "points": [
+    "体験談は参考にとどめた",
+    "やさしく外側だけ洗った",
+    "洗いすぎていない"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は婦人科へ",
+   "lead": "気になる変化は、早めに相談を。",
+   "points": [
+    "おりものの色やにおい、量の変化",
+    "かゆみが強い、長く続く",
+    "生理以外で血が混じる"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "体験談を読むと",
+  "気になるのは",
+  "どんなこと？"
+ ],
+ "caption": "「体験談を読んでも、自分に当てはまるのかわからない」\nそんなふうに感じたことはありませんか。\n\n体験談は参考になりますが、感じ方には個人差があります。\nだからこそ、先に知っておきたいのが体の基本です。\n\n・おりものには、腟の中を弱酸性に保つはたらきがあるとされています\n・洗うときは、泡でやさしく、外側だけ\n・ゴシゴシ洗いや、1日に何度も洗うのは負担になることも\n\n気になる症状があるときは、セルフケアで様子を見るより、まず医療機関へ。\nおりものの色やにおい、量の変化、強いかゆみ、生理以外の血が混じるおりものは、婦人科に相談する目安です。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "既存の投稿(洗い方・ニオイと受診の目安・ケア用品のできることできないこと)と近い内容を含みます。今回は「体験談・口コミとの向き合い方」を切り口にして差別化しました。重複と感じる場合は見送りをご検討ください。",
+  "ページには監修婦人科医師の記載がありますが、投稿内では監修をうたっていません。表記してよいか、先方の了承も含めて確認してください。",
+  "受診の目安はページ内の「ヘルスケアラボ」を参照した記載のみを使いました。ページには腟の乾燥や性交痛にも触れた目安がありますが、表現の配慮のため今回は省いています。",
+  "「自浄作用」「弱酸性に保つ」は、ページの『とされています』という出典付きの表現に沿って書いています。言い切りになっていないか最終確認をお願いします。",
+  "ページに掲載の商品(ソープ・オイル・シート・セット)と価格は、投稿には載せていません。キャプションの「商品」の案内がプロフィールのリンク先と合っているか確認してください。",
+  "キャプションは約360文字で、規定の250〜400文字に収まっています。"
+ ],
+ "style": "story",
+ "id": "014",
+ "publish_at": "2026-12-29T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/137",
+ "ai_photo": true
+}

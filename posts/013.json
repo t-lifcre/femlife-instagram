@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her early thirties with shoulder-length hair, wearing a light gray knit sweater, sitting at a sunlit wooden kitchen table with a cup of tea and holding a phone, head tilted slightly, a gentle puzzled smile",
+ "photo_intro": "two Japanese women in their thirties in casual autumn coats chatting on a park bench, holding plain blank paper coffee cups, warm afternoon light, relaxed smiles",
+ "photo_tiles": [
+  "a woman's hands holding a pen over an open blank notebook on a light wooden table, a cup of tea beside it",
+  "a woman's hands gently spreading white foam over a ceramic basin, with a blank unbranded pump bottle beside it",
+  "folded soft white cotton towels stacked on a bright shelf next to a small green plant",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "種類が多くて迷う方へ",
+  "title": [
+   "ケア用品の",
+   "できること",
+   "できないこと"
+  ],
+  "sub": "選ぶ前の考え方と受診の目安",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「種類が多すぎて、**何を選べばいいの？**」",
+    "迷ってしまいますよね。ひとりで抱えこまなくて大丈夫です。",
+    "今日は**選ぶ前の考え方**を3つ、お話しします。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "必要なものを見分ける",
+   "body": "種類が増えたからこそ、**自分に必要か**を落ち着いて見分けることが大切です。",
+   "ok": "今の自分に必要か考える",
+   "ng": "人気だからと全部買う",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "土台は3つだけ",
+   "body": "基本は「やさしく洗う」「うるおす」「下着まわりを見直す」の**3つ**が土台です。",
+   "ok": "外側をなでるように洗う",
+   "ng": "強い力でゴシゴシ",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "できないことも知る",
+   "body": "できるのは、**やさしく洗う・うるおす・清潔を保つ**といった日々の習慣づくりです。",
+   "ok": "気になれば相談する",
+   "ng": "ケア用品だけで対処",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存用チェックリスト",
+   "lead": "迷ったら、ここに戻ってきてくださいね。",
+   "points": [
+    "自分に必要か考えた",
+    "外側だけをやさしく洗う",
+    "合わなければ使用をやめる"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは医療機関へ",
+   "lead": "尿もれは泌尿器科でも相談できます。",
+   "points": [
+    "おりものの色・におい・量の変化",
+    "生理のとき以外の出血",
+    "かゆみが増す・気になる尿もれ"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "迷いやすいのは",
+  "選び方？",
+  "使い方？"
+ ],
+ "caption": "ドラッグストアやSNSで見かける「フェムケア」。\n種類が多くて、何を選べばいいのか迷ってしまいますよね。\n\n今回のポイントは3つです。\n・自分に必要かどうかを、落ち着いて見分ける\n・土台は「やさしく洗う」「うるおす」「下着まわりを見直す」\n・ケア用品でできるのは、日々の習慣を整えること\n\nおりものや出血の変化、かゆみが増す、尿もれが気になるときは、セルフケアだけで判断せず相談してみてください。受診の目安も、最後のスライドにまとめています。\n\n妊娠中・産後の方や持病がある方は、まず主治医に相談してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "既存の投稿「目的で選べば迷わない。」「まずはこの3つだけ。」「毎日できる3つの習慣」と内容が近い部分があります。今回は「ケア用品でできること・できないこと」の線引きを軸にしましたが、重複と判断される場合は見送りをご検討ください。",
+  "元ページには監修医師の記載がありますが、原稿では監修を示す表現を使っていません。",
+  "受診の目安は本文の記載に沿っています。かゆみやおりものの変化は婦人科、尿もれは泌尿器科と案内されています。doctorスライドの「医療機関へ」という見出しと、リードの文言で問題ないか確認をお願いします。",
+  "骨盤底筋体操などで「改善する」という本文の記述は、薬機法に配慮して使っていません。",
+  "ページ内の商品や価格は載せていません。キャプションの「商品」リンク表記で問題ないか確認をお願いします。",
+  "ngの「人気だからと全部買う」は、本文の趣旨(自分に必要か見分ける)から表現を起こしています。トーンに問題がないか確認をお願いします。"
+ ],
+ "style": "story",
+ "id": "013",
+ "publish_at": "2026-12-28T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/139",
+ "ai_photo": true
+}

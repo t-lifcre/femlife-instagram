@@ -1,0 +1,105 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties in a light gray knit sweater sitting by a bright window at home, holding a plain white mug with both hands, gazing softly out the window with a relaxed, gentle smile",
+ "photo_intro": "a Japanese woman in her thirties in a soft white blouse sitting on a living room sofa, one hand resting on her cheek, looking thoughtful in warm afternoon light",
+ "photo_tiles": [
+  "a woman's hands gently spreading white foam in the palm over a ceramic basin in a bright bathroom, no labels",
+  "a woman's hands holding a small blank, unbranded cream-colored bottle next to a folded white towel on a wooden shelf",
+  "soft folded cotton underwear in pale beige and a fluffy white towel stacked on a light wooden shelf",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "デリケートゾーンの色の話",
+  "title": [
+   "黒ずみが",
+   "気になっても",
+   "こすらない"
+  ],
+  "sub": "原因とセルフケアと受診の目安",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「この黒ずみ、なんとかしたい…」",
+    "ひとりで気にしていると、つい**ゴシゴシ**したくなりますよね。",
+    "でも大切なのは**刺激を減らす**こと。3つのポイントを見ていきましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "こすらず洗う",
+   "body": "洗うときは指の腹で、泡を**なでるように**。腟の中は洗わず、外陰部だけに。",
+   "ok": "泡でなでるように洗う",
+   "ng": "ゴシゴシ強くこする",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "乾燥させない",
+   "body": "洗ったあとは、外側の皮膚に**保湿**を。赤みやヒリつきが出たらやめましょう。",
+   "ok": "外側にやさしくなじませる",
+   "ng": "ヒリついても使い続ける",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "摩擦を減らす",
+   "body": "下着はサイズの合うやわらかいものを。拭くときは**押さえる**ように。",
+   "ok": "押さえるように拭く",
+   "ng": "こすって拭き取る",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、お風呂の前に見返してね。",
+   "points": [
+    "指の腹で泡洗いした",
+    "洗ったあと保湿した",
+    "拭くときは押さえた"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは受診を",
+   "lead": "色以外の変化があれば、早めに。",
+   "points": [
+    "かゆみ・痛み・できもの",
+    "おりものの色や量の変化",
+    "生理以外の時期の出血"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "ついやってる",
+  "ゴシゴシ洗い",
+  "ありますか？"
+ ],
+ "caption": "鏡でふと気づいた、デリケートゾーンの黒ずみ。\n人に聞きにくくて、ひとりで気にしている方も多いと思います。\n\n実は、ケア用品で黒ずみそのものを消すことはできません。\nでも、こすらない・乾燥させないなど、肌への刺激を減らす毎日の習慣はつくれます。\n\nこの投稿では\n・指の腹でやさしく洗う\n・洗ったあとは外側を保湿\n・下着や拭き方で摩擦を減らす\nの3つをまとめました。\n\nかゆみや痛み、できもの、おりものの変化、生理以外の出血があるときは、早めに婦人科へ。\n\n保存して、お風呂の前に見返してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "記事ページに監修医師の記載がありますが、投稿内では監修を示していません。投稿で表示する場合は、掲載の可否と表記を確認してください。",
+  "「黒ずみそのものを消すことはできない」は記事本文の記載にそろえています。表現が強すぎないか、社内基準で確認してください。",
+  "記事内の商品(ソープ、ミルク、オイル、乳液)は、効能を暗示しないよう投稿では触れていません。キャプションのリンク先で商品が紹介されるため、リンク先の表現も確認してください。",
+  "既存の投稿「摩擦を減らすことから始めよう。」「その洗い方、こすりすぎかも？」と、洗い方と摩擦の話が一部重なります。今回は黒ずみを切り口にして、受診の目安も含めています。",
+  "妊娠中・産後のホルモンと色の変化については、記事の内容が多いため、今回のスライドには入れていません。別の投稿にするかご判断ください。"
+ ],
+ "style": "story",
+ "id": "016",
+ "publish_at": "2026-12-29T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/7",
+ "ai_photo": true
+}

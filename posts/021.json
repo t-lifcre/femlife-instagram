@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her fifties in a soft gray knit cardigan sitting at a sunlit wooden table, holding a blank unbranded ceramic mug with both hands, looking out the window with a relaxed, gentle smile",
+ "photo_intro": "two Japanese women in their fifties walking side by side along a tree-lined park path in soft afternoon light, wearing light jackets, chatting and smiling naturally",
+ "photo_tiles": [
+  "a woman's hands gently working a soft white foam lather between the palms over a ceramic basin in a bright bathroom",
+  "a blank unbranded small cream jar and a folded cotton cloth on a wooden tray beside a window with soft morning light",
+  "a ceramic basin of lukewarm water with a soft folded white towel on a wooden stool in a bright, calm bathroom",
+  "a Japanese woman in her fifties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "デリケートゾーンの保湿",
+  "title": [
+   "更年期の",
+   "乾燥には",
+   "やさしさを"
+  ],
+  "sub": "洗い方と受診の目安",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「最近、**つっぱる感じ**がするかも…」",
+    "更年期のころは、そんな変化に戸惑う方もいるんです。ひとりで抱えなくて大丈夫。",
+    "**刺激を減らす**ことを軸に、3つ見ていきましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "ゴシゴシしない",
+   "body": "力を入れて洗うと刺激になることも。**泡でなでるように**やさしく洗いましょう。",
+   "ok": "よく泡立て、手でなでる",
+   "ng": "ナイロンタオルで強くこする",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "外側だけ保湿",
+   "body": "洗ったあとは、**外側だけ**に少量から。腟の内側には塗らないでくださいね。",
+   "ok": "外側に少量をなじませる",
+   "ng": "腟の内側に塗る",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "洗いすぎない",
+   "body": "熱すぎるお湯や**1日に何度も**洗うのは刺激に。短時間でさっと流して。",
+   "ok": "ぬるま湯でさっと洗う",
+   "ng": "熱いお湯で何度も洗う",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、お風呂の前に見返してね。",
+   "points": [
+    "泡でなでるように洗った",
+    "外側だけに少量なじませた",
+    "しみたら使用をやめる"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは婦人科へ",
+   "lead": "セルフケアで足りないと感じたら、早めに。",
+   "points": [
+    "痛みやかゆみが続く・強まる",
+    "つらくて日常生活に支障",
+    "不安なときも相談してOK"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "最初に変えるなら",
+  "洗い方？",
+  "それとも保湿？"
+ ],
+ "caption": "「最近、デリケートゾーンがつっぱるかも…」\n更年期のころは、そんな変化に戸惑う方もいます。\n\n更年期は、女性ホルモン（エストロゲン）がゆらぎながら減っていく時期。乾燥を感じやすくなることがあります。\n\n今日からできるのは、この3つ。\n・泡でなでるように洗う\n・保湿は外側だけ、少量から\n・熱いお湯や洗いすぎは避ける\n\nセルフケアでできるのは、刺激を減らして外側のうるおいを守る習慣づくりまで。痛みやかゆみが続くときは、婦人科に相談してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "記事の受診の目安のうち「性交時の痛み」は、Instagramの表現規定を考えてスライドから外しました。入れる場合は言い回しをご確認ください。",
+  "元記事には監修者の記載がありますが、投稿では監修をうたっていません。表記方針を確認してください。",
+  "記事は更年期の乾燥がテーマですが、ホルモン補充療法(HRT)には触れていません。投稿内で扱うかご判断ください。",
+  "記事は商品紹介ではないため、商品名・価格・商品画像は入れていません。キャプションの「商品」はリンク文の定型どおりです。",
+  "「保湿は外側だけ」「しみたら使用をやめる」は記事本文の内容どおりです。投稿前に、実際に案内する商品の使用上の注意と食い違いがないか確認してください。",
+  "元記事の公開日は2026-12-24です。投稿のタイミングと記事の公開状況を確認してください。"
+ ],
+ "style": "story",
+ "id": "021",
+ "publish_at": "2026-12-31T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/articles/132",
+ "ai_photo": true
+}
