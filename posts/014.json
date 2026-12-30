@@ -1,0 +1,106 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties wearing a soft gray knit sweater, sitting on a sofa with a mug of tea in both hands, looking up with a relaxed, gentle smile, warm afternoon light from a window",
+ "photo_intro": "a Japanese woman in her thirties in a white blouse standing in front of a shelf of assorted blank, unbranded bottles in a drugstore-like shop, head slightly tilted, thoughtful expression, no readable labels",
+ "photo_tiles": [
+  "a woman's hands gently rubbing white foam between the palms over a ceramic basin, soft bathroom light",
+  "a woman's hands holding a small blank, unbranded bottle beside a folded white towel on a wooden shelf",
+  "a neatly folded pile of plain cotton underwear and a loose beige cardigan on a light wooden bed",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "選ぶ前に知りたいこと",
+  "title": [
+   "フェムケア",
+   "迷ったら",
+   "まず土台から"
+  ],
+  "sub": "できること・できないこと",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「種類が多くて、**何を選べばいいの？**」",
+    "そう迷うのは、自然なことですよね。",
+    "選ぶ前に、**体のしくみ**と**ケアの土台**を3つだけ見ておきましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "洗うより保つ",
+   "body": "腟には**自浄作用**があり、内側まで洗う必要はないと考えられています。",
+   "ok": "外側をやさしく洗う",
+   "ng": "腟の内側まで洗う",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "土台は3つ",
+   "body": "**洗う・うるおす・下着まわりの見直し**。この3つが日々のケアの基本です。",
+   "ok": "洗う・うるおす・下着の見直し",
+   "ng": "強い力でゴシゴシこする",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "できる範囲を知る",
+   "body": "ケア用品でできるのは、**日々の習慣を整える**こと。不調そのものへの対応ではありません。",
+   "ok": "気になる変化は相談する",
+   "ng": "用品だけで何とかする",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存したいチェック",
+   "lead": "選ぶ前に、見返してね。",
+   "points": [
+    "外側だけやさしく洗う",
+    "自分に必要か考える",
+    "下着まわりを見直す"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は相談を",
+   "lead": "迷ったときは、早めに婦人科へ。",
+   "points": [
+    "おりものの色・におい・量の変化",
+    "生理のとき以外の出血",
+    "かゆみが増す、量が増える"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "最近いちばん",
+  "迷ったのは",
+  "どのケア？"
+ ],
+ "caption": "種類が増えて、「結局、何を選べばいいの？」と迷いやすいフェムケア。\n\nそんなときは、選ぶ前に体のしくみから。\n腟には自浄作用があり、内側まで洗う必要はないと考えられています。\nだから基本は、外側をやさしく。\n\n土台は「洗う」「うるおす」「下着まわりを見直す」の3つです。\nケア用品は、日々の習慣を整えるためのもの。不調そのものに対応するものではない、ということも正直にお伝えしています。\n\nおりものの色・におい・量の変化や、生理のとき以外の出血があるときは、婦人科への相談を。\n\n自分に必要なものを、肩の力を抜いて見つけていきましょう。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "既存の「目的で選べば迷わない。」「まずはこの3つだけ。」と内容が近くなっていないか確認してください。今回は「選ぶ前の体のしくみ」と「セルフケアでできること・できないこと」を軸にしています。",
+  "元記事には婦人科医師の監修表記がありますが、投稿内では監修があるように書いていません。",
+  "「自浄作用があり内側まで洗う必要はないと考えられている」は記事本文の表現に合わせています。",
+  "産後の尿もれは、枠の都合で投稿から省いています。記事内の泌尿器科の案内は含めていません。",
+  "記事内の商品名・価格は使っていません。商品紹介の投稿ではなく、記事紹介として扱っています。",
+  "ページ末尾の人気アイテム欄にある性的な目的の商品は、投稿には一切使っていません。"
+ ],
+ "style": "story",
+ "id": "014",
+ "publish_at": "2026-12-31T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/139",
+ "ai_photo": true
+}

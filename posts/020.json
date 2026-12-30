@@ -1,0 +1,104 @@
+{
+ "photo_prompt": "A Japanese woman in her forties in a soft gray knit sweater sitting on a sofa in a bright living room, holding a smartphone loosely in one hand, looking up with a thoughtful, slightly relieved expression",
+ "photo_intro": "a Japanese woman in her thirties in a beige blouse sitting at a small cafe table by a window, a cup of tea in front of her, gazing outside with a quiet, thoughtful expression",
+ "photo_tiles": [
+  "a blank, unbranded white pump bottle of foam soap beside a folded cotton towel on a bathroom shelf in soft morning light",
+  "a woman's hand holding a smartphone next to an open notebook and a cup of tea on a wooden table",
+  "a small desk calendar, a pen and a notebook on a light wooden desk near a window",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "フェムケアの線引き",
+  "title": [
+   "クリニック",
+   "行くべき？",
+   "迷ったら"
+  ],
+  "sub": "セルフケアと受診の目安",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「**クリニックに行くべき**なのかな…」",
+    "人には聞きにくいから、迷いますよね。",
+    "今日は**自分でできること**と、**相談したほうがいいこと**の線引きをお話しします。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "まずは自宅から",
+   "body": "毎日のフェムケアの多くは、**自宅のセルフケア**から始められます。",
+   "ok": "外側を洗う・保湿する",
+   "ng": "通わないとだめと思う",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "見た目で決めない",
+   "body": "かゆみやおりものの変化は、見た目だけでは**原因を判断できない**ことも。",
+   "ok": "気になる変化は相談する",
+   "ng": "自己判断で様子を見る",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "相談先は症状で",
+   "body": "おりものやかゆみ、出血は**婦人科**、尿もれなど尿のトラブルは泌尿器科でも。",
+   "ok": "婦人科か泌尿器科へ",
+   "ng": "ためらって我慢する",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存したい線引きメモ",
+   "lead": "迷ったら、見返してください。",
+   "points": [
+    "外側をやさしく洗う",
+    "腟の中は洗わない",
+    "気になる変化は相談する"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは医療機関へ",
+   "lead": "当てはまらなくても、相談して大丈夫。",
+   "points": [
+    "生理以外の出血がある",
+    "強いかゆみ、おりものの変化",
+    "尿のトラブル、下腹部の痛み"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "いちばん迷うのは",
+  "相談先？",
+  "自分のケア？"
+ ],
+ "caption": "「フェムケアって、クリニックに行かないとできないの？」\nそんな疑問、人には聞きにくいですよね。\n\n実は、毎日のフェムケアの多くは自宅のセルフケアから始められます。\n外側をやさしく洗う、外側を保湿する、下着や生理用品を見直す。まずはこの3つです。\n\nただ、かゆみ・おりものの変化・出血・痛みなどの気になる症状があるときは、セルフケアだけで対処せず、婦人科への相談を。尿のトラブルは、泌尿器科でも相談できます。\n\n「こんなことで行ってもいいのかな」と、ためらわなくて大丈夫。\n受診の目安は、最後のスライドにまとめました。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "作成済みの「フェムケア迷ったらまず土台から（できること・できないこと）」と一部重なります。この投稿は「クリニックに行くか迷う人向けの線引きと相談先」に絞りましたが、重複と判断される場合は不採用にしてください。",
+  "元ページには監修者（婦人科医師）の記載がありますが、投稿内では専門家の監修を示す表現は使っていません。",
+  "受診の目安は本文の4項目（生理以外の出血・おりものに血が混じる、強いかゆみやおりものの変化、尿のトラブル、下腹部や性交時の痛み）を3つにまとめています。内容に問題がないか確認してください。",
+  "ポイント3の「尿のトラブルは泌尿器科でも」は本文の相談先の説明に沿った表現です。",
+  "商品は紹介していません。キャプションの「くわしい記事と商品は」は定型文のため、記事のみの投稿として問題ないか確認してください。"
+ ],
+ "style": "story",
+ "id": "020",
+ "publish_at": "2027-01-02T07:30:00+09:00",
+ "source": "https://www.fem-life.jp/articles/135"
+}

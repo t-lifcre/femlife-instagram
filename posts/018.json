@@ -1,0 +1,108 @@
+{
+ "photo_prompt": "A Japanese woman in her early thirties in a light gray knit sweater sitting by a bright window, holding a ceramic mug with both hands and looking down at it with a gentle, relaxed smile, soft morning light",
+ "photo_intro": "a Japanese woman in her thirties in a casual linen shirt sitting on a sofa at home, hugging a cushion and looking thoughtfully out toward a window, warm afternoon light",
+ "photo_tiles": [
+  "a blank unbranded white foam pump bottle on a bathroom shelf next to a folded soft towel, soft natural light",
+  "a woman's hands gently pressing a soft white towel against a forearm, calm bathroom setting",
+  "soft cotton underwear and a gray cotton camisole neatly folded on a wooden shelf, natural light",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "人に聞きにくい、黒ずみの話",
+  "title": [
+   "黒ずみが",
+   "気になる日の",
+   "やさしい習慣"
+  ],
+  "sub": "セルフケアと受診の目安",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「鏡を見て、**黒ずみ**が気になる…」",
+    "人には聞きにくいですよね。ひとりで抱えこまなくて大丈夫です。",
+    "できるのは、刺激と乾燥を減らして**肌を健やかに保つ**こと。今日からできる3つを紹介します。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "こすらず洗う",
+   "body": "指の腹で**なでるように**洗います。洗う範囲は外陰部までで、腟の中は洗いません。",
+   "ok": "泡をのせて、なでる",
+   "ng": "爪や軽石でこする",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "乾燥させない",
+   "body": "洗ったあとは、保湿アイテムを少量、**外側の皮膚**にやさしくなじませて。",
+   "ok": "少量を外側になじませる",
+   "ng": "赤みが出ても続ける",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "摩擦を減らす",
+   "body": "下着は**サイズが合う**やわらかいものを。拭くときは、押さえるように。",
+   "ok": "押さえるように拭く",
+   "ng": "ゴシゴシ拭く",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、お風呂の前に見返してね。",
+   "points": [
+    "指の腹でやさしく洗った",
+    "洗ったあと保湿した",
+    "押さえるように拭いた"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は受診を",
+   "lead": "いつもと違うと感じたら、早めに。",
+   "points": [
+    "かゆみ・痛み・できもの",
+    "おりものがいつもと違う",
+    "生理以外の時期の出血"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "あなたのクセは",
+  "ゴシゴシ洗い？",
+  "それとも乾燥？"
+ ],
+ "caption": "鏡を見て、ふと気づいた黒ずみ。\n人には聞きにくくて、ひとりで気にしている方も多いかもしれません。\n\nまず知っておきたいのは、ケア用品で黒ずみそのものを消すことはできない、ということ。\nでも、肌への刺激や乾燥を減らして健やかに保つ習慣なら、今日から始められます。\n\n・指の腹で、こすらずに洗う\n・洗ったあとは、外側を保湿する\n・下着や拭き方で、摩擦を減らす\n\nかゆみや痛み、おりものの変化、生理以外の出血があるときは、婦人科への相談も考えてみてくださいね。\n\nセルフケアの手順は、記事にくわしくまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "ご指示が「2枚目:「黒ずみを消」」の途中で切れていました。2枚目(導入)の3段落目にあった「黒ずみを消すことはできませんが…」の言い回しを直す指示と推測し、「できるのは、刺激と乾燥を減らして肌を健やかに保つこと」に差し替えました。意図が違う場合は、続きをもう一度お送りください。",
+  "captionにも「黒ずみそのものを消すことはできない」という本文どおりの注意書きが残っています。2枚目と合わせて変えたい場合はご指示ください。",
+  "黒ずみは「消せない」と本文どおり明記する方針は、captionで維持しています。薄くなる・明るくなるといった期待を持たせる表現は使っていません。",
+  "本文にある日本皮膚科学会の「自然に薄くなる」の説明は、ケアの効果と誤解されるおそれがあるため入れていません。",
+  "記事に監修者の記載がありますが、監修があるように読めないよう、投稿には書いていません。",
+  "受診の目安は3つに絞っています(本文には「急な色の変化」「生活に支障が出るとき」もあります)。入れ替えたい場合はご指示ください。",
+  "妊娠中・産後の黒ずみは、ここでは扱っていません。captionの注記で医療機関への相談を案内しています。",
+  "既存の「摩擦を減らすことから始めよう」「その洗い方、こすりすぎかも？」と近い内容です。黒ずみを切り口にして差別化していますが、重なりが気になる場合は公開時期をずらすなどご検討ください。",
+  "商品の価格や名称は載せていません。記事内の「美白」「ホワイトニング」系商品には触れていません。"
+ ],
+ "style": "story",
+ "id": "018",
+ "publish_at": "2027-01-01T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/articles/7"
+}

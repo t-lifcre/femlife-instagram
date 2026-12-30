@@ -1,0 +1,105 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties in an oatmeal-colored knit sweater sitting on a sofa by a bright window, holding a ceramic mug with both hands, relaxed shoulders, a gentle relieved smile",
+ "photo_intro": "two Japanese women in their thirties wearing casual cardigans, talking quietly at a sunny cafe table with cups of tea, one listening with a kind and attentive expression",
+ "photo_tiles": [
+  "a woman's hands holding a small notebook and a pen on a light wooden table beside a glass of water, soft morning light",
+  "a woman's hands gently making soft white lather in the palms over a ceramic basin, blank unbranded pump bottle nearby",
+  "folded soft cotton underwear and a light cotton towel stacked neatly on a wooden shelf, natural daylight",
+  "a Japanese woman in her thirties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "人に言いにくい、かゆみの話",
+  "title": [
+   "かゆみ",
+   "決めつけず",
+   "相談してOK"
+  ],
+  "sub": "セルフケアと受診の目安",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「かゆいけど、**誰に聞けばいい**んだろう…」",
+    "そう迷うのは、あなただけではありません。",
+    "かゆみの**原因はひとつと限りません**。今日からできるケアと、受診の目安をまとめました。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "原因はひとつじゃない",
+   "body": "乾燥や刺激、かぶれ、**皮膚以外**に理由があることも。自分で決めつけないでね。",
+   "ok": "気になるときは相談してOK",
+   "ng": "乾燥のせいと決めつける",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "泡でなでるように",
+   "body": "よく泡立てた泡で、**外側だけ**をやさしく。腟の内側は洗いません。",
+   "ok": "泡でやさしく、押さえて拭く",
+   "ng": "ゴシゴシこする、かき壊す",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "下着と生理用品",
+   "body": "**通気性のよい下着**を選んで、生理用品はこまめに取り替えましょう。",
+   "ok": "ナプキンはこまめに交換",
+   "ng": "しめつけ服を着続ける",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、見返してくださいね。",
+   "points": [
+    "強くこすらず洗った",
+    "洗ったあと押さえて拭いた",
+    "下着と生理用品を見直した"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は受診を",
+   "lead": "セルフケアだけで様子を見ないで。",
+   "points": [
+    "かゆみが強い・長引く",
+    "おりものにいつもと違う変化",
+    "月経以外の出血、痛み"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "かゆみのとき",
+  "まず何を",
+  "していますか"
+ ],
+ "caption": "日中も、お風呂あがりも気になるかゆみ。\n人には聞きにくくて、ひとりで抱えこんでいませんか。\n\nかゆみの背景は、乾燥や刺激、かぶれのほか、皮膚以外に原因があることも。\nだから「きっと乾燥のせい」と決めつけないことが大切です。\n\n今日からできるのは、刺激を減らすこと。\n泡でやさしく外側だけ洗う、押さえて拭く、通気性のよい下着を選ぶ。\n\nかゆみが強い・長引く、おりものの変化、月経以外の出血があるときは、早めに医療機関へ。\n\n保存して、見返してくださいね。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "既存投稿「その洗い方、こすりすぎかも？」「クリニック行くべき？迷ったら」と洗い方・受診の目安が一部重なります。今回は「かゆみ」に絞った切り口ですが、重複と判断する場合は見送りをご検討ください。",
+  "元記事に監修婦人科医のコメントがありますが、投稿では監修を示す表現は使っていません。",
+  "受診の目安は本文の5項目から3つに絞っています(かゆみが強い・長引く／おりものの変化／月経以外の出血や痛み)。キャプションでも補足しています。",
+  "受診先(皮膚科・婦人科)の振り分けはスライドに入れず、キャプションで触れていません。必要ならリンク先の記事で案内する形をご検討ください。",
+  "商品は本文のとおり症状を治すものではないため、投稿では商品名や価格を出さず、リンク先の記事に任せています。",
+  "カルーセルの文字数と、写真に不自然な点がないかをご確認ください。"
+ ],
+ "style": "story",
+ "id": "021",
+ "publish_at": "2027-01-02T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/articles/134"
+}

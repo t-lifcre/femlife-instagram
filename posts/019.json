@@ -1,0 +1,104 @@
+{
+ "photo_prompt": "A Japanese woman in her mid thirties in a soft ivory linen blouse standing in a bright bathroom doorway, holding a white towel against her shoulder, relaxed gentle smile, warm morning light",
+ "photo_intro": "a Japanese woman in her thirties in a soft gray knit sweater sitting on a sofa holding a warm mug, relaxed thoughtful expression, evening lamp light",
+ "photo_tiles": [
+  "a woman's hands gently holding fluffy white foam in cupped palms, soft bathroom light, no containers visible",
+  "a small white lily flower in a clear glass vase on a bathroom shelf next to a folded towel, soft light",
+  "a woman's hands resting on a clean white towel beside a warm bath with light steam rising",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "商品紹介",
+  "title": [
+   "毎日の洗浄は",
+   "泡で包んで",
+   "やさしく"
+  ],
+  "sub": "リペアウォッシュのご紹介",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「毎日使うものだから、**やさしさ**で選びたい…」",
+    "洗うたびに、ちょっと気を使いますよね。",
+    "今回は**泡タイプのリペアウォッシュ**を、3つのポイントでご紹介します。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "泡で包んで洗う",
+   "body": "たっぷりの**泡で包み込む**ように、外陰部をやさしく洗います。",
+   "ok": "泡をたっぷり使う",
+   "ng": "泡が少ないまま洗う",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "アミノ酸系洗浄成分",
+   "body": "**低刺激なアミノ酸系洗浄成分**を使用。保湿を特徴とした処方です。",
+   "ok": "成分表示を見て選ぶ",
+   "ng": "なんとなく選ぶ",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "外側だけに使う",
+   "body": "使うのは**外側（外陰部）だけ**。ヒダは泡で包んで、十分に流して。",
+   "ok": "外陰部だけに使う",
+   "ng": "膣内に使う",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、お風呂前に見返してね。",
+   "points": [
+    "3〜4プッシュの泡を使う",
+    "外陰部だけを洗った",
+    "十分に洗い流した"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは使用を中止",
+   "lead": "いつもと違うと感じたら。",
+   "points": [
+    "使用中の異常や違和感",
+    "使用後の異常や違和感",
+    "中止して医師等に相談"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "毎日の洗浄で",
+  "大事にしたいのは",
+  "泡？うるおい？"
+ ],
+ "caption": "毎日使うものだから、洗い心地も、やさしさも大切にしたい。\n\n今回は、泡タイプの「リペアウォッシュ」をご紹介します。\n\n・たっぷりの泡で、外陰部を包み込むように洗う\n・低刺激なアミノ酸系洗浄成分を使用\n・保湿を特徴とした処方で、香りはホワイトリリー\n\n使うのは外側（外陰部）だけ。膣内には使わず、使ったあとは十分に洗い流してくださいね。\n\n内容量は150ml、税込3,330円（投稿時点）です。\n使用中や使用後に異常や違和感があったら、使うのをやめて、必要に応じて医師等にご相談ください。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "価格（税込3,330円）は投稿時点のものか、キャプションの表記を確認してください。",
+  "「低刺激」「保湿を特徴とした処方」は商品ページの表現に沿っています。広告表現として問題がないか確認してください。",
+  "商品を描かないよう、写真は場面の雰囲気のみにしています。実物と異なる画像になっていないか確認してください。",
+  "3〜4プッシュ、外陰部のみ、膣内には使用しない、という使い方が商品ページの現行表記と合っているか確認してください。",
+  "受診の目安は、商品ページの使用上の注意（異常や違和感があれば使用中止、必要に応じて医師等に相談）のみを使っています。"
+ ],
+ "style": "story",
+ "id": "019",
+ "publish_at": "2027-01-01T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/item/40"
+}

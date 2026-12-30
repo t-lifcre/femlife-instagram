@@ -1,0 +1,104 @@
+{
+ "photo_prompt": "A Japanese woman in her late forties in a mustard-yellow cotton sweater standing beside a kitchen window in soft morning light, holding a plain blank unbranded white mug with both hands, warm relaxed smile",
+ "photo_intro": "a Japanese woman in her thirties in a gray knit sweater sitting on a sofa with a soft blanket over her knees, gently rubbing her hands together, thoughtful expression, cozy living room in the evening",
+ "photo_tiles": [
+  "a bathtub filled with warm water and soft steam, a folded white towel on a wooden stool, warm gentle light",
+  "a cream-colored scarf and soft knitted leg warmers neatly folded on a wooden stool, natural window light",
+  "a plain blank unbranded ceramic mug of warm water with gentle steam beside a small bowl of soup on a sunlit wooden table",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "冷えが気になる方へ",
+  "title": [
+   "温活は",
+   "1つだけ",
+   "始めよう"
+  ],
+  "sub": "今日からできる7つの習慣",
+  "highlight": 1
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「手足が**なかなか温まらない**…」",
+    "つい我慢していませんか。悩んでいる人は、たくさんいます。",
+    "まずは**小さな習慣**を、3つだけ見てみましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "ぬるめの湯船に",
+   "body": "シャワーだけでなく、**ぬるめのお湯に10〜15分**。就寝の1〜2時間前がおすすめ。",
+   "ok": "ぬるめのお湯でゆっくり",
+   "ng": "熱すぎるお湯に長く",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "三首を冷やさない",
+   "body": "首・お腹・足首は太い血管が通る場所。**腹巻きやレッグウォーマー**も味方に。",
+   "ok": "ゆとりのある温かさ",
+   "ng": "きつすぎる下着や服",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "温かいものを",
+   "body": "白湯やスープなど、**温かいもの**を1日の中に取り入れてみて。",
+   "ok": "白湯やスープを一杯",
+   "ng": "冷たい飲み物ばかり",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、夜に見返してね。",
+   "points": [
+    "ぬるめの湯船につかった",
+    "首・お腹・足首を温めた",
+    "温かい飲み物をとった"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは相談を",
+   "lead": "眠れないほどつらいときも、相談を。",
+   "points": [
+    "しびれや皮膚の色の変化",
+    "急な冷えや片側だけの冷え",
+    "生理不順・不正出血を伴う"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "最初の1つは",
+  "湯船？三首？",
+  "温かい飲み物？"
+ ],
+ "caption": "手足がなかなか温まらない、お腹まわりが冷えてつらい。\nそんな冷えを、なんとなく我慢していませんか。\n\n温活とは、入浴・食事・服装・軽い運動など、毎日の習慣で体を温めて、冷えを感じにくい状態を保つためのセルフケアのこと。\n特別な道具は必要ありません。\n\n今回は、ぬるめの湯船、三首を温める、温かい飲み物の3つを紹介しました。\n全部やろうとしなくて大丈夫。続けられそうな1つから、始めてみませんか。\n\n温活は治療ではなく、毎日を心地よく過ごすための土台づくり。\n強い冷えやしびれがあるときの受診の目安も、最後にまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元ページに「この記事の監修者」の見出しがありますが、名前や内容が本文にありません。投稿では監修を示す表現を使っていないので、そのままで問題ないか確認してください。",
+  "投稿は本文の入浴・三首・温かい飲み物の3つに絞りました。「寝つきや眠りの質」など効果を連想させる表現は入れていません。",
+  "受診の目安は、本文の4項目のうち3つにまとめました。「冷えのつらさで眠れない」はleadに入れています。婦人科・内科の案内は文字数の都合で省いたので、必要ならcaptionに足してください。",
+  "本文に温活アイテム一覧へのリンクはありますが、特定の商品名や価格は出てきません。captionの「商品は」という定型文が、リンク先と合っているか確認してください。"
+ ],
+ "style": "story",
+ "id": "013",
+ "publish_at": "2026-12-30T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/23",
+ "ai_photo": true
+}
