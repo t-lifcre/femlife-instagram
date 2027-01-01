@@ -1,0 +1,105 @@
+{
+ "photo_prompt": "A Japanese woman in her early thirties in a light gray knit sweater sitting on a sofa with a smartphone resting loosely in her lap (screen not visible), looking up toward a window with a relaxed, thoughtful expression, soft natural daylight",
+ "photo_intro": "two Japanese women in their thirties in casual clothes sitting side by side on a park bench on a sunny afternoon, chatting with warm smiles, wide horizontal shot",
+ "photo_tiles": [
+  "a sunlit wooden table with a closed blank notebook, a pen and a cup of tea, no text visible",
+  "a woman's hands gently holding a mound of white foam over a ceramic basin, a blank unbranded pump bottle beside it",
+  "a quiet wooden desk with a blank notepad, a pen and a glass of water in soft window light, no text visible",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "体験談を読む前に知りたい話",
+  "title": [
+   "体験談を",
+   "読む前に",
+   "知る3つ"
+  ],
+  "sub": "基礎知識とセルフケアの目安",
+  "highlight": 2
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「体験談、**私にも当てはまる**のかな…」",
+    "人に聞きにくいから、つい口コミを頼りたくなりますよね。",
+    "でも**感じ方には個人差**があります。まず体の基礎と受診の目安を整理しましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "体験談は個人差",
+   "body": "体験談は参考になりますが、**そのまま自分に当てはまる**とは限りません。",
+   "ok": "参考として読む",
+   "ng": "同じ結果を期待する",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "洗いすぎない",
+   "body": "体には**自浄作用**があるので、洗うのはやさしく外側だけが基本です。",
+   "ok": "泡でやさしく、外側だけ",
+   "ng": "腟の中まで洗う",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "変えられないこと",
+   "body": "感染や炎症などが背景の症状は、**洗い方や保湿だけ**では対処できません。",
+   "ok": "気になる症状は相談",
+   "ng": "セルフケアだけで様子見",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "保存したいチェック",
+   "lead": "体験談を読む前に、見返そう。",
+   "points": [
+    "個人差があると知った",
+    "洗うのは外側だけにした",
+    "気になる変化は相談する"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんな変化は婦人科へ",
+   "lead": "気になる症状は、早めに相談を。",
+   "points": [
+    "おりものの色・におい・量",
+    "強い、長引くかゆみ",
+    "生理以外の血まじり"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "気になる時",
+  "まず調べる？",
+  "相談する？"
+ ],
+ "caption": "「体験談を読んでみたけど、私にも当てはまるのかな…」\nそんな気持ちで、検索したことはありませんか。\n\nデリケートゾーンのことは人に聞きにくいから、つい口コミが頼りになりますよね。\nでも、感じ方には大きな個人差があって、そのまま自分に当てはまるとは限りません。\n\n今回は、体験談を読む前に知っておきたいことをまとめました。\n・おりものには、体を守るはたらき（自浄作用）がある\n・洗うときは、やさしく外側だけ\n・感染や炎症、ホルモンの変化が背景にある症状は、洗い方や保湿だけでは対処できない\n\n受診の目安も、最後のスライドにまとめています。\nひとりで抱えこまなくて大丈夫ですよ。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元ページには婦人科医師の監修表記がありますが、投稿内では監修をうたっていません。表記の要否は運用ルールに沿って確認してください。",
+  "「自浄作用」の説明と受診の目安は、ページが引用している厚生労働省研究班運営のヘルスケアラボの情報に基づいています。表現に問題がないか確認をお願いします。",
+  "受診の目安は3つに絞りました。本文にある「乾燥やくり返す不快感」は省き、性的な表現を避けるため「性交痛」にも触れていません。必要なら差し替えてください。",
+  "「生理以外の血まじり」は、ページでは重い病気が隠れている可能性にも触れています。不安をあおらないよう、投稿では病名を出していません。",
+  "既存の「ニオイ洗いすぎていませんか」「その洗い方、こすりすぎかも？」と洗い方の話が一部重なります。この投稿は、体験談との向き合い方と「セルフケアで変えられないこと」を中心にしています。",
+  "ページ内の商品や価格は使っていません。商品は別投稿で扱うかどうか判断してください。"
+ ],
+ "style": "story",
+ "id": "016",
+ "publish_at": "2027-01-02T20:00:00+09:00",
+ "source": "https://www.fem-life.jp/articles/137"
+}

@@ -1,0 +1,104 @@
+{
+ "photo_prompt": "A Japanese woman in her early forties in an oatmeal-colored knit sweater sitting on a sofa by a bright window, holding a blank unbranded mug with both hands, gazing softly outside with a relaxed, gentle expression",
+ "photo_intro": "two Japanese women in their thirties in casual cotton tops chatting at a cafe table in warm afternoon light, one listening kindly while the other speaks hesitantly, natural candid mood, landscape composition",
+ "photo_tiles": [
+  "a blank notebook with a pen beside a cup of tea on a sunlit wooden table, no text visible",
+  "a woman's hands holding a soft folded white cotton towel beside a ceramic basin with light white foam",
+  "neatly folded soft cotton loungewear and a blank, unbranded cream jar on a wooden shelf in natural light",
+  "a Japanese woman in her forties talking calmly with a female doctor in a white coat across a light wooden desk"
+ ],
+ "cover": {
+  "eyebrow": "人に言いにくい、かゆみの話",
+  "title": [
+   "かゆみ",
+   "原因は",
+   "ひとつ？"
+  ],
+  "sub": "セルフケアと受診の目安",
+  "highlight": 0
+ },
+ "slides": [
+  {
+   "kind": "intro",
+   "heading": "はじめに",
+   "points": [
+    "「このかゆみ、**誰に聞けば**いいの…」",
+    "人に聞きにくいから、つい我慢してしまいますよね。",
+    "原因は**ひとつとは限りません**。やさしいケアと受診の目安を、3つで見ていきましょう。"
+   ],
+   "lead": "",
+   "photo": 5
+  },
+  {
+   "kind": "point",
+   "heading": "原因はひとつじゃない",
+   "body": "乾燥や刺激、かぶれ。皮膚以外が原因のことも。**決めつけない**のが近道です。",
+   "ok": "原因を決めつけず、相談",
+   "ng": "乾燥のせいと決めつける",
+   "lead": "",
+   "points": [],
+   "photo": 1,
+   "no": "1"
+  },
+  {
+   "kind": "point",
+   "heading": "洗うときは泡で",
+   "body": "よく泡立てて、**外側だけ**をなでるように。拭くときも押さえるようにやさしく。",
+   "ok": "泡でなでるように洗う",
+   "ng": "ゴシゴシ強くこする",
+   "lead": "",
+   "points": [],
+   "photo": 2,
+   "no": "2"
+  },
+  {
+   "kind": "point",
+   "heading": "保湿と下着を見直す",
+   "body": "洗ったあとは、外側だけを少量で保湿。下着は**通気性のよいもの**を選んで。",
+   "ok": "しみたら使うのをやめる",
+   "ng": "我慢して使い続ける",
+   "lead": "",
+   "points": [],
+   "photo": 3,
+   "no": "3"
+  },
+  {
+   "kind": "summary",
+   "heading": "今日のチェックリスト",
+   "lead": "保存して、見返してくださいね。",
+   "points": [
+    "こすらず、泡で洗った",
+    "押さえるように拭いた",
+    "通気性のよい下着を選んだ"
+   ]
+  },
+  {
+   "kind": "doctor",
+   "heading": "こんなときは受診を",
+   "lead": "セルフケアだけで様子を見ないで。",
+   "points": [
+    "かゆみが強い・長引く",
+    "おりものの量・色・においに変化",
+    "月経以外の出血・痛み"
+   ],
+   "photo": 4
+  }
+ ],
+ "question": [
+  "何科に行くか",
+  "迷ったこと",
+  "ありますか？"
+ ],
+ "caption": "誰にも言いにくい、デリケートゾーンのかゆみ。\nつい我慢したり、「乾燥のせいかな」と決めつけたりしていませんか。\n\n実は、かゆみの原因はひとつとは限りません。\n乾燥や刺激、かぶれのほか、皮膚以外に原因があることも。\n\nまずは強くこすらず、泡でやさしく。\n洗うのは外側だけ、拭くときは押さえるように。\n\n強いとき、長引くとき、おりものの変化や月経以外の出血があるときは、セルフケアだけで様子を見ないでくださいね。\n\n受診の目安も、最後にまとめています。\n\n▼くわしい記事と商品は、プロフィールのリンクから\n\n※一般的な情報です。気になる症状がある方、妊娠中・産後・治療中の方は医療機関にご相談ください。",
+ "review_notes": [
+  "元ページには「監修婦人科医師」の記載がありますが、投稿内では監修に触れていません。監修表記を入れるかどうか、ご確認ください。",
+  "過去投稿「その洗い方、こすりすぎかも？」「黒ずみが気になってもこすらない」と洗い方の話が一部重なります。今回は「かゆみの原因はひとつではない」「決めつけない」を軸にして差別化しました。",
+  "3枚目の「しみたら使うのをやめる」は、本文の「赤みやしみる感じが出たら、使うのをやめる」に基づいています。NG側の「我慢して使い続ける」は対比のための表現なので、言い回しを確認してください。",
+  "受診の目安は本文の箇条書きから3つにまとめました(強い・長引く、おりものの変化、月経以外の出血・痛みなど)。「皮膚科/婦人科」の目安はキャプションに入れず、記事に譲っています。",
+  "商品ページではないため、商品名・価格は載せていません。キャプションの「商品は」はテンプレートの定型文です。"
+ ],
+ "style": "story",
+ "id": "021",
+ "publish_at": "2027-01-04T12:10:00+09:00",
+ "source": "https://www.fem-life.jp/articles/134"
+}
